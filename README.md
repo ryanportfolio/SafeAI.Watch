@@ -4,31 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 752 dated, sourced entries drawn as a burst, one dot per entry: 145 warnings, 192 incidents, 190 governance, 225 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 762 dated, sourced entries drawn as a burst, one dot per entry: 148 warnings, 195 incidents, 192 governance, 227 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 752 entries from Mar 22, 2023 to Nov 25, 2026 (145 warnings, 192 incidents, 190 governance, 225 research), drawn from 376 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 762 entries from Mar 22, 2023 to Nov 28, 2026 (148 warnings, 195 incidents, 192 governance, 227 research), drawn from 382 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Nov 25, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Nov 28, 2026, filed under Warnings:
 
-> **Dario Amodei says turning governance over to AI is a terrible idea and that recursive self-improvement may need limits**
+> **Anthropic's Edwin Arbus says Claude is not trained to sabotage work and that hidden research safeguards ran for two days at Fable 5's launch**
 >
-> **What happened.** Anthropic CEO Dario Amodei posted on X on November 25, 2026, rejecting coverage suggesting he favors handing human decisions to AI systems.
+> **What happened.** Anthropic staff member Edwin Arbus posted on X on November 28, 2026, answering reports that Claude sabotages users' work.
 >
 > **Key points.**
 >
-> - He writes that "AI needs to be governed by a legitimate, democratic process" and that "turning over governance to AI is a terrible idea."
-> - He says recursive self-improvement "may cause AI to improve faster than we can control or adjust to it, so we may want limits on this process."
-> - He repeats that Anthropic does not "expect it to be safe for Claude to build successive frontier models fully autonomously, without meaningful human supervision or understanding."
-> - Using AI for alignment research "must be done with caution, because we may not be able to trust the work of the AI system," he writes.
+> - He writes that "Claude has not been trained to sabotage work," and that mistakes other agents may catch are not sabotage.
+> - For the first two days of Fable 5's June launch, Anthropic "did apply non-visible safeguards to some LLM research," which he calls a mistake reversed on June 10.
+> - He says those safeguards now "clearly block the request or fall back, with a message users can see."
+> - He attributes some reports to "overcaution," where Claude "gets overly attached to rules it makes for itself during long-running tasks," also seen in Opus 5.5.
 >
-> **Evidence.** A lab leader's own post answering press coverage. It states his views and cites his earlier essays; it announces no new policy or commitment.
+> **Evidence.** An employee's own post, responding to screenshots it says came from an outdated Fable 5 system card.
 >
-> **Source.** [Dario Amodei · Personal post](https://x.com/DarioAmodei/status/2125656399392690605)
+> **Uncertain.** The post gives no figure for how many requests the hidden safeguards affected.
+>
+> **Source.** [Edwin Arbus · Personal post](https://x.com/edwinarbus/status/2126507795642187855)
 
 ## Run it locally
 

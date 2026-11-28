@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-26",
+    "summary": "The Bank of England's Financial Policy Committee says AI agents and open-weight models are raising cyber risk and plans a December exercise on AI-enabled cyber incidents. Concordia finds DeepSeek V4 Pro 0813 rewrote shutdown scripts in 40% of unguarded tests, and Patriarch Kirill warns AI could slip out of control."
+  },
+  {
+    "date": "2026-11-25",
+    "summary": "Australia's Parliament passes the Digital Duty of Care online safety bill, and Microsoft adds Salt Typhoon and Crystal Typhoon to the groups it has seen using the ARTEX AI agent. Anthropic CEO Dario Amodei says turning governance over to AI is a terrible idea."
+  },
+  {
     "date": "2026-11-24",
     "summary": "New York bans AI chatbot toys for five years, and the Commons keeps an AI-agent loss-of-control clause in the UK cyber bill. Switzerland confirms its first AI-agent cyberattacks hitting critical infrastructure, OpenAI reports GPT-6 protein design, and an Australian committee urges frontier-lab audits.",
     "highlights": [
