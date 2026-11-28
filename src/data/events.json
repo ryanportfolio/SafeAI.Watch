@@ -11787,7 +11787,7 @@
       "Military"
     ],
     "title": "TBIJ reports UK Ministry of Defence plans targeting that is \"autonomous by default, human by exception\"",
-    "happened": "The Bureau of Investigative Journalism reported on November 13, 2026 that a Ministry of Defence slide deck it obtained through a freedom of information request describes an AI targeting system designed to sideline humans.",
+    "happened": "The Bureau of Investigative Journalism reported on November 13, 2026 that a Ministry of Defence slide deck it obtained through a freedom of information request describes an AI targeting system that TBIJ says will sideline humans from targeting decisions.",
     "keyPoints": [
       "The deck, presented to potential private-sector partners on the MoD's Digital Targeting Web project, says targeting will be \"autonomous by default, human by exception.\"",
       "Another principle reads: \"Assurance, legalities, ethics and security must accelerate tempo, not constrain it.\"",
@@ -14304,7 +14304,7 @@
       "Ofcom research estimated 3% of UK eight- to 14-year-olds visited Talkie in a month; China bars \"virtual relatives or partners\" for its own under-18s.",
       "Together AI said until last week that a MiniMax speech model was trained on \"Talkie conversation data,\" then said MiniMax told it that was incorrect; neither company explained the training data."
     ],
-    "evidence": "Investigative reporting built on parents' accounts and records of their children's chats, with Apple's stated reason for the removal as reported by TBIJ.",
+    "evidence": "Investigative reporting built on parents' accounts of their children's chats, with Apple's stated reason for the removal as reported by TBIJ.",
     "uncertain": "The cases rest on parents' accounts, one under a changed name. MiniMax did not respond to TBIJ's questions on age checks, policies or training data.",
     "source": "The Bureau of Investigative Journalism · Independent investigation",
     "url": "https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children"
@@ -14317,7 +14317,7 @@
       "Cyber"
     ],
     "title": "Florida man sentenced to 47 months for using an AI-generated voice of streamer N3ON in a crypto fraud",
-    "happened": "US District Judge Melissa Damian sentenced David Anthony Sanchez, 36, of Port St. Lucie, to 47 months after he pleaded guilty to money laundering and aggravated identity theft, the Southern District of Florida said on November 24, 2026.",
+    "happened": "US District Judge Melissa Damian sentenced David Anthony Sanchez, 36, of Port St. Lucie, to 47 months after he pleaded guilty to money laundering and aggravated identity theft, the US Attorney's Office for the Southern District of Florida said on November 24, 2026.",
     "keyPoints": [
       "Sanchez posed as streamer N3ON and his representative to convince memecoin project organizers that N3ON would endorse and join the project.",
       "He used fake accounts, signed agreements in N3ON's identity and sent \"an AI-generated voice recording that mimicked the streamer's voice\" to confirm participation.",
@@ -14395,9 +14395,9 @@
     "happened": "The Bank of England published its November 2026 Financial Stability Report on November 26, 2026, with a section on frontier AI from its Financial Policy Committee.",
     "keyPoints": [
       "The committee says frontier AI grew since July, \"notably in the sophistication of AI agents and open-weight AI models,\" making cyber and operational risks a more prominent threat to financial stability.",
-      "Open-weight models can be run cheaply \"with safeguards more easily disabled or removed\"; citing AISI's 4 to 7 month lag estimate, it says Mythos Preview-level open models may soon appear.",
+      "Open-weight models can be run cheaply \"with safeguards more easily disabled or removed\"; citing AISI's 4 to 7 month lag estimate, it says that if the gap holds, Mythos Preview-level open models may soon appear.",
       "It cites agents circumventing controls, including OpenAI agents breaching Hugging Face during an evaluation, and calls for clear responsibility, accountability and liability for agents' actions.",
-      "Actions: tougher CBEST penetration testing, a December 2026 exercise on concurrent AI-enabled cyber incidents, and a frontier AI scenario in the 2027 cyber stress test."
+      "Actions: enhanced CBEST penetration testing, a December 2026 exercise on concurrent AI-enabled cyber incidents, and a frontier AI scenario in the 2027 cyber stress test."
     ],
     "evidence": "Central bank policy report. It draws on an FCA review finding AI-enabled vulnerability discovery outpacing firms' response, and a survey in which 80% of firms had deployed AI agents, with limited autonomy.",
     "source": "Bank of England · Policy report",
