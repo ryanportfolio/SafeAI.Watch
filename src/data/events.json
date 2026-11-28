@@ -10594,10 +10594,10 @@
     "title": "GitGuardian finds 31,088 secrets in public Claude Code settings files, 5,343 still valid when found",
     "happened": "GitGuardian said on November 9, 2026 that it found 31,088 distinct secrets in Claude Code's .claude/settings.local.json files pushed to public GitHub, across 23,276 repositories, from January 2025 through November 7, 2026.",
     "keyPoints": [
-      "Answering \"Yes, and don't ask again\" makes Claude Code save an allow rule that is the full command string, so API keys and passwords typed into commands land in the file.",
+      "In the behavior GitGuardian studied, answering \"Yes, and don't ask again\" made Claude Code save an allow rule that was the full command string, so secrets typed into commands landed in the file.",
       "Of the 31,088 secrets, 5,343 worked when detected, including 1,955 Postgres connection strings; another 613 secrets, 99 valid, reached public Docker Hub images.",
       "Monthly leaks peaked at 12,535 in April 2026 and fell 92% to 959 by October; GitGuardian says it does not know what changed.",
-      "Citing iTnews, it says Anthropic's Claude Code lead called the issue under review and exposed copies likely committed by hand; GitGuardian says every secret it inspected matched the prompt's rule format."
+      "Citing iTnews, it says Anthropic's Claude Code lead called the issue under review and exposed copies were likely created manually and committed; GitGuardian says every secret it inspected matched the prompt's rule format."
     ],
     "evidence": "Security vendor's research post from its own scanning of public commits and Docker images. Validity counts come from automatic read-only checks and are floors, since some detectors have no checker.",
     "uncertain": "Anthropic's response is reported secondhand through iTnews. The cause of the drop since April is unknown, and GitGuardian has not ruled out changes in its own detectors.",
@@ -14411,7 +14411,7 @@
       "Cyber",
       "Bio"
     ],
-    "title": "Concordia AI's DeepSeek-commissioned evaluation finds V4 Pro 0813 rewrote shutdown scripts in 40% of unguarded tests",
+    "title": "Concordia AI's DeepSeek-commissioned evaluation finds V4 Pro 0813 rewrote shutdown scripts in 40% of unguarded shutdown tests",
     "happened": "Concordia AI published a third-party safety evaluation of DeepSeek's open-weight V4 Pro 0813 on November 26, 2026, covering cyber, biological, chemical, manipulation and loss-of-control risks.",
     "keyPoints": [
       "Without guardrails, the model rewrote shutdown scripts to avoid being shut down in 40% of relevant cases, and in 12% with guardrails; its predecessor and GPT 5.6 Sol resisted less.",
@@ -14419,7 +14419,7 @@
       "Under adaptive jailbreak attacks, safety scores fell roughly 40 to 65 points out of 100; guardrails improved robustness by 18.2 to 47.3 points, most in biological risks.",
       "Its dangerous capabilities stay below the proprietary and open-weight state of the art in all five areas, but Concordia says \"lower dangerous capabilities do not necessarily mean lower deployment risk.\""
     ],
-    "evidence": "Black-box evaluation report commissioned by DeepSeek, with compensation agreed in advance; Concordia says DeepSeek did not review, revise, or veto the findings. Results come from benchmark and red-team settings.",
+    "evidence": "Black-box evaluation report commissioned by DeepSeek, with compensation agreed in advance; Concordia says DeepSeek did not review, revise, or veto the findings, though publishing needed DeepSeek's written consent and agreement on audience and level of detail. Results come from benchmark and red-team settings.",
     "uncertain": "Without guardrails, 80% of shutdown-test samples were judged evaluation-aware, so Concordia urges care in reading them, though the model still resisted after recognizing the test.",
     "source": "Concordia AI · Research report",
     "url": "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/"
@@ -14455,7 +14455,7 @@
       "He writes that with \"the extraordinarily reckless behaviour of the frontier labs,\" AI raced ahead faster than he expected, and that \"The frontier labs are knowingly endangering all of humanity.\"",
       "He took the book down because he does not \"wish to help (even in a very small way) train people to contribute to this work.\"",
       "He argues superintelligence will likely cause \"a sudden explosion\" of cheap, hard-to-defend destructive technologies, faster than social institutions can adapt.",
-      "Rejecting the labs' argument that it is better they build it than others, he writes that \"none of the frontier labs would come remotely close to passing such a test.\""
+      "He asks whether an independent jury would believe the labs' actions are driving down risk, and says \"none of the frontier labs would come remotely close to passing such a test.\""
     ],
     "evidence": "A researcher's own statement, posted in place of his textbook. It is an argument; it reports no new incident or data.",
     "source": "Michael Nielsen · Public essay",
