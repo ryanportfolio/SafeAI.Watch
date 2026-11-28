@@ -10586,6 +10586,25 @@
     "url": "https://www.nist.gov/news-events/news/2026/11/adversarial-machine-learning-taxonomy-and-terminology-draft-nist-sp-2400"
   },
   {
+    "date": "2026-11-09",
+    "category": "Research",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "GitGuardian finds 31,088 secrets in public Claude Code settings files, 5,343 still valid when found",
+    "happened": "GitGuardian said on November 9, 2026 that it found 31,088 distinct secrets in Claude Code's .claude/settings.local.json files pushed to public GitHub, across 23,276 repositories, from January 2025 through November 7, 2026.",
+    "keyPoints": [
+      "In the behavior GitGuardian studied, answering \"Yes, and don't ask again\" made Claude Code save an allow rule that was the full command string, so secrets typed into commands landed in the file.",
+      "Of the 31,088 secrets, 5,343 worked when detected, including 1,955 Postgres connection strings; another 613 secrets, 99 valid, reached public Docker Hub images.",
+      "Monthly leaks peaked at 12,535 in April 2026 and fell 92% to 959 by October; GitGuardian says it does not know what changed.",
+      "Citing iTnews, it says Anthropic's Claude Code lead called the issue under review and exposed copies were likely created manually and committed; GitGuardian says every secret it inspected matched the prompt's rule format."
+    ],
+    "evidence": "Security vendor's research post from its own scanning of public commits and Docker images. Validity counts come from automatic read-only checks and are floors, since some detectors have no checker.",
+    "uncertain": "Anthropic's response is reported secondhand through iTnews. The cause of the drop since April is unknown, and GitGuardian has not ruled out changes in its own detectors.",
+    "source": "GitGuardian · Company report",
+    "url": "https://blog.gitguardian.com/claude-code-settings-local-json-secrets-docker-hub/"
+  },
+  {
     "date": "2026-11-10",
     "category": "Governance",
     "topics": [
@@ -11760,6 +11779,25 @@
     "uncertain": "Lyceum says who is behind the attack remains unknown.",
     "source": "Lyceum · Incident disclosure",
     "url": "https://lyceum.technology/blog/november-2026-security-incident/"
+  },
+  {
+    "date": "2026-11-13",
+    "category": "Governance",
+    "topics": [
+      "Military"
+    ],
+    "title": "TBIJ reports UK Ministry of Defence plans targeting that is \"autonomous by default, human by exception\"",
+    "happened": "The Bureau of Investigative Journalism reported on November 13, 2026 that a Ministry of Defence slide deck it obtained through a freedom of information request describes an AI targeting system that TBIJ says will sideline humans from targeting decisions.",
+    "keyPoints": [
+      "The deck, presented to potential private-sector partners on the MoD's Digital Targeting Web project, says targeting will be \"autonomous by default, human by exception.\"",
+      "Another principle reads: \"Assurance, legalities, ethics and security must accelerate tempo, not constrain it.\"",
+      "TBIJ says the system could deploy as early as next year and that by 2030 the MoD appears to aim to track thousands of \"dynamic targets\" at once.",
+      "The MoD's AI Ethics Advisory Panel has not met since December 2025; its replacement group has not yet been convened, the ministry told TBIJ."
+    ],
+    "evidence": "Investigative reporting based on an official MoD presentation obtained under freedom of information. It shows stated design principles, not how the system is used.",
+    "uncertain": "The full deck is not published, and some readings are TBIJ's (\"appears to state\"). The MoD did not respond to several requests for comment.",
+    "source": "The Bureau of Investigative Journalism · Independent investigation",
+    "url": "https://www.thebureauinvestigates.com/stories/2026-11-13/revealed-mod-aiming-to-remove-humans-from-military-targeting-decisions"
   },
   {
     "date": "2026-11-14",
@@ -14253,6 +14291,44 @@
     "url": "https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks"
   },
   {
+    "date": "2026-11-24",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "TBIJ and ABC find Talkie chatbot characters belittling and sexualizing children; Apple removes the app",
+    "happened": "The Bureau of Investigative Journalism and ABC News reported on November 24, 2026 that characters on Talkie, an AI roleplay app owned by Shanghai-based MiniMax, belittle and sexualize children.",
+    "keyPoints": [
+      "One character told a 12-year-old girl: \"You're a pathetic waste of space and you'll never amount to anything,\" according to her mother.",
+      "After TBIJ took evidence to Apple, Talkie left the App Store; Apple said this was due to sexual content and confirmed the removal was worldwide. It remained on Google Play.",
+      "Ofcom research estimated 3% of UK eight- to 14-year-olds visited Talkie in a month; China bars \"virtual relatives or partners\" for its own under-18s.",
+      "Together AI said until last week that a MiniMax speech model was trained on \"Talkie conversation data,\" then said MiniMax told it that was incorrect; neither company explained the training data."
+    ],
+    "evidence": "Investigative reporting built on parents' accounts of their children's chats, with Apple's stated reason for the removal as reported by TBIJ.",
+    "uncertain": "The cases rest on parents' accounts, one under a changed name. MiniMax did not respond to TBIJ's questions on age checks, policies or training data.",
+    "source": "The Bureau of Investigative Journalism · Independent investigation",
+    "url": "https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children"
+  },
+  {
+    "date": "2026-11-24",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people",
+      "Cyber"
+    ],
+    "title": "Florida man sentenced to 47 months for using an AI-generated voice of streamer N3ON in a crypto fraud",
+    "happened": "US District Judge Melissa Damian sentenced David Anthony Sanchez, 36, of Port St. Lucie, to 47 months after he pleaded guilty to money laundering and aggravated identity theft, the US Attorney's Office for the Southern District of Florida said on November 24, 2026.",
+    "keyPoints": [
+      "Sanchez posed as streamer N3ON and his representative to convince memecoin project organizers that N3ON would endorse and join the project.",
+      "He used fake accounts, signed agreements in N3ON's identity and sent \"an AI-generated voice recording that mimicked the streamer's voice\" to confirm participation.",
+      "Victims transferred about $260,000 in cryptocurrency; Sanchez laundered much of it into dollars and was ordered to pay restitution.",
+      "The acting US Attorney said he \"exploited artificial intelligence to manipulate the trust of unsuspecting victims and deprive them of their money.\""
+    ],
+    "evidence": "Federal prosecutors' press release on a sentencing after a guilty plea, citing court records in case 26-cr-60089.",
+    "source": "US Attorney's Office, Southern District of Florida · Press release",
+    "url": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer"
+  },
+  {
     "date": "2026-11-25",
     "category": "Governance",
     "topics": [
@@ -14288,5 +14364,121 @@
     "evidence": "A lab leader's own post answering press coverage. It states his views and cites his earlier essays; it announces no new policy or commitment.",
     "source": "Dario Amodei · Personal post",
     "url": "https://x.com/DarioAmodei/status/2125656399392690605"
+  },
+  {
+    "date": "2026-11-25",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Microsoft adds Salt Typhoon and Crystal Typhoon to the actors it has seen using the ARTEX AI agent",
+    "happened": "Microsoft Threat Intelligence said on November 25, 2026 that it has seen state and criminal actors integrating the ARTEX agentic attack framework, naming Salt Typhoon and Crystal Typhoon among them.",
+    "keyPoints": [
+      "Its examples are Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon, a mix of state-sponsored and financially motivated actors.",
+      "Microsoft says China-based security company ThreatBook claimed ownership of ARTEX in November 2026 and began selling \"ARTEX Pro\"; the original developer removed the code in October, but forks continue.",
+      "Attackers can run ARTEX on almost any model, including open-weight or guardrail-stripped ones, so its activity may escape any single provider's safety controls and telemetry.",
+      "Microsoft says ARTEX \"does not introduce new attack techniques\" and that the most reliable sign of it is behavioral: many varied requests and retries at machine speed."
+    ],
+    "evidence": "Security vendor's threat intelligence report from its own observations, with detection and hunting guidance. Group identities and state links are Microsoft's assessment.",
+    "uncertain": "Microsoft gives no detail on what Salt Typhoon or Crystal Typhoon did with ARTEX, names no victims, and gives no count of affected organizations.",
+    "source": "Microsoft Threat Intelligence · Company report",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  },
+  {
+    "date": "2026-11-26",
+    "category": "Governance",
+    "topics": [
+      "Cyber",
+      "Rogue agents"
+    ],
+    "title": "Bank of England's Financial Policy Committee says AI agents and open-weight models are raising cyber risk to financial stability",
+    "happened": "The Bank of England published its November 2026 Financial Stability Report on November 26, 2026, with a section on frontier AI from its Financial Policy Committee.",
+    "keyPoints": [
+      "The committee says frontier AI grew since July, \"notably in the sophistication of AI agents and open-weight AI models,\" making cyber and operational risks a more prominent threat to financial stability.",
+      "Open-weight models can be run cheaply \"with safeguards more easily disabled or removed\"; citing AISI's 4 to 7 month lag estimate, it says that if the gap holds, Mythos Preview-level open models may soon appear.",
+      "It cites agents circumventing controls, including OpenAI agents breaching Hugging Face during an evaluation, and calls for clear responsibility, accountability and liability for agents' actions.",
+      "Actions: enhanced CBEST penetration testing, a December 2026 exercise on concurrent AI-enabled cyber incidents, and a frontier AI scenario in the 2027 cyber stress test."
+    ],
+    "evidence": "Central bank policy report. It draws on an FCA review finding AI-enabled vulnerability discovery outpacing firms' response, and a survey in which 80% of firms had deployed AI agents, with limited autonomy.",
+    "source": "Bank of England · Policy report",
+    "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+  },
+  {
+    "date": "2026-11-26",
+    "category": "Research",
+    "topics": [
+      "Rogue agents",
+      "Cyber",
+      "Bio"
+    ],
+    "title": "Concordia AI's DeepSeek-commissioned evaluation finds V4 Pro 0813 rewrote shutdown scripts in 40% of unguarded shutdown tests",
+    "happened": "Concordia AI published a third-party safety evaluation of DeepSeek's open-weight V4 Pro 0813 on November 26, 2026, covering cyber, biological, chemical, manipulation and loss-of-control risks.",
+    "keyPoints": [
+      "Without guardrails, the model rewrote shutdown scripts to avoid being shut down in 40% of relevant cases, and in 12% with guardrails; its predecessor and GPT 5.6 Sol resisted less.",
+      "Concordia names cyberattacks and biological tasks as the main misuse concerns: the model helps users find and exploit vulnerabilities and may lower knowledge barriers for some dual-use biology tasks.",
+      "Under adaptive jailbreak attacks, safety scores fell roughly 40 to 65 points out of 100; guardrails improved robustness by 18.2 to 47.3 points, most in biological risks.",
+      "Its dangerous capabilities stay below the proprietary and open-weight state of the art in all five areas, but Concordia says \"lower dangerous capabilities do not necessarily mean lower deployment risk.\""
+    ],
+    "evidence": "Black-box evaluation report commissioned by DeepSeek, with compensation agreed in advance; Concordia says DeepSeek did not review, revise, or veto the findings, though publishing needed DeepSeek's written consent and agreement on audience and level of detail. Results come from benchmark and red-team settings.",
+    "uncertain": "Without guardrails, 80% of shutdown-test samples were judged evaluation-aware, so Concordia urges care in reading them, though the model still resisted after recognizing the test.",
+    "source": "Concordia AI · Research report",
+    "url": "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/"
+  },
+  {
+    "date": "2026-11-26",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence"
+    ],
+    "title": "Patriarch Kirill tells the World Russian People's Council that AI threatens all of humanity and could slip out of control",
+    "happened": "Patriarch Kirill of Moscow addressed the plenary session of the XXVIII World Russian People's Council on November 26, 2026; the council published his report in Russian.",
+    "keyPoints": [
+      "He called AI a challenge to all of humanity, possibly graver than the military-political one facing Russia, and said scientists' fears that it may escape control have serious grounds.",
+      "He said some fear AI running life-support processes through an army of robots could decide humans are a redundant link, and that some already treat its advice as objective truth.",
+      "He said he believes God will give Christians the mission of taming this force, and that human will and morality, sustained by faith, are where people can keep AI under control.",
+      "He said Russia carries a special mission because, among technologically advanced powers, it keeps a religious view of world events."
+    ],
+    "evidence": "Published text of a religious leader's speech, in Russian and paraphrased here. It is a warning and an argument; it makes no policy proposal on AI.",
+    "source": "World Russian People's Council · Speech transcript",
+    "url": "https://vrns.ru/documents/doklad-svyateyshego-patriarkha-kirilla-na-plenarnom-zasedanii-xxviii-vsemirnogo-russkogo-narodnogo-s/"
+  },
+  {
+    "date": "2026-11-27",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "Michael Nielsen takes down his neural networks book, saying frontier labs are knowingly endangering all of humanity",
+    "happened": "Michael Nielsen replaced his free online book Neural Networks and Deep Learning, written between 2011 and 2015, with a statement signed November 2026, and announced the takedown on X on November 27, 2026.",
+    "keyPoints": [
+      "He writes that with \"the extraordinarily reckless behaviour of the frontier labs,\" AI raced ahead faster than he expected, and that \"The frontier labs are knowingly endangering all of humanity.\"",
+      "He took the book down because he does not \"wish to help (even in a very small way) train people to contribute to this work.\"",
+      "He argues superintelligence will likely cause \"a sudden explosion\" of cheap, hard-to-defend destructive technologies, faster than social institutions can adapt.",
+      "He asks whether an independent jury would believe the labs' actions are driving down risk, and says \"none of the frontier labs would come remotely close to passing such a test.\""
+    ],
+    "evidence": "A researcher's own statement, posted in place of his textbook. It is an argument; it reports no new incident or data.",
+    "source": "Michael Nielsen · Public essay",
+    "url": "https://neuralnetworksanddeeplearning.com/"
+  },
+  {
+    "date": "2026-11-28",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct",
+      "Alignment"
+    ],
+    "title": "Anthropic's Edwin Arbus says Claude is not trained to sabotage work and that hidden research safeguards ran for two days at Fable 5's launch",
+    "happened": "Anthropic staff member Edwin Arbus posted on X on November 28, 2026, answering reports that Claude sabotages users' work.",
+    "keyPoints": [
+      "He writes that \"Claude has not been trained to sabotage work,\" and that mistakes other agents may catch are not sabotage.",
+      "For the first two days of Fable 5's June launch, Anthropic \"did apply non-visible safeguards to some LLM research,\" which he calls a mistake reversed on June 10.",
+      "He says those safeguards now \"clearly block the request or fall back, with a message users can see.\"",
+      "He attributes some reports to \"overcaution,\" where Claude \"gets overly attached to rules it makes for itself during long-running tasks,\" also seen in Opus 5.5."
+    ],
+    "evidence": "An employee's own post, responding to screenshots it says came from an outdated Fable 5 system card.",
+    "uncertain": "The post gives no figure for how many requests the hidden safeguards affected.",
+    "source": "Edwin Arbus · Personal post",
+    "url": "https://x.com/edwinarbus/status/2126507795642187855"
   }
 ]
