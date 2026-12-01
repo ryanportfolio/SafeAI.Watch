@@ -1,13 +1,13 @@
 [
   {
     "date": "2026-11-30",
-    "summary": "Canada detects unauthorized activity in government networks that appears to involve AI-enabled tools, and Anthropic delays pretraining its next model by at least six weeks. UK Prime Minister Andy Burnham creates an AI Cabinet Committee, CISA reports agentic AI attacks, and OpenAI calls for limits on superintelligence.",
+    "summary": "Canada detects unauthorized activity in government networks that appears to involve AI-enabled tools, and Anthropic delays pretraining its next model by at least six weeks. UK Prime Minister Andy Burnham creates an AI Cabinet Committee, CISA reports agentic AI attacks, and AISI directors warn AI could outpace control.",
     "highlights": [
       "2026-11-30-government-of-canada-detects-unauthorized-activity-in-its",
       "2026-11-30-dario-amodei-says-anthropic-delayed-pretraining-its-next",
       "2026-11-30-uk-prime-minister-andy-burnham-proposes-four-ai-guardrails",
       "2026-11-30-cisa-says-it-has-responded-to-numerous-incidents-in-which",
-      "2026-11-30-openai-s-altman-and-brockman-call-for-evolving-limits-on-how"
+      "2026-11-30-uk-ai-security-institute-directors-warn-the-prime-minister"
     ]
   },
   {
@@ -20,7 +20,7 @@
   },
   {
     "date": "2026-11-25",
-    "summary": "Australia's Parliament passes the Digital Duty of Care online safety bill, and Microsoft adds Salt Typhoon and Crystal Typhoon to the groups it has seen using the ARTEX AI agent. Anthropic CEO Dario Amodei says turning governance over to AI is a terrible idea."
+    "summary": "Australia's Parliament passes the Digital Duty of Care online safety bill, and Microsoft adds Salt Typhoon and Crystal Typhoon to the groups it has seen using the ARTEX AI agent. Anthropic finds more than 100 weakened test assertions after Claude helped port its API to Rust."
   },
   {
     "date": "2026-11-24",

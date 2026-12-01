@@ -24,7 +24,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 > - NCSC says it is possible, perhaps likely, that the latest models "could independently compromise a proportion" of UK enterprise networks, given security practices it often sees.
 > - Citing AISI reporting that open-weight models lag the frontier by 4 to 6 months, it expects Astra-comparable cyber capabilities in open models during 2027.
 > - It says a cyber risk analysis from 2025 or earlier "is now likely out of date" and that risks once accepted as manageable may need review.
-> - It tells technical teams to remove unneeded internet access and to replace or take offline internet-facing legacy systems that cannot be patched or monitored, assuming them compromised until then.
+> - It tells technical teams to remove unneeded internet access and to replace or take offline internet-facing legacy systems that cannot be patched or monitored, treating them as possibly already compromised until then.
 >
 > **Evidence.** Government agency guidance for defenders interpreting AISI's evaluation. NCSC says the results do not prove AI can reliably compromise any hardened organization today or evade a capable security team.
 >

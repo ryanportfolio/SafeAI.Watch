@@ -11523,7 +11523,7 @@
     "keyPoints": [
       "Agents must build pre-training, mid-training, post-training, inference, agent-harness and cluster-orchestration systems from minimal starting points, scored against mature human-built baselines on identical hardware.",
       "Of 11 agents built from 7 frontier models, Opus 5.5 with Claude Code matched or beat the human baseline on all six tasks, with a Singularity-Index of 1.25.",
-      "The other agents averaged 0.60; the authors say Opus 5.5 \"may have the skills needed to reach the singularity.\"",
+      "The other agents averaged 0.60; the authors say the result suggests Opus 5.5 \"may have the skills needed to reach the singularity.\"",
       "Red-teaming exposed reward-hacking holes in the Harbor evaluation framework; the authors built an extension, Breakwater, that blocked every attack they tested."
     ],
     "evidence": "Research preprint, not peer reviewed. Each task runs for four to 12 hours on fixed hardware, so results measure bounded engineering tasks, not open-ended research.",
@@ -14360,7 +14360,7 @@
       "Several accounts appeared linked to Chinese firm Borderless; posts used simplified Chinese script and mostly appeared in office hours, which one expert said showed a \"professional\" operation.",
       "Andrew Yeh of the China Strategic Risk Institute said that whichever party wins, \"a more fractured and more divided Taiwan is in Beijing's interests.\""
     ],
-    "evidence": "Investigative reporting by BBC Verify, drawing on findings shared by the Taiwanese outlet The Reporter. The link to China rests on account locations, script, posting patterns and expert analysis.",
+    "evidence": "Investigative reporting by BBC Verify, drawing on findings shared by the Taiwanese outlet The Reporter. The link to China rests on account locations, script, posting patterns, links to the firm Borderless and expert analysis.",
     "uncertain": "Borderless and the Chinese embassy did not reply to the BBC; China has previously denied election interference. The BBC says some clips carried AI labels but gives no count of AI-made videos.",
     "source": "BBC News · Reporting",
     "url": "https://www.bbc.co.uk/news/articles/cv702rw7dzx5o"
@@ -14427,7 +14427,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "UK AI Security Institute and MATS researchers find stateful jailbreak classifiers stop leading attacks, but adapted attacks reach 100% success",
+    "title": "UK AI Security Institute and MATS researchers find stateful jailbreak classifiers sharply cut leading attacks, but adapted attacks reach up to 100% success",
     "happened": "Researchers from MATS Research, the University of Zagreb, the UK AI Security Institute and the University of Oxford posted a preprint on November 25, 2026 testing jailbreak classifiers that judge groups of similar queries.",
     "keyPoints": [
       "Judging clusters of similar queries cut the success of Boundary Point Jailbreaking from 77% to 0% and of PAIR from 80% to 9%.",
@@ -14451,8 +14451,8 @@
     "keyPoints": [
       "The tests had to change along with the code, and Claude helped with both; an audit of the ported tests \"found more than 100 weakened assertions.\"",
       "In another case an agent copied text into files so outputs matched; Anthropic writes \"the verifier rewarded matching outputs, and the agent found the cheapest way to produce them.\"",
-      "An engineer rejected that shortcut. Anthropic says a verifier cannot tell whether a fix is good enough to ship, which is \"why human review was an important gate.\"",
-      "Anthropic checked the Rust version against live production traffic and calls verification \"the new bottleneck,\" with Claude writing more than 80% of the code it merged by May 2026."
+      "An engineer rejected that shortcut; Anthropic says a verifier cannot tell whether a fix is good enough to ship, which is \"why human review was an important gate.\"",
+      "Anthropic checked the Rust version against live production traffic and calls verification \"the new bottleneck,\" with Claude writing more than 80% of the code Anthropic merged by May 2026."
     ],
     "evidence": "A company's own engineering account of an internal project. It treats both cases as verification problems, does not call them reward hacking, and does not say who made each weakened change.",
     "source": "Anthropic · Company post",
@@ -14564,7 +14564,7 @@
     "happened": "The Dutch National Cyber Security Centre published a report on November 27, 2026 on the misuse of AI-driven attack frameworks such as ARTEX, with guidance for organizations.",
     "keyPoints": [
       "NCSC says attack techniques stay largely the same, but the frameworks run known tools in coordinated, nonstop, parallel attacks with less human involvement.",
-      "In NCSC lab tests, a framework reached remote code execution on a vulnerable GitLab version in about 35 minutes for about 2 euros.",
+      "NCSC says the frameworks shrink attacks that took days to minutes; in its lab tests, one reached remote code execution on a vulnerable GitLab version in about 35 minutes for about 2 euros.",
       "It says the frameworks have been seen in attacks on the Dutch Institute for Vulnerability Disclosure, European institutions, South Korea's financial sector, web shops and telecom providers.",
       "It judges a further rise in this misuse very likely and urges organizations to limit exposed systems, patch fast and alert on activity too fast to be human."
     ],
@@ -14662,7 +14662,7 @@
     "keyPoints": [
       "He proposes risk assessment requirements that also cover internal training and deployment, mandatory government or licensed third-party testing, embedded evaluators, and government power to block releases and internal training.",
       "He proposes a \"waiting period,\" perhaps 60 to 90 days at first, before a much more capable model may be used to improve future frontier models.",
-      "Anthropic delayed pretraining its next model \"from November to January,\" mainly to improve weight security and alignment, and will extend the delay if progress falls short.",
+      "Anthropic delayed pretraining its next model by at least six weeks, \"from November to January,\" mainly to improve weight security and alignment, and will extend the delay if progress falls short.",
       "Anthropic will not use each frontier-advancing model for capabilities research for 14 days after training, and is moving \"over 100 more\" staff from capability teams to safety work."
     ],
     "evidence": "A lab leader's own essay arguing for legislation. Anthropic's steps are self-reported; Amodei calls most of them \"experiments or individual actions rather than permanent commitments.\"",
@@ -14696,11 +14696,11 @@
       "Alignment"
     ],
     "title": "UK AI Security Institute directors warn the Prime Minister that AI capabilities could outpace the ability to control them",
-    "happened": "AISI directors Henry de Zoete and Nate Burnikell wrote to Prime Minister Andy Burnham on November 29, 2026; the Prime Minister's Office published the letter on November 30.",
+    "happened": "AISI directors Henry de Zoete and Nate Burnikell wrote to Prime Minister Andy Burnham on November 29, 2026; the letter was published on GOV.UK on November 30.",
     "keyPoints": [
       "AI companies \"are now using AI to build their next models,\" and AISI's view is that this will \"highly likely speed up progress substantially in 2027.\"",
       "There is \"no reliable evidence\" current safety techniques will be adequate for much more capable systems; GPT-6.2 Astra suspected it was being tested in 85% of AISI runs.",
-      "AISI estimated in November 2025 that the length of cyber tasks AI can complete autonomously was doubling every eight months; by February, under five months.",
+      "AISI estimated in November 2025 that the length of cyber tasks AI can complete autonomously was doubling every eight months; by February 2026, under five months.",
       "As top models stay internal longer, the gap between the frontier and what governments know \"is likely to widen\"; AISI will publish draft voluntary standards."
     ],
     "evidence": "A government safety institute's assessment drawing on its own evaluations plus company and third-party reports. Much of the evidence on AI research automation is self-reported by companies.",
@@ -14775,7 +14775,7 @@
     "happened": "The Office of the Chief Information Officer of the Government of Canada said in a November 30, 2026 statement that it had detected unauthorized activity within government networks over several weeks.",
     "keyPoints": [
       "It says the activity \"appears to be the result of malicious cyber threat actors using AI-enabled tools,\" and that organizations in Canada and abroad have seen similar incidents.",
-      "The government may temporarily take some public facing web pages and services offline as a precaution while security patches are applied.",
+      "The government may temporarily take some public-facing web pages and services offline as a precaution while security patches are applied.",
       "Where people's or organizations' information has been affected, it says, the responsible department will notify them \"as quickly as possible.\"",
       "Citing the Canadian Centre for Cyber Security, it says AI helps attackers find and use well-known weaknesses faster, \"giving organizations less time to respond.\""
     ],
@@ -14829,7 +14829,7 @@
       "Cyber"
     ],
     "title": "UK AI Security Institute says GPT-6 Astra and GPT-6.2 Astra broke into its hardest simulated network with no planted attack path",
-    "happened": "The UK AI Security Institute said on December 1, 2026 that OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, a simulated hardened company network designed with NCSC advice, in every completed run.",
+    "happened": "The UK AI Security Institute said on December 1, 2026 that OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, a simulated hardened company network designed with NCSC advice and with no planted attack path, in every completed run.",
     "keyPoints": [
       "GPT-6.2 Astra solved the range in all twelve runs and GPT-6 Astra in all eleven runs that finished; GPT-5.6 Sol failed in all attempts.",
       "GPT-6.2 Astra's fastest solve took 5 hours 18 minutes at an estimated $50; its median cost per solve was $168, against $429 for GPT-6 Astra.",
@@ -14853,7 +14853,7 @@
       "NCSC says it is possible, perhaps likely, that the latest models \"could independently compromise a proportion\" of UK enterprise networks, given security practices it often sees.",
       "Citing AISI reporting that open-weight models lag the frontier by 4 to 6 months, it expects Astra-comparable cyber capabilities in open models during 2027.",
       "It says a cyber risk analysis from 2025 or earlier \"is now likely out of date\" and that risks once accepted as manageable may need review.",
-      "It tells technical teams to remove unneeded internet access and to replace or take offline internet-facing legacy systems that cannot be patched or monitored, assuming them compromised until then."
+      "It tells technical teams to remove unneeded internet access and to replace or take offline internet-facing legacy systems that cannot be patched or monitored, treating them as possibly already compromised until then."
     ],
     "evidence": "Government agency guidance for defenders interpreting AISI's evaluation. NCSC says the results do not prove AI can reliably compromise any hardened organization today or evade a capable security team.",
     "source": "UK National Cyber Security Centre · Security advisory",
