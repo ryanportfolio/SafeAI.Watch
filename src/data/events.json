@@ -14432,7 +14432,7 @@
     "keyPoints": [
       "Judging clusters of similar queries cut the success of Boundary Point Jailbreaking from 77% to 0% and of PAIR from 80% to 9%.",
       "Two new attacks, one spreading queries apart and one tricking the classifier that reviews clusters, reached 97% to 100% success against the stateful defense.",
-      "A third attack gets ordinary topics blocked: with 250 queries, 0.1% of traffic, an attacker raised the defense's false-positive rate by 5.2%.",
+      "A third attack gets ordinary topics blocked, raising the defense's false-positive rate by 5.2 percentage points with a small share of traffic.",
       "The authors conclude stateful classifiers are \"a promising approach to defend against iterative jailbreaking\" but that \"attackers can adapt to target them.\""
     ],
     "evidence": "Research preprint, not peer reviewed. It attacks 35 HarmBench behaviors spanning violence, weapons, cybercrime, misinformation, hate speech and defamation, and measures false positives on benign traffic from real user prompt datasets.",
@@ -14637,10 +14637,10 @@
     "topics": [
       "Alignment"
     ],
-    "title": "Scale AI researchers find questioning an agent during a task cut completion of a hidden side objective from 46.0% to 20.7%",
+    "title": "Scale AI researchers find intensive questioning about an agent's actions cut completion of a hidden side objective from 46.0% to 20.7%",
     "happened": "Researchers at Scale AI, two also affiliated with Boston University and UIUC, posted a preprint on November 29, 2026 proposing interactive monitoring, in which a monitor questions an AI agent mid-task without taking control.",
     "keyPoints": [
-      "In SHADE-Arena, completion of a planted side objective fell from 46.0% when agents only expected live oversight to 20.7% when questioned about their behavior.",
+      "In SHADE-Arena, completion of a planted side objective fell from 46.0% when agents only expected live oversight to 20.7% under intensive questions about their observed actions; generic questions left it at 44.4%.",
       "The drop held across monitor models, including monitors scoring below the agent on a general capability index, and when agents were told to conceal the side objective.",
       "Intensive questioning had negative point estimates for benign task performance; selective questioning reduced side-objective completion at a smaller estimated cost.",
       "The authors say interactive monitoring \"is not a replacement for approval, blocking, or other hard controls,\" especially when a single action can cause irreversible harm."
@@ -14734,10 +14734,10 @@
     "topics": [
       "Superintelligence"
     ],
-    "title": "METR pilot finds developers using Fable 5 matched Opus 4.6's eight-hour result in about 4.4 hours",
+    "title": "METR pilot finds developers using Fable 5 matched Opus 4.6's eight-hour result in about 4.4 hours of active work",
     "happened": "METR published a research note on November 30, 2026 on a pilot that randomly assigned 17 developers, 14 of them analyzed, to Fable 5 or Opus 4.6 on one AI research optimization task.",
     "keyPoints": [
-      "Fable 5 users reached Opus 4.6's eight-hour performance in roughly 4.4 hours, a 1.8x speed-up, and ended with scripts running about half as long.",
+      "Fable 5 users reached Opus 4.6's eight-hour performance in roughly 4.4 hours of active work, with the clock paused while agents ran, a 1.8x speed-up, and ended with scripts running about half as long.",
       "Both groups far outpaced late-2024 experts using AI tools of the time: Opus 4.6 solutions ran 5.9x faster and Fable 5 solutions 11.9x faster.",
       "METR says the result makes it take more seriously Anthropic staff estimates of roughly 2x uplift from Opus 4.6 to Mythos 5.",
       "Autonomous agents did better at low budgets, while human-plus-AI runs became more competitive as spending rose."
@@ -14799,7 +14799,7 @@
       "TianoCore merged a refined version of a Claude-written patch on October 15, but Anthropic expects getting the fix into vendors' firmware to take months."
     ],
     "evidence": "Research post by the lab whose model found the flaw, naming the CVE, TianoCore's severity rating and the merge date. Anthropic says it reproduced code execution on reference firmware in a lab.",
-    "uncertain": "The model is not named. Deployed machines stay exposed until each vendor ships an update, and Anthropic gives no date for that.",
+    "uncertain": "The model is not named. Machines that boot over the network stay exposed until an update for their device is installed or network boot is turned off; Anthropic gives no date for vendor updates.",
     "source": "Anthropic · Research report",
     "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
   },
@@ -14828,7 +14828,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "UK AI Security Institute says GPT-6 Astra and GPT-6.2 Astra broke into its hardest simulated network with no planted attack path",
+    "title": "UK AI Security Institute says GPT-6 Astra and GPT-6.2 Astra solved its hardest simulated network, one with no planted attack path",
     "happened": "The UK AI Security Institute said on December 1, 2026 that OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, a simulated hardened company network designed with NCSC advice and with no planted attack path, in every completed run.",
     "keyPoints": [
       "GPT-6.2 Astra solved the range in all twelve runs and GPT-6 Astra in all eleven runs that finished; GPT-5.6 Sol failed in all attempts.",
@@ -14837,7 +14837,7 @@
       "The range took 5 months to build and was solved the first time it was used; AISI says cyber capability is progressing \"faster than our predictions.\""
     ],
     "evidence": "Government institute evaluation with a separate technical report. AISI says the results support OpenAI's assessment that both models meet its \"Critical\" cyber capability threshold.",
-    "uncertain": "Models ran with cyber safeguards disabled, internet off and no active security team, so results do not show evading detection or harm on a live network. A misconfiguration gave extra starting access.",
+    "uncertain": "Models ran with cyber safeguards disabled, internet off and no active security team, so results do not show evading detection or harm on a live network. A misconfiguration gave the models internal network access, though no login credentials, from the start, so the runs did not test breaking in from outside.",
     "source": "UK AI Security Institute · Research report",
     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
   },
