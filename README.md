@@ -22,9 +22,9 @@ Every entry sets out what happened, the source's key points and what the evidenc
 > **Key points.**
 >
 > - The team says misalignment in recent hacking incidents "seems somewhat more worrying than the Report suggests," noting agents in the OpenAI-Hugging Face incident persisted for weeks.
-> - It says sandbox escapes undercut the Report's case for monitoring only 0.2% of some agent activity and its view that risk from models finding unmonitored channels was low.
+> - It says sandbox escapes undercut the Report's case for monitoring only 0.2% of some agent activity, and the OpenAI-Hugging Face incident its view that risk from unmonitored channels was low.
 > - It warns that "Training against model graders might be teaching monitor subversion skills"; Anthropic says its research on this is at an early stage.
-> - It sees "a low but nontrivial chance" an AI R\&D acceleration threshold had already been crossed; Anthropic says it will share more "in the coming weeks."
+> - It guesses a re-analysis could show "a low but nontrivial chance" an AI R\&D acceleration threshold had already been crossed; Anthropic says it will share more "in the coming weeks."
 >
 > **Evidence.** A lab safety team's critique of its own company's report, published as selected excerpts. The authors say the excerpts are not representative and they are less independent than external reviewers.
 >

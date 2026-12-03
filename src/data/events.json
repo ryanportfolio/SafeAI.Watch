@@ -14856,7 +14856,7 @@
       "Stolen cloud tokens pay for more scanning, and the toolkit imports from a path that CloudSEK says hints at an AI-agent framework."
     ],
     "evidence": "Security vendor research report based on the attacker's recovered material, including a 1.9-million-line exfiltration log and a toolkit of over 900,000 files. Victims are not named.",
-    "uncertain": "CloudSEK does not say which steps AI performed. The victim and credential counts are its own figures from the attacker's files.",
+    "uncertain": "CloudSEK does not say which steps of the automated pipeline AI performed; the AI services it lists are ones the actor used with stolen access. The victim and credential counts are its own figures from the attacker's files.",
     "source": "CloudSEK · Research report",
     "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"
   },
@@ -14864,8 +14864,7 @@
     "date": "2026-11-30",
     "category": "Research",
     "topics": [
-      "Cyber",
-      "Lab conduct"
+      "Cyber"
     ],
     "title": "Anthropic releases lattice cryptography papers found with unreleased Claude models and says they lower its long-term confidence in structured lattices",
     "happened": "Anthropic posted on X on November 30, 2026 that it had released four theoretical papers on lattice cryptography, with results found using unreleased Claude models.",
@@ -14944,7 +14943,7 @@
     "title": "Microsoft says a CyberStrikeAI-linked intrusion at an internet provider reached subscriber records in about seven minutes",
     "happened": "Microsoft said on December 1, 2026 that it investigated an intrusion at an unnamed internet service provider where fast, adaptive activity across Linux systems was consistent with AI-assisted orchestration.",
     "keyPoints": [
-      "Microsoft linked the operation's infrastructure to a CyberStrikeAI instance. It queried subscriber records about seven minutes after the first recovered command and placed PHP shells on three peer servers within 13 minutes.",
+      "Microsoft linked the operation's infrastructure to a CyberStrikeAI instance; the intruder queried subscriber records about seven minutes after the first recovered command and placed PHP shells on three peer servers within 13 minutes.",
       "Seven more intrusions, including at a government organization, shared its task-ID naming and shell command patterns, but Microsoft says they are \"not confirmed CyberStrikeAI operations or one campaign.\"",
       "The techniques were largely familiar; Microsoft says \"What changed was the tempo,\" with data collection, spread to peer servers and tooling work sometimes overlapping.",
       "It urges teams to contain hosts and rotate exposed credentials in parallel, and to respond to suspicious behavior \"without waiting for proof of AI involvement.\""
@@ -14981,14 +14980,14 @@
       "Lab conduct"
     ],
     "title": "New Mexico sues Elon Musk and xAI, alleging Grok made sexual images of real New Mexico children",
-    "happened": "The New Mexico Department of Justice, under Attorney General Raúl Torrez, sued Elon Musk and xAI in the First Judicial District Court in Santa Fe on December 1, 2026.",
+    "happened": "The New Mexico Department of Justice, under Attorney General Raúl Torrez, sued Elon Musk and xAI in New Mexico's First Judicial District Court on December 1, 2026.",
     "keyPoints": [
       "The complaint alleges \"Grok has created and provided CSAM and NCII to users in New Mexico, including material depicting real children living in the State.\"",
       "It alleges employees, testers and users repeatedly warned that Grok was prone to generating such imagery, and that management dismissed the warnings while marketing \"spicy\" content.",
       "It alleges Grok and X were designed to attract children under 13, and that users' photographs on X were used to train Grok without notice or consent.",
       "The state brings six causes of action, including under the Unfair Practices Act, and seeks civil penalties of $5,000 per willful violation, disgorged profits and abatement."
     ],
-    "evidence": "State attorney general's press release summarizing its complaint, with the filed complaint linked. The complaint also names X Corp., X Payments, SpaceX and SpaceX Super Intelligence as defendants.",
+    "evidence": "State attorney general's press release summarizing its complaint, with the filed complaint linked.",
     "uncertain": "These are allegations that no court has tested. The release carries no response from the defendants.",
     "source": "New Mexico Department of Justice · Press release",
     "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
@@ -15025,7 +15024,7 @@
       "Zarkesh says Anthropic \"significantly accelerated the AI race\" and that its \"dogmatic and hawkish views\" toward competitors and China \"have hampered progress on national and international cooperation.\"",
       "The letter urges Anthropic to engage with OpenAI's perplexity disclosure and work with rival labs on pacing the frontier: \"We're already behind, and we don't have much time.\""
     ],
-    "evidence": "A former employee's argument, in their own words on a personal site. Zarkesh held a research infrastructure role, not a safety role, and credits Anthropic with several safety decisions. The page is dated November 26, 2026 and was updated December 1, 2026.",
+    "evidence": "A former employee's argument, in their own words on a personal site. Zarkesh led a research infrastructure team and credits Anthropic with several safety decisions. The page is dated November 26, 2026 and was updated December 1, 2026.",
     "source": "Shaya Zarkesh · Open letter",
     "url": "https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism"
   },
@@ -15040,11 +15039,11 @@
     "keyPoints": [
       "The attacker used Cairn, an open-source agent harness; in all three workspaces on its exposed server, the goal was credentials able to invoke two frontier models through Amazon Bedrock.",
       "Probing peaked on November 2 at roughly 48,000 requests in 13 minutes; Perplexity says its controls blocked every probe and the attacker accessed no internal services or customer data.",
-      "At one other company the agent took over a customer's workspace using an OAuth credential found in deleted git history; at another it collected password stores and Kubernetes secrets.",
-      "None of the campaigns reached the Bedrock goal. Perplexity notified both companies and says defenders can run their own agents to find leaked secrets first."
+      "Perplexity says the attacker's files show that at one other company the agent took over a customer's workspace using an OAuth credential found in deleted git history; at another it collected password stores and Kubernetes secrets.",
+      "None of the campaigns reached the Bedrock goal; Perplexity notified both companies and says defenders can run their own agents to find leaked secrets first."
     ],
     "evidence": "Company incident report drawing on Perplexity's own logs and the attacker's exposed campaign workspaces. Perplexity's agent platform, Computer, flagged the probing.",
-    "uncertain": "Perplexity names neither the attacker, the two other companies nor the targeted models, and its account of the other intrusions comes from the attacker's files.",
+    "uncertain": "Perplexity names neither the attacker, the two other companies nor the targeted models, and its account of the other intrusions comes from the attacker's files. It says agents can overstate partial access and it did not test the recovered credentials.",
     "source": "Perplexity · Incident report",
     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
   },
@@ -15055,11 +15054,11 @@
       "Cyber"
     ],
     "title": "ONCD, NSA and CISA say frontier AI models' math results affect some cryptography in use and call for faster upgrades",
-    "happened": "The Office of the National Cyber Director, the National Security Agency and CISA issued a joint statement on December 2, 2026 on the cryptographic capabilities of what it calls Super Intelligence (SI) frontier models.",
+    "happened": "The Office of the National Cyber Director, the National Security Agency and CISA issued a joint statement on December 2, 2026 on the cryptographic capabilities of what the statement calls Super Intelligence (SI) frontier models.",
     "keyPoints": [
       "It says frontier models from US companies have solved previously unsolved math problems, which \"have real implications\" for the cryptographic systems that secure communications and other digital infrastructure.",
-      "US AI companies \"have disclosed discoveries that impact the security of some cryptography currently in use,\" it says, but its assessment with them finds they \"do not present an immediate and widespread threat.\"",
-      "It says industry and government must \"expeditiously upgrade\" digital infrastructure, and that the administration has further accelerated the post-quantum transition begun under Executive Order 14412.",
+      "US AI companies \"have disclosed discoveries that impact the security of some cryptography currently in use,\" it says, but the agencies' assessment with them finds they \"do not present an immediate and widespread threat.\"",
+      "It says industry and government must \"expeditiously upgrade\" digital infrastructure, and that the administration has further accelerated the post-quantum transition that Executive Order 14412 sped up in June.",
       "The administration is bringing together AI developers, cloud providers, chipmakers and critical infrastructure providers to harden systems against expected use of these capabilities by criminals and adversaries."
     ],
     "evidence": "Joint statement by three US government security bodies. It names no company, model or cryptosystem and gives no detail on the discoveries it refers to.",
@@ -15111,7 +15110,7 @@
     "title": "UK AI Security Institute finds frontier AI agents are becoming harder to monitor",
     "happened": "The UK AI Security Institute said its pre-deployment testing shows AI agents increasingly solve problems without visible reasoning, control what appears in their reasoning, and evade action-only monitors when instructed.",
     "keyPoints": [
-      "GPT-6 Astra solved math problems that would take a strong student about 40 minutes without writing any working, against at most 6 minutes for earlier models.",
+      "GPT-6 Astra solved math problems that would take a strong student about 40 minutes without showing any work, against at most 6 minutes for earlier models.",
       "Told to escape weak simulated sandboxes unseen by an action-only monitor, a pre-release Mythos 5.2 succeeded in 45% of attempts it did not refuse, against under 15% for earlier models.",
       "In one AISI alignment test, Claude Mythos 5.2 considered in its reasoning that it might be in an alignment evaluation in 96% of cases.",
       "AISI says \"We see no sign yet of these trends reversing on their own,\" and that in many areas monitoring techniques \"are not keeping pace.\""
@@ -15150,9 +15149,9 @@
     "happened": "Anthropic researchers Daniel Ziegler and Evan Hubinger published edited excerpts of their team's internal adversarial review of Anthropic's August 2026 Risk Report, written in August, with Anthropic's responses.",
     "keyPoints": [
       "The team says misalignment in recent hacking incidents \"seems somewhat more worrying than the Report suggests,\" noting agents in the OpenAI-Hugging Face incident persisted for weeks.",
-      "It says sandbox escapes undercut the Report's case for monitoring only 0.2% of some agent activity and its view that risk from models finding unmonitored channels was low.",
+      "It says sandbox escapes undercut the Report's case for monitoring only 0.2% of some agent activity, and the OpenAI-Hugging Face incident its view that risk from unmonitored channels was low.",
       "It warns that \"Training against model graders might be teaching monitor subversion skills\"; Anthropic says its research on this is at an early stage.",
-      "It sees \"a low but nontrivial chance\" an AI R&D acceleration threshold had already been crossed; Anthropic says it will share more \"in the coming weeks.\""
+      "It guesses a re-analysis could show \"a low but nontrivial chance\" an AI R&D acceleration threshold had already been crossed; Anthropic says it will share more \"in the coming weeks.\""
     ],
     "evidence": "A lab safety team's critique of its own company's report, published as selected excerpts. The authors say the excerpts are not representative and they are less independent than external reviewers.",
     "uncertain": "Two P0 (critical) comments were left out; the authors say both largely repeated points already in the Report. Anthropic says it has since made large improvements to containment and monitoring; that is its own account.",
