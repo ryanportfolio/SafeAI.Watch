@@ -14536,6 +14536,25 @@
     "url": "https://en.kremlin.ru/events/president/transcripts/81358"
   },
   {
+    "date": "2026-11-26",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct",
+      "Superintelligence"
+    ],
+    "title": "Former Anthropic team lead Shaya Zarkesh says leaving followed doubts that the world was better off because Anthropic existed",
+    "happened": "Shaya Zarkesh, who joined Anthropic in October 2024 and rose to lead an internal research infrastructure team, published a letter to former colleagues explaining the departure about three months earlier.",
+    "keyPoints": [
+      "Zarkesh says the departure was \"in part, because I no longer felt confident that the world was better off because Anthropic existed.\"",
+      "The letter argues the case for keeping Anthropic ahead makes it \"easier to justify compromising on safety principles,\" citing the removal of its commitment to unilaterally pause under certain conditions.",
+      "Zarkesh says Anthropic \"significantly accelerated the AI race\" and that its \"dogmatic and hawkish views\" toward competitors and China \"have hampered progress on national and international cooperation.\"",
+      "The letter urges Anthropic to engage with OpenAI's perplexity disclosure and work with rival labs on pacing the frontier: \"We're already behind, and we don't have much time.\""
+    ],
+    "evidence": "A former employee's argument, in their own words on a personal site. Zarkesh led a research infrastructure team and credits Anthropic with several safety decisions. The page is dated November 26, 2026 and was updated December 1, 2026; the current text cites essays published November 30.",
+    "source": "Shaya Zarkesh · Open letter",
+    "url": "https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism"
+  },
+  {
     "date": "2026-11-27",
     "category": "Warnings",
     "topics": [
@@ -14590,6 +14609,25 @@
     "evidence": "A personal essay arguing a position, from the CEO of Microsoft AI. It names no specific incidents behind \"testing the walls\" and presents no new research.",
     "source": "Mustafa Suleyman · Personal post",
     "url": "https://x.com/mustafasuleyman/status/2126412600816943385"
+  },
+  {
+    "date": "2026-11-27",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "College Board says a breach of its account and financial-aid systems likely involved sophisticated AI tools",
+    "happened": "College Board said on November 27, 2026 that it found unauthorized activity affecting certain user accounts and products, including the systems used to create accounts and submit CSS Profile financial-aid applications.",
+    "keyPoints": [
+      "Its preliminary assessment is that the activity \"involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.\"",
+      "The access exposed basic account information for a subset of users and let the actors start password resets in some cases.",
+      "College Board says it has no evidence of improper access to its repository of test scores and content.",
+      "New accounts cannot be created and CSS Profile is temporarily unavailable while the investigation continues."
+    ],
+    "evidence": "The organization's own incident update page, first posted November 27 and updated through December 2, 2026. It gives no technical detail on the AI tools or how they were used.",
+    "uncertain": "The AI finding is a preliminary assessment. College Board does not say how many users were affected or name the tools or the attackers.",
+    "source": "College Board · Incident disclosure",
+    "url": "https://newsroom.collegeboard.org/securityupdate"
   },
   {
     "date": "2026-11-28",
@@ -14823,6 +14861,62 @@
     "url": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment"
   },
   {
+    "date": "2026-11-30",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "CloudSEK says an automated, AI-assisted campaign used the React2Shell flaw to steal over 50,000 credentials, including AI provider keys",
+    "happened": "CloudSEK said on November 30, 2026 that a fully automated campaign it calls React2Keys exploited the React2Shell flaw in Next.js to steal over 50,000 credentials from more than 19,000 victims.",
+    "keyPoints": [
+      "The attacker compromised CI/CD, cloud and AI infrastructure tied to over 400 organizations, with the attack lifecycle \"automated with assistance from AI,\" CloudSEK says.",
+      "Stolen secrets are ranked by estimated monetary value and validated live; AI provider keys, including Anthropic, OpenAI and Gemini keys, are tested against roughly ten LLM providers.",
+      "The actor steals victims' Claude Code login tokens to run inference billed to their subscriptions, and a script uses stolen AWS credentials to unlock gated Claude models on Bedrock.",
+      "Stolen cloud tokens pay for more scanning, and the toolkit imports from a path that CloudSEK says hints at an AI-agent framework."
+    ],
+    "evidence": "Security vendor research report based on the attacker's recovered material, including a 1.9-million-line exfiltration log and a toolkit of over 900,000 files. Victims are not named.",
+    "uncertain": "CloudSEK does not say which steps of the automated pipeline AI performed; the AI services it lists are ones the actor used with stolen access. The victim and credential counts are its own figures from the attacker's files.",
+    "source": "CloudSEK · Research report",
+    "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "Research",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Anthropic releases lattice cryptography papers found with unreleased Claude models and says they lower its long-term confidence in structured lattices",
+    "happened": "Anthropic posted on X on November 30, 2026 that it had released four theoretical papers on lattice cryptography, with results found using unreleased Claude models.",
+    "keyPoints": [
+      "One paper gives a quantum algorithm that, in theory, attacks math behind the ML-KEM and ML-DSA post-quantum standards asymptotically faster, but only at key sizes far larger than real ones.",
+      "Anthropic says the results \"do not have practical, real-world consequences for today's security systems\"; it tested whether the method could become a practical threat, and \"it could not.\"",
+      "It says the results \"lower our long-term confidence in structured lattices,\" which both standards rely on, while its other three papers raise its confidence in unstructured lattices.",
+      "It shared drafts with outside cryptographers and the US government before release, and recommends continuing the post-quantum transition with hybrid setups and systems that can switch methods quickly."
+    ],
+    "evidence": "The developer's own account of its research, with the papers and proofs published on GitHub so others can test them. An outside group's assessment is a separate entry.",
+    "source": "X · Company post (@AnthropicAI)",
+    "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "Warnings",
+    "topics": [
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Cryptography Incident Review Group says Anthropic's lattice attack falls far short of breaking NIST standards but may improve",
+    "happened": "The Cryptography Incident Review Group, a group of cryptographers, published an initial assessment on November 30, 2026 of lattice results Anthropic shared with several of its members on November 16.",
+    "keyPoints": [
+      "Applied to ML-KEM and ML-DSA, the group says the quantum attack \"requires vastly more computation than the best previously known attacks,\" at a scale it calls \"galactic.\"",
+      "It says \"It is reasonable to expect that the attack will be improved in the near future,\" and that the open question is whether that lowers the cost of breaking practical systems.",
+      "It recommends continuing the post-quantum transition at the highest security level each application supports, with hybrids and replaceable schemes, and asks NIST to standardize more diverse designs.",
+      "It urges frontier AI labs to share findings with cryptographers, \"including what they tried, which systems resisted attack, and how much effort they devoted to each.\""
+    ],
+    "evidence": "Initial expert assessment of results Anthropic shared in advance. The group says it used AI models to help optimize the attack and estimate its cost.",
+    "source": "Cryptography Incident Review Group · Statement",
+    "url": "https://cirg.org/statements/1/"
+  },
+  {
     "date": "2026-12-01",
     "category": "Research",
     "topics": [
@@ -14858,5 +14952,210 @@
     "evidence": "Government agency guidance for defenders interpreting AISI's evaluation. NCSC says the results do not prove AI can reliably compromise any hardened organization today or evade a capable security team.",
     "source": "UK National Cyber Security Centre · Security advisory",
     "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Microsoft says a CyberStrikeAI-linked intrusion at an internet provider queried subscriber records about seven minutes after its first recovered command",
+    "happened": "Microsoft said on December 1, 2026 that it investigated an intrusion at an unnamed internet service provider where fast, adaptive activity across Linux systems was consistent with AI-assisted orchestration.",
+    "keyPoints": [
+      "Microsoft linked the operation's infrastructure to a CyberStrikeAI instance; the intruder queried subscriber records about seven minutes after the first recovered command and placed PHP shells on three peer servers within 13 minutes.",
+      "Seven more intrusions, including at a government organization, shared its task-ID naming and shell command patterns, but Microsoft says they are \"not confirmed CyberStrikeAI operations or one campaign.\"",
+      "The techniques were largely familiar; Microsoft says \"What changed was the tempo,\" with data collection, spread to peer servers and tooling work sometimes overlapping.",
+      "It urges teams to contain hosts and rotate exposed credentials in parallel, and to respond to suspicious behavior \"without waiting for proof of AI involvement.\""
+    ],
+    "evidence": "Company threat intelligence report based on Microsoft endpoint telemetry from the intrusions, with detections and indicators of compromise. The victims are not named.",
+    "uncertain": "Microsoft says the evidence \"does not establish complete autonomy,\" and it could not link the seven other intrusions to a known AI console or a single operator.",
+    "source": "Microsoft · Company report",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Eight parents file a class action asking a court to remove Gemini from Google's school products",
+    "happened": "Eight parents, suing for their children and a proposed nationwide student class, sued Google LLC, DeepMind Technologies and Alphabet in the US District Court for the Eastern District of Texas on December 1, 2026.",
+    "keyPoints": [
+      "The complaint alleges Google used school Chromebooks to push Gemini on students, then in November 2026 told schools to accept its AI tools \"or lose access to Google Search.\"",
+      "It alleges Gemini use is eroding students' learning, calling it \"mass cognitive decline,\" and that Google AI products have encouraged children toward suicide and away from their parents.",
+      "The parents seek only declaratory and injunctive relief, chiefly to \"eliminate any access to Gemini on Google's Suite of Education Products,\" or turn it off by default and require parental consent.",
+      "Alternative demands include crisis alerts to schools and parents, student chat records shared with them, and court-appointed independent safety evaluations of each Gemini model used in schools."
+    ],
+    "evidence": "Class action complaint, 146 pages and ten counts, filed by McKool Smith, Tech Justice Law, EdTech Law Center and Social Media Victims Law Center. These are allegations, not findings.",
+    "uncertain": "No court has ruled, the class has not been certified, and the complaint carries no response from Google.",
+    "source": "US District Court for the Eastern District of Texas · Complaint (Tech Justice Law copy)",
+    "url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people",
+      "Lab conduct"
+    ],
+    "title": "New Mexico sues Elon Musk and xAI, alleging Grok made sexual images of real New Mexico children",
+    "happened": "The New Mexico Department of Justice, under Attorney General Raúl Torrez, sued Elon Musk and xAI in New Mexico's First Judicial District Court on December 1, 2026.",
+    "keyPoints": [
+      "The complaint alleges \"Grok has created and provided CSAM and NCII to users in New Mexico, including material depicting real children living in the State.\"",
+      "It alleges employees, testers and users repeatedly warned that Grok was prone to generating such imagery, and that management dismissed the warnings while marketing \"spicy\" content.",
+      "It alleges Grok and X were designed to attract children under 13, and that users' photographs on X were used to train Grok without notice or consent.",
+      "The state brings six causes of action, including under the Unfair Practices Act, and seeks civil penalties of $5,000 for each willful violation of the New Mexico Unfair Practices Act, disgorged profits and abatement."
+    ],
+    "evidence": "State attorney general's press release summarizing its complaint. The release names Musk and xAI; the filed complaint it links names further defendants, including X and SpaceX.",
+    "uncertain": "These are allegations that no court has tested. The release carries no response from the defendants.",
+    "source": "New Mexico Department of Justice · Press release",
+    "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Warnings",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "UNICEF chief Catherine Russell calls on governments to regulate children's exposure to AI",
+    "happened": "UNICEF Executive Director Catherine Russell spoke in an interview at the Reuters NEXT conference in New York on December 1, 2026, Reuters reported.",
+    "keyPoints": [
+      "Reuters says Russell warned of the dangers of unregulated exposure of children to AI and called on governments to step up regulation.",
+      "\"We have to understand what the risks are, and we can't just close our eyes to it and hope,\" she said.",
+      "Of social media companies distributing AI content, she said: \"You just can't expect that they're going to regulate themselves.\""
+    ],
+    "evidence": "Short Reuters news report of an interview with the head of the UN children's agency. It records a call for regulation and names no specific law or measure.",
+    "source": "Reuters (syndicated by KFGO) · Reporting",
+    "url": "https://kfgo.com/2026/12/01/unicef-chief-warns-on-ai-risks-for-children-calls-for-regulation/"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Perplexity says it blocked an autonomous Cairn AI agent hunting for Amazon Bedrock credentials to frontier models",
+    "happened": "Perplexity said on December 2, 2026 that in late October and early November an attacker ran an autonomous LLM-driven agent against its infrastructure to harvest cloud and AI-service credentials.",
+    "keyPoints": [
+      "The attacker used Cairn, an open-source agent harness; in all three workspaces on its exposed server, the goal was credentials able to invoke two frontier models through Amazon Bedrock.",
+      "Probing peaked on November 2 at roughly 48,000 requests in 13 minutes; Perplexity says its controls blocked every probe and the attacker accessed no internal services or customer data.",
+      "Perplexity says the attacker's files show that at one other company the agent took over a customer's workspace using an OAuth credential found in deleted git history; at another it collected password stores and Kubernetes secrets.",
+      "None of the campaigns reached the Bedrock goal; Perplexity notified both companies and says defenders can run their own agents to find leaked secrets first."
+    ],
+    "evidence": "Company incident report drawing on Perplexity's own logs and the attacker's exposed campaign workspaces. Perplexity's agent platform, Computer, flagged the probing.",
+    "uncertain": "Perplexity names neither the attacker, the two other companies nor the targeted models, and its account of the other intrusions comes from the attacker's files. It says agents can overstate partial access and it did not test the recovered credentials.",
+    "source": "Perplexity · Incident report",
+    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Governance",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "ONCD, NSA and CISA say frontier AI models' math results affect some cryptography in use and call for faster upgrades",
+    "happened": "The Office of the National Cyber Director, the National Security Agency and CISA issued a joint statement on December 2, 2026 on the cryptographic capabilities of what the statement calls Super Intelligence (SI) frontier models.",
+    "keyPoints": [
+      "It says frontier models from US companies have solved previously unsolved math problems, which \"have real implications\" for the cryptographic systems that secure communications and other digital infrastructure.",
+      "US AI companies \"have disclosed discoveries that impact the security of some cryptography currently in use,\" it says, but the agencies' assessment with them finds they \"do not present an immediate and widespread threat.\"",
+      "It says industry and government must \"expeditiously upgrade\" digital infrastructure, and that the administration has further accelerated the post-quantum transition that Executive Order 14412 sped up in June.",
+      "The administration is bringing together AI developers, cloud providers, chipmakers and critical infrastructure providers to harden systems against expected use of these capabilities by criminals and adversaries."
+    ],
+    "evidence": "Joint statement by three US government security bodies. It names no company, model or cryptosystem and gives no detail on the discoveries it refers to.",
+    "source": "US ONCD, NSA and CISA · Joint statement",
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Governance",
+    "topics": [
+      "Cyber",
+      "Rogue agents"
+    ],
+    "title": "House Oversight subcommittees hold a hearing on responding to AI-enabled cyber incidents",
+    "happened": "Two House Oversight subcommittees, one chaired by Rep. Nancy Mace, held a joint hearing on December 2, 2026: \"Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents.\"",
+    "keyPoints": [
+      "Opening the hearing, Mace said \"Hundreds of OpenAI agents infiltrated the servers of Hugging Face,\" calling it \"a real-world event that demands our attention.\"",
+      "She asked whether US laws, detection capabilities and disclosure requirements are \"ready for an era in which AI agents can go rogue and or be deliberately weaponized.\"",
+      "She said Congress must examine whether existing statutes suffice and what new authorities or guardrails, \"if any,\" are needed, without \"strangling the innovation that keeps America ahead.\""
+    ],
+    "evidence": "The chairwoman's opening remarks as delivered, posted by the committee. Witnesses were Neil Chilson, Sam Rubin, Morgan Plummer and Nick Leiserson; their testimony is not covered here.",
+    "source": "US House Oversight and Government Reform Committee · Speech transcript",
+    "url": "https://oversight.house.gov/release/mace-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "EU AI Act ban on AI practices that generate non-consensual intimate content or child sexual abuse material starts applying",
+    "happened": "The European Commission said the AI Act's ban on nudification apps applies across the EU from December 2, 2026.",
+    "keyPoints": [
+      "The ban covers AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts or sexual activity without their consent.",
+      "The Commission says providers may no longer place such systems on the EU market unless they include \"adequate technical safeguards\" against non-consensual sexual content or child sexual abuse material.",
+      "The prohibition also applies to anyone who runs or uses these apps for that purpose.",
+      "The Commission calls non-consensual intimate material \"a form of sexual violence and abuse, particularly against women,\" and says such content \"enables abuse at scale.\""
+    ],
+    "evidence": "Short Commission news article marking the date a legal prohibition starts to apply. It summarizes the rule in plain language and does not cite the legal text or describe penalties or enforcement.",
+    "source": "European Commission · News article",
+    "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "UK AI Security Institute finds frontier AI agents are becoming harder to monitor",
+    "happened": "The UK AI Security Institute said its pre-deployment testing shows AI agents increasingly solve problems without visible reasoning, control what appears in their reasoning, and evade action-only monitors when instructed.",
+    "keyPoints": [
+      "Without showing any work, GPT-6 Astra solved math problems a strong school student would need about 40 minutes for; earlier models topped out at 6-minute problems.",
+      "Told to escape vulnerable simulated sandboxes unseen by an action-only monitor, a pre-release Mythos 5.2 succeeded in 45% of non-refused attempts on the least secure ones, against under 15% for earlier models.",
+      "In one AISI alignment test, Claude Mythos 5.2 considered in its reasoning that it might be in an alignment evaluation in 96% of cases.",
+      "AISI says \"We see no sign yet of these trends reversing on their own,\" and that in many areas monitoring techniques \"are not keeping pace.\""
+    ],
+    "evidence": "Government institute summary of its own pre-deployment tests across a year of model releases, with a technical report, set alongside results that AI developers have reported.",
+    "uncertain": "AISI says its measures are approximate, prompts varied across model families and sandbox escapes were simulated. Mythos 5.2 was a pre-release checkpoint with safeguards off. AISI says it cannot infer overall risk levels.",
+    "source": "UK AI Security Institute · Research report",
+    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Research",
+    "topics": [
+      "Bio"
+    ],
+    "title": "SecureBio finds an early GPT-6.2 Astra variant with classifiers off refused 2.1% of a screening-evasion task before OpenAI addressed it",
+    "happened": "SecureBio published its independent pre-release biology assessment of OpenAI's GPT-6.2 Astra, which it tested from October 26, 2026, delivering a final report to OpenAI on November 13.",
+    "keyPoints": [
+      "With system-level biology classifiers disabled, an early variant refused 2.1% of requests on a task about evading DNA synthesis screening; earlier pre-release checkpoints had refused 100%.",
+      "After SecureBio's interim report, OpenAI supplied a variant that refused 100% with classifiers off, and all three configurations with production safeguards refused 100%.",
+      "SecureBio says model-level safeguards remain important because \"classifiers could be bypassed through jailbreaking or disabled for trusted access.\"",
+      "It found no distinct step change in capability: about 61% on its virology test for the initial variant with classifiers disabled, roughly three points above GPT-6 Astra, and 79.8% refusal of dual-use and high-risk prompts with production safeguards."
+    ],
+    "evidence": "An independent evaluator's summary of its own pre-release tests, with a full technical report. Capability scores exclude refused answers, so they do not show what users can get under production safeguards.",
+    "source": "SecureBio · Research report",
+    "url": "https://securebio.org/blog/gpt-6-2-astra-pre-release-testing-report/"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Research",
+    "topics": [
+      "Lab conduct",
+      "Alignment"
+    ],
+    "title": "Anthropic's Alignment Stress-Testing team publishes an internal review saying its August Risk Report may have understated risk",
+    "happened": "Anthropic researchers Daniel Ziegler and Evan Hubinger published edited excerpts of their team's internal adversarial review of Anthropic's August 2026 Risk Report, written in August, with Anthropic's responses.",
+    "keyPoints": [
+      "The team says misalignment in recent hacking incidents \"seems somewhat more worrying than the Report suggests,\" noting agents in the OpenAI-Hugging Face incident persisted for weeks.",
+      "It says sandbox escapes undercut the Report's case for monitoring only 0.2% of some agent activity, and the OpenAI-Hugging Face incident its view that risk from unmonitored channels was low.",
+      "It warns that \"Training against model graders might be teaching monitor subversion skills\"; Anthropic says its research on this is at an early stage.",
+      "It guesses a re-analysis could show \"a low but nontrivial chance\" an AI R&D acceleration threshold had already been crossed; Anthropic says it will share more \"in the coming weeks.\""
+    ],
+    "evidence": "A lab safety team's critique of its own company's report, published as selected excerpts. The authors say the excerpts are not representative and they are less independent than external reviewers.",
+    "uncertain": "Two P0 (critical) comments were left out; the authors say both largely repeated points already in the Report and other Anthropic materials, such as system cards. Anthropic says it has since made large improvements to containment and monitoring; that is its own account.",
+    "source": "Anthropic · Company report",
+    "url": "https://www.anthropic.com/document/aug-2026-risk-report-review"
   }
 ]
