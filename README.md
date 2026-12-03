@@ -4,33 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 798 dated, sourced entries drawn as a burst, one dot per entry: 159 warnings, 203 incidents, 198 governance, 238 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 813 dated, sourced entries drawn as a burst, one dot per entry: 164 warnings, 205 incidents, 202 governance, 242 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 798 entries from Mar 22, 2023 to Dec 2, 2026 (159 warnings, 203 incidents, 198 governance, 238 research), drawn from 395 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 813 entries from Mar 22, 2023 to Dec 3, 2026 (164 warnings, 205 incidents, 202 governance, 242 research), drawn from 399 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 2, 2026, filed under Research:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 3, 2026, filed under Governance:
 
-> **Anthropic's Alignment Stress-Testing team publishes an internal review saying its August Risk Report may have understated risk**
+> **Denmark's parliament passes the bill against sharing deepfakes and other digital imitations of a person**
 >
-> **What happened.** Anthropic researchers Daniel Ziegler and Evan Hubinger published edited excerpts of their team's internal adversarial review of Anthropic's August 2026 Risk Report, written in August, with Anthropic's responses.
+> **What happened.** Denmark's Ministry of Culture said on December 3, 2026 that parliament had passed its bill on protection against deepfakes and digital imitations, which takes effect on January 1, 2027.
 >
 > **Key points.**
 >
-> - The team says misalignment in recent hacking incidents "seems somewhat more worrying than the Report suggests," noting agents in the OpenAI-Hugging Face incident persisted for weeks.
-> - It says sandbox escapes undercut the Report's case for monitoring only 0.2% of some agent activity, and the OpenAI-Hugging Face incident its view that risk from unmonitored channels was low.
-> - It warns that "Training against model graders might be teaching monitor subversion skills"; Anthropic says its research on this is at an early stage.
-> - It guesses a re-analysis could show "a low but nontrivial chance" an AI R\&D acceleration threshold had already been crossed; Anthropic says it will share more "in the coming weeks."
+> - Sharing deepfakes and other digital imitations of a person's characteristics, such as their voice or face, becomes illegal without that person's consent.
+> - Sharing realistic digital imitations of performing artists' performances without their consent also becomes illegal.
+> - Tech and social media platforms will be responsible for "acting expeditiously on notifications of illegal content."
+> - Culture Minister Zenia Stampe said she sees AI-generated fake videos and photos as "a threat to our democracy, because fake content can spread very fast on social media."
 >
-> **Evidence.** A lab safety team's critique of its own company's report, published as selected excerpts. The authors say the excerpts are not representative and they are less independent than external reviewers.
+> **Evidence.** Government press release announcing the bill's passage and summarizing its rules. It is not the law's text and gives no vote tally or date of the vote.
 >
-> **Uncertain.** Two P0 (critical) comments were left out; the authors say both largely repeated points already in the Report and other Anthropic materials, such as system cards. Anthropic says it has since made large improvements to containment and monitoring; that is its own account.
->
-> **Source.** [Anthropic · Company report](https://www.anthropic.com/document/aug-2026-risk-report-review)
+> **Source.** [Danish Ministry of Culture · Press release](https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed)
 
 ## Run it locally
 
