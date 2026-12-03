@@ -4,31 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 811 dated, sourced entries drawn as a burst, one dot per entry: 163 warnings, 205 incidents, 201 governance, 242 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 810 dated, sourced entries drawn as a burst, one dot per entry: 163 warnings, 205 incidents, 200 governance, 242 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 811 entries from Mar 22, 2023 to Dec 3, 2026 (163 warnings, 205 incidents, 201 governance, 242 research), drawn from 398 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 810 entries from Mar 22, 2023 to Dec 3, 2026 (163 warnings, 205 incidents, 200 governance, 242 research), drawn from 398 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
 Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 3, 2026, filed under Governance:
 
-> **Denmark's parliament passes the bill against sharing deepfakes and other digital imitations of a person**
+> **UN General Assembly adopts the lethal autonomous weapons and military AI resolutions, and puts AI in nuclear command and control on its next agenda**
 >
-> **What happened.** Denmark's Ministry of Culture said on December 3, 2026 that parliament had passed its bill on protection against deepfakes and digital imitations, which takes effect on January 1, 2027.
+> **What happened.** At its 46th plenary meeting on December 3, 2026, the UN General Assembly adopted all 70 texts sent to it by its First Committee, including two on AI and weapons.
 >
 > **Key points.**
 >
-> - The ministry says sharing deepfakes and other digital imitations of a person's characteristics, such as their voice or face, will be illegal without that person's consent.
-> - Sharing realistic digital imitations of performing artists' performances without their consent also becomes illegal.
-> - Tech and social media platforms will be responsible for "acting expeditiously on notifications of illegal content."
-> - Culture Minister Zenia Stampe said she sees AI-generated fake videos and photos as "a threat to our democracy, because fake content can spread very fast on social media."
+> - The lethal autonomous weapons resolution passed 168 to 5 after 11 separate votes; the United States, Russia, Israel and North Korea were among those against, and China abstained.
+> - It asks states parties to the Convention on Certain Conventional Weapons to progress toward an instrument, building on measures from their expert group on these weapons.
+> - The military AI resolution passed 171 to 4 after 18 separate votes, with the United States, Russia, Israel and North Korea against and 5 abstentions.
+> - A Mexico-led decision, 137 to 7 with 30 abstentions, puts AI risks in nuclear command, control and communications on the next agenda; France, the UK and US opposed it.
 >
-> **Evidence.** Government press release announcing the bill's passage and summarizing its rules. It is not the law's text and gives no vote tally or date of the vote. It does not describe the law's exceptions.
+> **Evidence.** UN meetings coverage of the plenary votes, read in its French edition; the summary above is a translation. It reports vote counts and the texts' aims in brief.
 >
-> **Source.** [Danish Ministry of Culture · Press release](https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed)
+> **Source.** [United Nations · Press release](https://press.un.org/fr/2026/ag12813.doc.htm)
 
 ## Run it locally
 
