@@ -15263,7 +15263,7 @@
     "happened": "Mustafa Suleyman, CEO of Microsoft AI, was interviewed on The Axios Show, published on Axios's YouTube channel on December 2, 2026.",
     "keyPoints": [
       "Asked about aligned superintelligence, he says \"If we can't align it, we should not build it,\" and that systems not contained and aligned mean \"we should stop entirely.\"",
-      "With no technical brake in sight, he says pacing needs \"unilateral action by the leading labs,\" such as disclosing pretraining perplexity, and a US-China agreement.",
+      "Asked what would slow development, he says \"it's gonna be unilateral action by the leading labs,\" such as disclosing pretraining perplexity, and calls a US-China agreement \"the only path forward.\"",
       "He says \"there's no path forward without regulation over the next few years,\" backing pre-production testing and independent national technical bodies.",
       "He says machines that think they are conscious would be \"incredibly dangerous\" and make alignment \"10 times harder,\" disputing Anthropic's constitution."
     ],
@@ -15299,7 +15299,7 @@
       "Alignment"
     ],
     "title": "Anthropic's interpretability team shifts toward monitoring model internals, warning that reading model reasoning may catch less",
-    "happened": "Jack Lindsey published an update on December 3, 2026, saying Anthropic's interpretability team has moved from fully decomposing models toward safety work with impact within 6 to 18 months.",
+    "happened": "Jack Lindsey published an update on December 3, 2026, saying Anthropic's interpretability team has moved from fully decomposing models toward safety work with impact either immediately or within 6 to 18 months.",
     "keyPoints": [
       "The team is increasingly concerned that black-box monitoring will degrade \"because more of the model's thinking takes place internally without being verbalized.\"",
       "It says Claude Mythos 5.2 is \"much more capable than previous Claude models at solving problems without verbalizing its reasoning.\"",
@@ -15331,31 +15331,12 @@
   },
   {
     "date": "2026-12-03",
-    "category": "Governance",
-    "topics": [
-      "Lab conduct"
-    ],
-    "title": "DeepSeek publishes a systemic risk policy that can block open-weight release of its frontier-level models",
-    "happened": "DeepSeek published its AI Systemic Risk Management Policy Summary on December 3, 2026, covering cyber offense, chemical and biological risks, harmful manipulation and loss of control.",
-    "keyPoints": [
-      "DeepSeek says it remains \"committed to the open-weight approach\" and places each model in one of three tiers per risk domain, measured against leading open-weight and frontier models.",
-      "For the top tier, L3, \"Open-weight release may not proceed unless the red-line analysis concludes with an internally documented margin of safety.\"",
-      "Open-weight decisions rest on tests run with service-layer safeguards disabled, because those safeguards \"do not travel with released weights.\"",
-      "Open-weight release of a model at L2 or above needs approval from DeepSeek's AI Technology Ethics Committee, which has at least seven members."
-    ],
-    "evidence": "A voluntary company policy, not binding. It sets out a process, reports no evaluation results, and cites a Concordia AI and Shanghai AI Laboratory framework as one reference for its red-line analysis.",
-    "uncertain": "The policy does not say which tier any current DeepSeek model falls in, and says its red lines \"rest principally on expert judgment.\"",
-    "source": "DeepSeek · Policy report",
-    "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
-  },
-  {
-    "date": "2026-12-03",
     "category": "Warnings",
     "topics": [
       "Cyber"
     ],
     "title": "Cloudflare brings its full post-quantum deadline forward from 2029 to 2027, citing AI-accelerated research",
-    "happened": "Cloudflare said in a blog post on December 3, 2026 that it will be fully post-quantum in 2027, two years ahead of the 2029 date it announced last year.",
+    "happened": "Cloudflare said in a blog post on December 3, 2026 that it will be fully post-quantum in 2027, two years ahead of the 2029 date it announced earlier this year.",
     "keyPoints": [
       "Cloudflare says that besides quantum computers, \"AI-accelerated research has given us a second reason, and a reason to move faster.\"",
       "It says its own risk analysis over recent months and the December 2 joint statement from NSA, CISA and ONCD led it to bring the date forward.",
@@ -15379,7 +15360,7 @@
       "Licensed, independent monitors would work inside frontier AI companies with \"continuous access to internal systems,\" paid through a federal fund paid for by industry.",
       "Independent pre-deployment testing would cover chemical, biological, radiological or nuclear weapons, cyberattacks, automated AI research and loss of control; deployment would need Director-level approval.",
       "Developers would file safety plans setting danger thresholds and conditions to pause, and report critical safety incidents within 24 to 72 hours.",
-      "A new AI Assurance Office at Commerce could halt training or recall a model, with civil penalties of up to $1 million per violation per day."
+      "A new AI Assurance Office at Commerce could, in cases of imminent risk of severe harm, halt training or recall a model, with civil penalties of up to $1 million per violation per day."
     ],
     "evidence": "The senator's own press release, which links the bill text. It describes what the bill would do; Americans for Responsible Innovation and Encode AI endorse it.",
     "uncertain": "A proposal that has not passed. The release names no cosponsors, and the bill still has to clear committee and both chambers.",
