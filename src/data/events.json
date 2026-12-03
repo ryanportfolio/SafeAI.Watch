@@ -14536,6 +14536,25 @@
     "url": "https://en.kremlin.ru/events/president/transcripts/81358"
   },
   {
+    "date": "2026-11-26",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct",
+      "Superintelligence"
+    ],
+    "title": "Former Anthropic team lead Shaya Zarkesh says leaving followed doubts that the world was better off because Anthropic existed",
+    "happened": "Shaya Zarkesh, who joined Anthropic in October 2024 and rose to lead an internal research infrastructure team, published a letter to former colleagues explaining the departure about three months earlier.",
+    "keyPoints": [
+      "Zarkesh says the departure was \"in part, because I no longer felt confident that the world was better off because Anthropic existed.\"",
+      "The letter argues the case for keeping Anthropic ahead makes it \"easier to justify compromising on safety principles,\" citing the removal of its commitment to unilaterally pause under certain conditions.",
+      "Zarkesh says Anthropic \"significantly accelerated the AI race\" and that its \"dogmatic and hawkish views\" toward competitors and China \"have hampered progress on national and international cooperation.\"",
+      "The letter urges Anthropic to engage with OpenAI's perplexity disclosure and work with rival labs on pacing the frontier: \"We're already behind, and we don't have much time.\""
+    ],
+    "evidence": "A former employee's argument, in their own words on a personal site. Zarkesh led a research infrastructure team and credits Anthropic with several safety decisions. The page is dated November 26, 2026 and was updated December 1, 2026; the current text cites essays published November 30.",
+    "source": "Shaya Zarkesh · Open letter",
+    "url": "https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism"
+  },
+  {
     "date": "2026-11-27",
     "category": "Warnings",
     "topics": [
@@ -14940,7 +14959,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Microsoft says a CyberStrikeAI-linked intrusion at an internet provider reached subscriber records in about seven minutes",
+    "title": "Microsoft says a CyberStrikeAI-linked intrusion at an internet provider queried subscriber records about seven minutes after its first recovered command",
     "happened": "Microsoft said on December 1, 2026 that it investigated an intrusion at an unnamed internet service provider where fast, adaptive activity across Linux systems was consistent with AI-assisted orchestration.",
     "keyPoints": [
       "Microsoft linked the operation's infrastructure to a CyberStrikeAI instance; the intruder queried subscriber records about seven minutes after the first recovered command and placed PHP shells on three peer servers within 13 minutes.",
@@ -14985,9 +15004,9 @@
       "The complaint alleges \"Grok has created and provided CSAM and NCII to users in New Mexico, including material depicting real children living in the State.\"",
       "It alleges employees, testers and users repeatedly warned that Grok was prone to generating such imagery, and that management dismissed the warnings while marketing \"spicy\" content.",
       "It alleges Grok and X were designed to attract children under 13, and that users' photographs on X were used to train Grok without notice or consent.",
-      "The state brings six causes of action, including under the Unfair Practices Act, and seeks civil penalties of $5,000 per willful violation, disgorged profits and abatement."
+      "The state brings six causes of action, including under the Unfair Practices Act, and seeks civil penalties of $5,000 for each willful violation of the New Mexico Unfair Practices Act, disgorged profits and abatement."
     ],
-    "evidence": "State attorney general's press release summarizing its complaint, with the filed complaint linked.",
+    "evidence": "State attorney general's press release summarizing its complaint. The release names Musk and xAI; the filed complaint it links names further defendants, including X and SpaceX.",
     "uncertain": "These are allegations that no court has tested. The release carries no response from the defendants.",
     "source": "New Mexico Department of Justice · Press release",
     "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
@@ -15008,25 +15027,6 @@
     "evidence": "Short Reuters news report of an interview with the head of the UN children's agency. It records a call for regulation and names no specific law or measure.",
     "source": "Reuters (syndicated by KFGO) · Reporting",
     "url": "https://kfgo.com/2026/12/01/unicef-chief-warns-on-ai-risks-for-children-calls-for-regulation/"
-  },
-  {
-    "date": "2026-12-01",
-    "category": "Warnings",
-    "topics": [
-      "Lab conduct",
-      "Superintelligence"
-    ],
-    "title": "Former Anthropic team lead Shaya Zarkesh says leaving followed doubts that the world was better off because Anthropic existed",
-    "happened": "Shaya Zarkesh, who joined Anthropic in October 2024 and rose to lead an internal research infrastructure team, published a letter to former colleagues explaining the departure about three months earlier.",
-    "keyPoints": [
-      "Zarkesh says the departure was \"in part, because I no longer felt confident that the world was better off because Anthropic existed.\"",
-      "The letter argues the case for keeping Anthropic ahead makes it \"easier to justify compromising on safety principles,\" citing the removal of its commitment to unilaterally pause under certain conditions.",
-      "Zarkesh says Anthropic \"significantly accelerated the AI race\" and that its \"dogmatic and hawkish views\" toward competitors and China \"have hampered progress on national and international cooperation.\"",
-      "The letter urges Anthropic to engage with OpenAI's perplexity disclosure and work with rival labs on pacing the frontier: \"We're already behind, and we don't have much time.\""
-    ],
-    "evidence": "A former employee's argument, in their own words on a personal site. Zarkesh led a research infrastructure team and credits Anthropic with several safety decisions. The page is dated November 26, 2026 and was updated December 1, 2026.",
-    "source": "Shaya Zarkesh · Open letter",
-    "url": "https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism"
   },
   {
     "date": "2026-12-02",
@@ -15093,11 +15093,11 @@
     "happened": "The European Commission said the AI Act's ban on nudification apps applies across the EU from December 2, 2026.",
     "keyPoints": [
       "The ban covers AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts or sexual activity without their consent.",
-      "Providers may no longer place such systems on the EU market unless they include \"adequate technical safeguards\" against non-consensual sexual content or child sexual abuse material.",
+      "The Commission says providers may no longer place such systems on the EU market unless they include \"adequate technical safeguards\" against non-consensual sexual content or child sexual abuse material.",
       "The prohibition also applies to anyone who runs or uses these apps for that purpose.",
       "The Commission calls non-consensual intimate material \"a form of sexual violence and abuse, particularly against women,\" and says such content \"enables abuse at scale.\""
     ],
-    "evidence": "Short Commission news article marking the date a legal prohibition starts to apply. It does not cite the legal text or describe penalties or enforcement.",
+    "evidence": "Short Commission news article marking the date a legal prohibition starts to apply. It summarizes the rule in plain language and does not cite the legal text or describe penalties or enforcement.",
     "source": "European Commission · News article",
     "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en"
   },
@@ -15111,7 +15111,7 @@
     "happened": "The UK AI Security Institute said its pre-deployment testing shows AI agents increasingly solve problems without visible reasoning, control what appears in their reasoning, and evade action-only monitors when instructed.",
     "keyPoints": [
       "GPT-6 Astra solved math problems that would take a strong student about 40 minutes without showing any work, against at most 6 minutes for earlier models.",
-      "Told to escape weak simulated sandboxes unseen by an action-only monitor, a pre-release Mythos 5.2 succeeded in 45% of attempts it did not refuse, against under 15% for earlier models.",
+      "Told to escape vulnerable simulated sandboxes unseen by an action-only monitor, a pre-release Mythos 5.2 succeeded in 45% of non-refused attempts on the least secure ones, against under 15% for earlier models.",
       "In one AISI alignment test, Claude Mythos 5.2 considered in its reasoning that it might be in an alignment evaluation in 96% of cases.",
       "AISI says \"We see no sign yet of these trends reversing on their own,\" and that in many areas monitoring techniques \"are not keeping pace.\""
     ],
@@ -15132,7 +15132,7 @@
       "With system-level biology classifiers disabled, an early variant refused 2.1% of requests on a task about evading DNA synthesis screening; earlier pre-release checkpoints had refused 100%.",
       "After SecureBio's interim report, OpenAI supplied a variant that refused 100% with classifiers off, and all three configurations with production safeguards refused 100%.",
       "SecureBio says model-level safeguards remain important because \"classifiers could be bypassed through jailbreaking or disabled for trusted access.\"",
-      "It found no distinct step change in capability: about 61% on its virology test, roughly three points above GPT-6 Astra, and 79.8% refusal of dual-use and high-risk prompts with production safeguards."
+      "It found no distinct step change in capability: about 61% on its virology test for the initial variant with classifiers disabled, roughly three points above GPT-6 Astra, and 79.8% refusal of dual-use and high-risk prompts with production safeguards."
     ],
     "evidence": "An independent evaluator's summary of its own pre-release tests, with a full technical report. Capability scores exclude refused answers, so they do not show what users can get under production safeguards.",
     "source": "SecureBio · Research report",
