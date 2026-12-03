@@ -1,18 +1,40 @@
 [
   {
+    "date": "2026-12-02",
+    "summary": "The EU AI Act ban on nudification apps and AI-made child sexual abuse material starts applying, and ONCD, NSA and CISA call for faster cryptography upgrades. Perplexity says it blocked an autonomous Cairn AI agent, SecureBio tests GPT-6.2 Astra on biology, and AISI finds agents harder to monitor.",
+    "highlights": [
+      "2026-12-02-eu-ai-act-ban-on-nudification-apps-and-ai-made-child-sexual",
+      "2026-12-02-oncd-nsa-and-cisa-say-frontier-ai-models-math-results-affect",
+      "2026-12-02-perplexity-says-it-blocked-an-autonomous-cairn-ai-agent",
+      "2026-12-02-securebio-finds-an-early-gpt-6-2-astra-variant-with",
+      "2026-12-02-uk-ai-security-institute-finds-frontier-ai-agents-are"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "summary": "New Mexico sues Elon Musk and xAI, alleging Grok made sexual images of real New Mexico children, and Microsoft says a CyberStrikeAI-linked intrusion reached subscriber records in about seven minutes. AISI says GPT-6 Astra models solved its hardest simulated network, and the NCSC urges organizations to reassess risk.",
+    "highlights": [
+      "2026-12-01-new-mexico-sues-elon-musk-and-xai-alleging-grok-made-sexual",
+      "2026-12-01-microsoft-says-a-cyberstrikeai-linked-intrusion-at-an",
+      "2026-12-01-uk-ai-security-institute-says-gpt-6-astra-and-gpt-6-2-astra",
+      "2026-12-01-uk-ncsc-says-ai-s-offensive-cyber-capability-has-taken-a",
+      "2026-12-01-eight-parents-file-a-class-action-asking-a-court-to-remove"
+    ]
+  },
+  {
     "date": "2026-11-30",
-    "summary": "Canada detects unauthorized activity in government networks that appears to involve AI-enabled tools, and Anthropic delays pretraining its next model by at least six weeks. UK Prime Minister Andy Burnham creates an AI Cabinet Committee, CISA reports agentic AI attacks, and AISI directors warn AI could outpace control.",
+    "summary": "Canada detects unauthorized activity in government networks that appears to involve AI tools, and Anthropic delays pretraining its next model by at least six weeks. Prime Minister Andy Burnham creates an AI Cabinet Committee, CISA reports agentic AI attacks, and Anthropic releases lattice papers found with Claude.",
     "highlights": [
       "2026-11-30-government-of-canada-detects-unauthorized-activity-in-its",
       "2026-11-30-dario-amodei-says-anthropic-delayed-pretraining-its-next",
       "2026-11-30-uk-prime-minister-andy-burnham-proposes-four-ai-guardrails",
       "2026-11-30-cisa-says-it-has-responded-to-numerous-incidents-in-which",
-      "2026-11-30-uk-ai-security-institute-directors-warn-the-prime-minister"
+      "2026-11-30-anthropic-releases-lattice-cryptography-papers-found-with"
     ]
   },
   {
     "date": "2026-11-27",
-    "summary": "The Dutch NCSC says AI-driven attack frameworks such as ARTEX turn attacks that took days into minutes. Microsoft AI CEO Mustafa Suleyman proposes 10 engineering steps to contain AI systems, and Michael Nielsen takes down his neural networks book, saying frontier labs are knowingly endangering all of humanity."
+    "summary": "College Board says a breach of its account and financial-aid systems likely involved AI tools, and the Dutch NCSC says AI-driven attack frameworks turn attacks that took days into minutes. Microsoft AI CEO Mustafa Suleyman proposes 10 engineering steps to contain AI systems, and Michael Nielsen takes down his book."
   },
   {
     "date": "2026-11-26",
