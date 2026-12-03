@@ -21,12 +21,12 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > **Key points.**
 >
-> - Sharing deepfakes and other digital imitations of a person's characteristics, such as their voice or face, becomes illegal without that person's consent.
+> - The ministry says sharing deepfakes and other digital imitations of a person's characteristics, such as their voice or face, will be illegal without that person's consent.
 > - Sharing realistic digital imitations of performing artists' performances without their consent also becomes illegal.
 > - Tech and social media platforms will be responsible for "acting expeditiously on notifications of illegal content."
 > - Culture Minister Zenia Stampe said she sees AI-generated fake videos and photos as "a threat to our democracy, because fake content can spread very fast on social media."
 >
-> **Evidence.** Government press release announcing the bill's passage and summarizing its rules. It is not the law's text and gives no vote tally or date of the vote.
+> **Evidence.** Government press release announcing the bill's passage and summarizing its rules. It is not the law's text and gives no vote tally or date of the vote. It does not describe the law's exceptions.
 >
 > **Source.** [Danish Ministry of Culture · Press release](https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed)
 

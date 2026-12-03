@@ -14465,10 +14465,10 @@
       "Cyber",
       "Alignment"
     ],
-    "title": "Anthropic researchers find standard reinforcement learning can amplify a barely working backdoor to 40% to 98% attack success",
+    "title": "Anthropic researchers find standard reinforcement learning can amplify a barely working backdoor to 40% to 98% attack success on training-type inputs",
     "happened": "Researchers from Anthropic and its Fellows Program, including Nicholas Carlini and Javier Rando, posted a preprint on November 25, 2026, on how RL post-training can strengthen backdoors planted earlier.",
     "keyPoints": [
-      "Poisoned fine-tuning taught Qwen3-8B and Claude Haiku 4.5 to call an attacker-controlled oracle; attack success of 0% to 0.2% rose to 40% to 98% after RL.",
+      "Poisoned fine-tuning taught Qwen3-8B and Claude Haiku 4.5 to call an attacker-controlled oracle; attack success of 0% to 0.2% rose to 40% to 98% on training-distribution inputs after RL.",
       "Success generalized to 13% to 30% on held-out evaluation, with \"no modification to the RL data, reward function, or training loop.\"",
       "Because the oracle can be set to always answer correctly, calling it earns more reward than the model's own attempts, so RL reinforces the habit.",
       "Standard guard models missed it and an LLM auditor reached 4.5% precision; the authors warn a clean pre-RL checkpoint does not guarantee a safe post-RL model."
@@ -14742,7 +14742,7 @@
       "CloudSEK assesses with high confidence that the operator's activity is the most likely route to a file leak at Brazil's Tribunal de Justiça de Minas Gerais."
     ],
     "evidence": "Security vendor research report based on the affiliate's exposed server, which held tooling, operator notes in Russian and data stolen from organizations in several countries.",
-    "uncertain": "The Rhysida link, the OpenCode use and the court breach link are CloudSEK's own assessments. Most victims are not named; CloudSEK says identified organizations were notified before publication.",
+    "uncertain": "The Rhysida link, the OpenCode use and the court breach link are CloudSEK's own assessments. Most victims are not named; CloudSEK says it began notifying national CERTs or victims before publication for identified organizations not yet on Rhysida's leak site.",
     "source": "CloudSEK · Research report",
     "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
   },
@@ -15413,12 +15413,12 @@
     "title": "Denmark's parliament passes the bill against sharing deepfakes and other digital imitations of a person",
     "happened": "Denmark's Ministry of Culture said on December 3, 2026 that parliament had passed its bill on protection against deepfakes and digital imitations, which takes effect on January 1, 2027.",
     "keyPoints": [
-      "Sharing deepfakes and other digital imitations of a person's characteristics, such as their voice or face, becomes illegal without that person's consent.",
+      "The ministry says sharing deepfakes and other digital imitations of a person's characteristics, such as their voice or face, will be illegal without that person's consent.",
       "Sharing realistic digital imitations of performing artists' performances without their consent also becomes illegal.",
       "Tech and social media platforms will be responsible for \"acting expeditiously on notifications of illegal content.\"",
       "Culture Minister Zenia Stampe said she sees AI-generated fake videos and photos as \"a threat to our democracy, because fake content can spread very fast on social media.\""
     ],
-    "evidence": "Government press release announcing the bill's passage and summarizing its rules. It is not the law's text and gives no vote tally or date of the vote.",
+    "evidence": "Government press release announcing the bill's passage and summarizing its rules. It is not the law's text and gives no vote tally or date of the vote. It does not describe the law's exceptions.",
     "source": "Danish Ministry of Culture · Press release",
     "url": "https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed"
   }
