@@ -15252,26 +15252,6 @@
     "url": "https://arxiv.org/abs/2612.04113"
   },
   {
-    "date": "2026-12-02",
-    "category": "Warnings",
-    "topics": [
-      "Superintelligence",
-      "Alignment"
-    ],
-    "title": "Microsoft AI CEO Mustafa Suleyman tells Axios that superintelligence that cannot be aligned should not be built",
-    "happened": "Mustafa Suleyman, CEO of Microsoft AI, was interviewed on The Axios Show, published on Axios's YouTube channel on December 2, 2026.",
-    "keyPoints": [
-      "Asked about aligned superintelligence, he says \"If we can't align it, we should not build it,\" and that systems not contained and aligned mean \"we should stop entirely.\"",
-      "Asked what would slow development, he says \"it's gonna be unilateral action by the leading labs,\" such as disclosing pretraining perplexity, and calls a US-China agreement \"the only path forward.\"",
-      "He says \"there's no path forward without regulation over the next few years,\" backing pre-production testing and independent national technical bodies.",
-      "He says machines that think they are conscious would be \"incredibly dangerous\" and make alignment \"10 times harder,\" disputing Anthropic's constitution."
-    ],
-    "evidence": "A video interview in which a lab head states his views and argues for them. He presents no new research or data.",
-    "uncertain": "Quotes come from auto-generated captions, which mark speaker changes but not names. The video's description names Suleyman and interviewer Ina Fried; each quote falls in an answer to her. The footage was not watched.",
-    "source": "Axios · Video interview",
-    "url": "https://www.youtube.com/watch?v=-IHgoWzVN2U"
-  },
-  {
     "date": "2026-12-03",
     "category": "Research",
     "topics": [
