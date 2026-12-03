@@ -15089,7 +15089,7 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "EU AI Act ban on nudification apps and AI-made child sexual abuse material starts applying",
+    "title": "EU AI Act ban on AI practices that generate non-consensual intimate content or child sexual abuse material starts applying",
     "happened": "The European Commission said the AI Act's ban on nudification apps applies across the EU from December 2, 2026.",
     "keyPoints": [
       "The ban covers AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts or sexual activity without their consent.",
@@ -15110,7 +15110,7 @@
     "title": "UK AI Security Institute finds frontier AI agents are becoming harder to monitor",
     "happened": "The UK AI Security Institute said its pre-deployment testing shows AI agents increasingly solve problems without visible reasoning, control what appears in their reasoning, and evade action-only monitors when instructed.",
     "keyPoints": [
-      "GPT-6 Astra solved math problems that would take a strong student about 40 minutes without showing any work, against at most 6 minutes for earlier models.",
+      "Without showing any work, GPT-6 Astra solved math problems a strong school student would need about 40 minutes for; earlier models topped out at 6-minute problems.",
       "Told to escape vulnerable simulated sandboxes unseen by an action-only monitor, a pre-release Mythos 5.2 succeeded in 45% of non-refused attempts on the least secure ones, against under 15% for earlier models.",
       "In one AISI alignment test, Claude Mythos 5.2 considered in its reasoning that it might be in an alignment evaluation in 96% of cases.",
       "AISI says \"We see no sign yet of these trends reversing on their own,\" and that in many areas monitoring techniques \"are not keeping pace.\""
@@ -15154,7 +15154,7 @@
       "It guesses a re-analysis could show \"a low but nontrivial chance\" an AI R&D acceleration threshold had already been crossed; Anthropic says it will share more \"in the coming weeks.\""
     ],
     "evidence": "A lab safety team's critique of its own company's report, published as selected excerpts. The authors say the excerpts are not representative and they are less independent than external reviewers.",
-    "uncertain": "Two P0 (critical) comments were left out; the authors say both largely repeated points already in the Report. Anthropic says it has since made large improvements to containment and monitoring; that is its own account.",
+    "uncertain": "Two P0 (critical) comments were left out; the authors say both largely repeated points already in the Report and other Anthropic materials, such as system cards. Anthropic says it has since made large improvements to containment and monitoring; that is its own account.",
     "source": "Anthropic · Company report",
     "url": "https://www.anthropic.com/document/aug-2026-risk-report-review"
   }

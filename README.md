@@ -28,7 +28,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > **Evidence.** A lab safety team's critique of its own company's report, published as selected excerpts. The authors say the excerpts are not representative and they are less independent than external reviewers.
 >
-> **Uncertain.** Two P0 (critical) comments were left out; the authors say both largely repeated points already in the Report. Anthropic says it has since made large improvements to containment and monitoring; that is its own account.
+> **Uncertain.** Two P0 (critical) comments were left out; the authors say both largely repeated points already in the Report and other Anthropic materials, such as system cards. Anthropic says it has since made large improvements to containment and monitoring; that is its own account.
 >
 > **Source.** [Anthropic · Company report](https://www.anthropic.com/document/aug-2026-risk-report-review)
 
