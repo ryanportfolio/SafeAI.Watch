@@ -15268,7 +15268,7 @@
       "He says machines that think they are conscious would be \"incredibly dangerous\" and make alignment \"10 times harder,\" disputing Anthropic's constitution."
     ],
     "evidence": "A video interview in which a lab head states his views and argues for them. He presents no new research or data.",
-    "uncertain": "Quotes come from YouTube's auto-generated captions, which mark speaker changes but carry no names, and were not checked against the footage.",
+    "uncertain": "Quotes come from auto-generated captions, which mark speaker changes but not names. The video's description names Suleyman and interviewer Ina Fried; each quote falls in an answer to her. The footage was not watched.",
     "source": "Axios · Video interview",
     "url": "https://www.youtube.com/watch?v=-IHgoWzVN2U"
   },
