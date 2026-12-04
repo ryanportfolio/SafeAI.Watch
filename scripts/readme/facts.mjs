@@ -26,8 +26,11 @@ export function loadFacts() {
   // Stable date order; ties keep file order.
   const ordered = events.map((e, i) => ({ ...e, i })).sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.i - b.i));
   const byCategory = Object.fromEntries(CATEGORIES.map((c) => [c, ordered.filter((e) => e.category === c).length]));
-  // Publisher is the part of `source` before " · " (e.g. "RAND · Research report").
-  const publishers = new Set(events.map((e) => e.source.split(' · ')[0].trim())).size;
+  // Publisher is the part of `source` before " · " (e.g. "RAND · Research report"),
+  // without a trailing "(syndicated by …)" or "(republished by …)" note, so a
+  // syndicated copy counts under its original publisher.
+  const publisherOf = (source) => source.split(' · ')[0].replace(/\s*\((?:syndicated|republished) by [^)]*\)$/i, '').trim();
+  const publishers = new Set(events.map((e) => publisherOf(e.source))).size;
   const years = {};
   for (const e of ordered) years[e.date.slice(0, 4)] = (years[e.date.slice(0, 4)] || 0) + 1;
   return {
