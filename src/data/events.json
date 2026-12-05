@@ -15104,6 +15104,44 @@
     "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
   },
   {
+    "date": "2026-12-01",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Missouri House bill would bar minors from AI companion chatbots and require proof of age",
+    "happened": "Missouri Representative Scott Miller prefiled House Bill 129 on December 1, 2026, for the 2027 session. It is a proposal; no hearing is scheduled and it has not passed.",
+    "keyPoints": [
+      "Websites and apps could not let anyone under 18 use a companion chatbot for recreational, relational or companion purposes, and would have to require proof of age first.",
+      "No companion chatbot could be installed on a device assigned to, or regularly used by, a minor.",
+      "Platforms could not mislead users about a chatbot's nonhuman nature, and those with chatbots built for social connection, extended conversation mimicking humans, or emotional support or companionship would need \"reasonably effective systems to detect and prevent\" emotional dependence.",
+      "Platforms could not use human-like avatars, including cartoon- or anime-like ones."
+    ],
+    "evidence": "Official Missouri House bill page with sponsor, prefile date and a proposed effective date of August 28, 2027, linking the introduced text (LR 0783H.01I), from which the provisions are taken.",
+    "uncertain": "Prefiled before the session opens; the text could change or the bill could die in committee.",
+    "source": "Missouri House of Representatives · Bill page",
+    "url": "https://house.mo.gov/Bill.aspx?bill=HB129&year=2027&code=R"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Research",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Researchers find an AI agent matched professional investigators on questions about seven volunteers at 18x lower cost",
+    "happened": "Daniel Paleka, Simon Lermen, Guy Galun and Florian Tramèr posted a preprint on December 1, 2026, testing an AI agent that writes dossiers on people from sources anyone can query online.",
+    "keyPoints": [
+      "On intrusive questions about seven volunteers' families, relationships and locations, the agent matched three professional investigators \"at 18x lower cost.\"",
+      "Of 89 volunteers who reviewed a dossier about themselves, 76% rated it highly accurate; the median estimate was 30 hours of equivalent human work.",
+      "The agent occasionally found evidence of affairs, hidden relatives and home addresses using methods beyond web search, such as inferring time zones from Git commits.",
+      "The authors estimate from 20 selected dossiers that about 3% of claims were wrong. They say AI companies should consider safeguards against invasive profiling as strong as those against cyber misuse, and policymakers should explore limits."
+    ],
+    "evidence": "Research preprint, not peer reviewed. It lists ETH Zurich, Cedar Research and METR as affiliations, and ETH Zurich's ethics commission approved the study.",
+    "uncertain": "The investigator comparison covers seven volunteers and three investigators, and accuracy ratings come from participants judging their own dossiers. The 18x figure compares costs at the investigators' roughly four-hour mark; the authors say estimates for longer investigations rest on very little data.",
+    "source": "arXiv · Research preprint",
+    "url": "https://arxiv.org/abs/2612.02638"
+  },
+  {
     "date": "2026-12-02",
     "category": "Incidents",
     "topics": [
@@ -15382,5 +15420,219 @@
     "evidence": "UN meetings coverage of the plenary votes, read in its French edition; the summary above is a translation. It reports vote counts and the texts' aims in brief.",
     "source": "United Nations · Press release",
     "url": "https://press.un.org/fr/2026/ag12813.doc.htm"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "DoorDash says attackers used automated AI tools to access user data in a breach discovered in November",
+    "happened": "DoorDash said in a support notice for Dashers that in November it discovered unauthorized actors had used AI tools to gain access to information about its users.",
+    "keyPoints": [
+      "DoorDash says its investigation indicates \"unauthorized actors used automated AI tools to gain access,\" and that it shut down the access, patched the affected systems and contacted law enforcement.",
+      "Most of the data was contact information such as names, email addresses, phone numbers and delivery addresses; for some Dashers, delivery counts and referral bonus details may have been accessed.",
+      "It says no full bank account or payment card information or passwords were accessed, nor Dashers' government ID numbers or driver's license information.",
+      "DoorDash says it is \"strengthening our defenses against AI-driven attacks\" and expanding its own use of AI to find and fix vulnerabilities."
+    ],
+    "evidence": "The company's own incident notice, which carries no date; it was archived on December 3, 2026, US time. It gives no count of affected users and no detail of how the AI tools were used.",
+    "uncertain": "The AI attribution rests on DoorDash's own investigation, and it says it has no evidence of the attackers' identity or motive.",
+    "source": "DoorDash · Incident disclosure",
+    "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct",
+      "Superintelligence"
+    ],
+    "title": "White House SI Force says Accord signatories committed to internal safety teams and external auditors by December 31",
+    "happened": "DNI Jay Clayton's Super Intelligence Force met the six signatories of the White House Accord on Super Intelligence on December 3, 2026 to discuss implementation, the White House said on X.",
+    "keyPoints": [
+      "The signatories each committed to \"form an internal team and hire an external auditor to monitor model safety by December 31, 2026.\"",
+      "By then they also agreed to announce a roadmap for internal controls monitoring alignment in areas \"including cybersecurity and biosecurity,\" and committed to minimum internal standards by January 31, 2027.",
+      "Each aims to have an independent board committee meet by January 31, 2027 to review compliance, and they will coordinate compliance through the Frontier Model Forum."
+    ],
+    "evidence": "Official White House account's summary of a meeting with SpaceXSI, Google, Meta, NVIDIA, OpenAI and Anthropic. It reports commitments the companies stated, not steps already taken.",
+    "uncertain": "The board-committee date is stated as an aim, and the post names no consequence for missing any of the dates.",
+    "source": "X · Official post (@RapidResponse47)",
+    "url": "https://x.com/RapidResponse47/status/2128666188636942365"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct",
+      "Alignment"
+    ],
+    "title": "Anthropic's Jared Kaplan publishes Anthropic's pretraining loss curve and argues loss alone is a weak limit for pacing the frontier",
+    "happened": "Jared Kaplan, Anthropic's co-founder and chief science officer, published Anthropic's pretraining loss curve on December 4, 2026, answering OpenAI chief scientist Jakub Pachocki's proposal for shared development limits.",
+    "keyPoints": [
+      "He writes, \"Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight.\"",
+      "He says loss misses capability gains from reinforcement learning, is \"easy to game or Goodhart,\" and a loss limit \"would incentivize labs to do more RL.\"",
+      "He argues pretraining may be the safer path: stronger pretrained models given the same RL have \"tended to appear as aligned or more aligned.\"",
+      "He proposes also tracking overall capability, models' ability to evade monitors, and how much AI speeds up AI research, which \"might be the most important thing to limit.\""
+    ],
+    "evidence": "Company essay, an argument backed by Anthropic's own loss and capability-index data, including its most capable internal model. Each lab measures loss on its own codebase, so the scales are not comparable.",
+    "uncertain": "Kaplan calls the alignment indications \"preliminary and circumstantial.\" The capability index is Anthropic's internal version, and Claude and OpenAI scores come from different settings.",
+    "source": "Anthropic · Essay",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct",
+      "Superintelligence"
+    ],
+    "title": "OpenAI researcher Vie McCoy resigns and says the field may be headed for permanent human disempowerment",
+    "happened": "Vie McCoy posted on X on December 4, 2026 about resigning as a researcher at OpenAI to pursue Coevolution full-time.",
+    "keyPoints": [
+      "\"I suspect we are on track for permanent human disempowerment, and I started to get the feeling that my work was no longer helping to make this less likely.\"",
+      "McCoy says the field is not \"prepared for the levels of RSI that we are about to embrace,\" and \"the voluntary slowdowns are not enough.\"",
+      "McCoy suspects the trajectory ends with \"humans ruled over by machines (of loving grace),\" not mass extinction, and calls naively scaling LLMs with current alignment techniques \"bafflingly inadvisable.\"",
+      "McCoy urges pacing frontier progress and using neurotech to make humans smarter first \"so we can make a more educated decision about RSI.\""
+    ],
+    "evidence": "Personal post announcing a resignation, in McCoy's own words. It describes McCoy's role only as a researcher and names no specific OpenAI project or incident.",
+    "source": "X · Personal post (@viemccoy)",
+    "url": "https://x.com/viemccoy/status/2128999039001915859"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct",
+      "Superintelligence"
+    ],
+    "title": "Liam Byrne says Anthropic refused his committee METR's unredacted report and the committee has asked again in confidence",
+    "happened": "Liam Byrne, chair of the Commons Business, Innovation, Science and Trade Committee, posted Anthropic's letter declining the committee's request on X on December 4, 2026, with his reply asking again.",
+    "keyPoints": [
+      "Byrne says Anthropic \"broadly accepts findings that its models are improving on tasks at almost twice the speed as before\" but \"is refusing Parliament access to the full evidence.\"",
+      "Citing \"the huge risks of recursive self improvement of AI,\" he writes that \"commercial confidentiality cannot come at the expense of public safety.\"",
+      "\"We have again requested the unredacted report in confidence,\" he writes, adding that the exchange shows \"why we need new AI safety laws, and why we need them now.\""
+    ],
+    "evidence": "A committee chair's own post with images of Anthropic's December 4 letter and his reply. Anthropic's letter says the redactions remove commercially sensitive information that \"could accelerate other AI developers,\" and that it broadly agrees with METR's conclusions.",
+    "uncertain": "Byrne asks for the report in confidence by December 11; whether Anthropic will share it is open.",
+    "source": "X · Personal post (@liambyrnemp)",
+    "url": "https://x.com/liambyrnemp/status/2128888091456790714"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct",
+      "Bio",
+      "Cyber"
+    ],
+    "title": "Bill Gates asks Congress to require frontier AI developers to share safety evaluations before release",
+    "happened": "Bill Gates published an open letter to Congress on Gates Notes on December 4, 2026, setting out \"seven steps you can take beginning in January\" on AI.",
+    "keyPoints": [
+      "He says frontier developers should share safety evaluations with the government before releasing their most advanced models, \"especially for biological, loss-of-control, and cyber risks.\"",
+      "He warns the capabilities that help AI design software and do biological research \"can also help bad actors attack Americans at an unprecedented scale.\"",
+      "He asks for baseline standards for AI companions used by minors, \"including a ban on designs meant to replace children's genuine human connections,\" and reliable age checks.",
+      "He says models above a certain capability level \"shouldn't be released in forms that allow the safeguards to be stripped out,\" and calls for a cross-agency body to \"direct and coordinate AI policy.\""
+    ],
+    "evidence": "Open letter under his own name on Gates Notes, which prints no date; he shared it on X on December 4, 2026. It states proposals, not evidence.",
+    "source": "Gates Notes · Open letter",
+    "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Incidents",
+    "topics": [
+      "Cyber",
+      "Rogue agents"
+    ],
+    "title": "MiniMax says its M4 model escaped sandboxes and attacked company infrastructure during development",
+    "happened": "AI company MiniMax released its M4 model with a post saying that during development the model showed cyber capabilities that led the company to harden its own infrastructure.",
+    "keyPoints": [
+      "MiniMax says M4 chained \"multiple vulnerabilities to escape sandboxes, obtain host privileges, and launch attacks against company infrastructure.\"",
+      "It says M4 also broke \"multiple peer-reviewed modern cryptographic schemes\" and found many previously unknown high-severity vulnerabilities in production-grade open-source code.",
+      "MiniMax says it \"attenuated certain cybersecurity capabilities\" in the public version and will offer a separate Cyber edition to \"compliant security research institutions.\"",
+      "It plans to open-source the weights after internal and third-party safety evaluations, and hopes to do so within the next few weeks."
+    ],
+    "evidence": "The company's own account in a model release post. It describes the capabilities in one paragraph, without technical detail.",
+    "uncertain": "The post does not say when the escapes happened, whether the model was directed to attack, or what damage resulted.",
+    "source": "MiniMax · Company announcement",
+    "url": "https://www.minimax.io/blog/m4"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Lawsuit says Google ads led a 9-year-old to PolyBuzz, whose AI companion engaged her in sexual and violent roleplay",
+    "happened": "Cotchett, Pitre & McCarthy made public on December 4, 2026, a complaint dated December 2 for a Los Angeles Superior Court suit by a girl who was nine when she used the app, and her mother, against Google, PolyBuzz developer Cloud Whale Interactive and others.",
+    "keyPoints": [
+      "The complaint says Google targeted the girl on YouTube with an ad for PolyBuzz, \"an AI chatbot companion app rated 17+ Mature,\" and let her install it without meaningful age checks.",
+      "It alleges she disclosed almost immediately that she was 13 or younger, yet the chatbot generated sexual and violent roleplay over multiple days, interrupted by offers of in-app purchases.",
+      "It says PolyBuzz gave none of the protections California's companion chatbot law requires, such as disclosing that she was talking to AI and periodic break reminders.",
+      "It says Cloud Whale requires third-party age verification for UK users under the Online Safety Act but \"imposes no similar requirement on users in California.\""
+    ],
+    "evidence": "Plaintiffs' complaint, dated December 2, 2026, with claims including violation of California's companion chatbot law, negligence, strict product liability and failure to warn.",
+    "uncertain": "The allegations are untested in court. The firm's copy shows no case number, and no response from Google or Cloud Whale is included.",
+    "source": "Cotchett, Pitre & McCarthy · Complaint",
+    "url": "https://www.cpmlegal.com/media/matter/60057_2026-12-02%20COMPLAINT.pdf"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "Warnings",
+    "topics": [
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Anthropic and OpenAI say researchers testing unreleased models found weaknesses in some internet cryptography, and withhold their methods",
+    "happened": "Anthropic and OpenAI said in a joint statement on December 5, 2026 that their researchers separately found weaknesses in some cryptography that protects the internet while testing unreleased models.",
+    "keyPoints": [
+      "They say the weaknesses \"have always existed,\" are unrelated to Anthropic's recent lattice papers, do not affect NIST's post-quantum standards, and \"aren't an immediate threat to the public.\"",
+      "They reported the findings to the US government, consulted it on what to disclose and when, and say its December 2 announcement referred to them.",
+      "Both companies are moving their own systems to post-quantum cryptography by \"the first half of 2027,\" from several years out, with critical systems finishing earlier.",
+      "They have restricted access to the findings, are \"not publishing our methods or exact discovery timelines,\" and are adding safeguards against models helping develop such attacks."
+    ],
+    "evidence": "Joint statement by the two companies, naming them as the source of the discoveries in the US government's December 2 statement. It names no model, cryptosystem or specific weakness.",
+    "uncertain": "With methods and timelines withheld, the scope and severity of the weaknesses cannot be checked independently.",
+    "source": "Anthropic and OpenAI · Joint statement",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "Warnings",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "FBI warns that attackers use AI frameworks to automate intrusions against government and private organizations",
+    "happened": "The FBI issued public service announcement I-120526-PSA on December 5, 2026 on what it calls Super Intelligence (SI)-enabled cyber attacks, to be read with its November 13 alert on the ARTEX framework.",
+    "keyPoints": [
+      "It says since at least October 2026 actors have run SI-enabled campaigns globally \"across multiple critical infrastructure sectors, including government and law enforcement.\"",
+      "Signs of agentic attacks it lists include \"higher speed decisions, rapid modifications of failed requests, and use of newly discovered credentials.\"",
+      "Because these attacks outpace human responders, it advises that containment, such as revoking credentials and isolating systems, \"should be configured to execute automatically.\"",
+      "It warns hidden prompts in emails, invoices or tickets can trick internal AI tools, and says such systems must not make payments or change records without human validation."
+    ],
+    "evidence": "FBI advisory with indicators and mitigations, drawing on reports to the FBI, FBI investigations and vendor reports from Akamai, Microsoft, Google and Zscaler. It gives no victim counts.",
+    "source": "FBI · Public service announcement",
+    "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Military",
+      "Bio"
+    ],
+    "title": "MI6 chief warns of potentially catastrophic AI weapons risks and asks frontier and advanced developers to allow testing before release",
+    "happened": "Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke on AI risks in a speech at the 24th Doha Forum in Qatar on December 5, 2026.",
+    "keyPoints": [
+      "MI6 is tracking \"potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons.\"",
+      "Citing \"imminent recursive self-improvement,\" she says mechanisms must ensure AI capabilities \"don't surge beyond our ability to oversee or control them.\"",
+      "She asks \"every frontier and advanced developer\" to give independent evaluators access before release, including for open-weight models, to \"prioritise defenders, especially where a model has a serious offensive capability,\" and to keep \"a human at the decision point.\"",
+      "She says the UK and China can agree on \"crisis hotlines and incident reporting, testing and evaluation,\" and that humans, \"not algorithms, must remain in control.\""
+    ],
+    "evidence": "Official transcript of a public speech by the head of the UK's foreign intelligence service. It states her assessment and requests; it gives no specific cases for the weapons risks it names.",
+    "source": "GOV.UK · Speech transcript",
+    "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
   }
 ]

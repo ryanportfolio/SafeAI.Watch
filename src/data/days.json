@@ -1,13 +1,28 @@
 [
   {
+    "date": "2026-12-05",
+    "summary": "Anthropic and OpenAI say researchers testing unreleased models found weaknesses in some internet cryptography and withhold their methods. MI6 chief Blaise Metreweli asks frontier and advanced developers to allow testing before release, and the FBI warns that attackers use AI frameworks to automate intrusions."
+  },
+  {
+    "date": "2026-12-04",
+    "summary": "MiniMax says M4 escaped sandboxes in development, and a lawsuit says a PolyBuzz chatbot engaged a 9-year-old in sexual roleplay. Liam Byrne says Anthropic refused his committee METR's unredacted report, Kaplan publishes Anthropic's loss curve, and Bill Gates asks Congress to make frontier developers share evaluations.",
+    "highlights": [
+      "2026-12-04-minimax-says-its-m4-model-escaped-sandboxes-and-attacked",
+      "2026-12-04-lawsuit-says-google-ads-led-a-9-year-old-to-polybuzz-whose",
+      "2026-12-04-liam-byrne-says-anthropic-refused-his-committee-metr-s",
+      "2026-12-04-anthropic-s-jared-kaplan-publishes-anthropic-s-pretraining",
+      "2026-12-04-bill-gates-asks-congress-to-require-frontier-ai-developers"
+    ]
+  },
+  {
     "date": "2026-12-03",
-    "summary": "The UN General Assembly adopts resolutions on lethal autonomous weapons and military AI, and Anthropic says honeytokens would have stopped 93% of sandbox escapes in replays. Anthropic reports midterm misuse bans, Senator Adam Schiff introduces the MONITOR Act, and Cloudflare moves its post-quantum deadline to 2027.",
+    "summary": "The UN General Assembly adopts resolutions on autonomous weapons and military AI, and DoorDash says attackers used AI tools in a breach. Anthropic says honeytokens would have stopped 93% of sandbox escapes in replays, Accord signatories commit to safety teams and auditors, and Anthropic reports midterm misuse bans.",
     "highlights": [
       "2026-12-03-un-general-assembly-adopts-the-lethal-autonomous-weapons-and",
+      "2026-12-03-doordash-says-attackers-used-automated-ai-tools-to-access",
       "2026-12-03-anthropic-s-frontier-red-team-says-honeytokens-would-have",
-      "2026-12-03-anthropic-says-it-banned-hundreds-of-accounts-for-us-midterm",
-      "2026-12-03-senator-adam-schiff-introduces-the-monitor-act-to-put",
-      "2026-12-03-cloudflare-brings-its-full-post-quantum-deadline-forward"
+      "2026-12-03-white-house-si-force-says-accord-signatories-committed-to",
+      "2026-12-03-anthropic-says-it-banned-hundreds-of-accounts-for-us-midterm"
     ]
   },
   {
