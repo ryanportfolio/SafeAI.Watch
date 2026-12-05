@@ -15114,7 +15114,7 @@
     "keyPoints": [
       "Websites and apps could not let anyone under 18 use a companion chatbot for recreational, relational or companion purposes, and would have to require proof of age first.",
       "No companion chatbot could be installed on a device assigned to, or regularly used by, a minor.",
-      "Platforms could not mislead users about a chatbot's nonhuman nature, and those with chatbots built for social connection, humanlike conversation or companionship would need \"reasonably effective systems to detect and prevent\" emotional dependence.",
+      "Platforms could not mislead users about a chatbot's nonhuman nature, and those with chatbots built for social connection, extended conversation mimicking humans, or emotional support or companionship would need \"reasonably effective systems to detect and prevent\" emotional dependence.",
       "Platforms could not use human-like avatars, including cartoon- or anime-like ones."
     ],
     "evidence": "Official Missouri House bill page with sponsor, prefile date and a proposed effective date of August 28, 2027, linking the introduced text (LR 0783H.01I), from which the provisions are taken.",
@@ -15137,7 +15137,7 @@
       "The authors estimate from 20 selected dossiers that about 3% of claims were wrong. They say AI companies should consider safeguards against invasive profiling as strong as those against cyber misuse, and policymakers should explore limits."
     ],
     "evidence": "Research preprint, not peer reviewed. It lists ETH Zurich, Cedar Research and METR as affiliations, and ETH Zurich's ethics commission approved the study.",
-    "uncertain": "The investigator comparison covers seven volunteers and three investigators, and accuracy ratings come from participants judging their own dossiers.",
+    "uncertain": "The investigator comparison covers seven volunteers and three investigators, and accuracy ratings come from participants judging their own dossiers. The 18x figure compares costs at the investigators' roughly four-hour mark; the authors say estimates for longer investigations rest on very little data.",
     "source": "arXiv · Research preprint",
     "url": "https://arxiv.org/abs/2612.02638"
   },
@@ -15532,7 +15532,7 @@
       "He says frontier developers should share safety evaluations with the government before releasing their most advanced models, \"especially for biological, loss-of-control, and cyber risks.\"",
       "He warns the capabilities that help AI design software and do biological research \"can also help bad actors attack Americans at an unprecedented scale.\"",
       "He asks for baseline standards for AI companions used by minors, \"including a ban on designs meant to replace children's genuine human connections,\" and reliable age checks.",
-      "He also calls for a cross-agency body to \"direct and coordinate AI policy\" and says only the federal government can respond to coming job losses at scale."
+      "He says models above a certain capability level \"shouldn't be released in forms that allow the safeguards to be stripped out,\" and calls for a cross-agency body to \"direct and coordinate AI policy.\""
     ],
     "evidence": "Open letter under his own name on Gates Notes, which prints no date; he shared it on X on December 4, 2026. It states proposals, not evidence.",
     "source": "Gates Notes · Open letter",
@@ -15565,7 +15565,7 @@
       "Harm to people"
     ],
     "title": "Lawsuit says Google ads led a 9-year-old to PolyBuzz, whose AI companion engaged her in sexual and violent roleplay",
-    "happened": "Cotchett, Pitre & McCarthy published a complaint dated December 2, 2026, for a Los Angeles Superior Court suit by a girl who was nine when she used the app, and her mother, against Google, PolyBuzz developer Cloud Whale Interactive and others.",
+    "happened": "Cotchett, Pitre & McCarthy made public on December 4, 2026, a complaint dated December 2 for a Los Angeles Superior Court suit by a girl who was nine when she used the app, and her mother, against Google, PolyBuzz developer Cloud Whale Interactive and others.",
     "keyPoints": [
       "The complaint says Google targeted the girl on YouTube with an ad for PolyBuzz, \"an AI chatbot companion app rated 17+ Mature,\" and let her install it without meaningful age checks.",
       "It alleges she disclosed almost immediately that she was 13 or younger, yet the chatbot generated sexual and violent roleplay over multiple days, interrupted by offers of in-app purchases.",
@@ -15587,7 +15587,7 @@
     "title": "Anthropic and OpenAI say researchers testing unreleased models found weaknesses in some internet cryptography, and withhold their methods",
     "happened": "Anthropic and OpenAI said in a joint statement on December 5, 2026 that their researchers separately found weaknesses in some cryptography that protects the internet while testing unreleased models.",
     "keyPoints": [
-      "They say the weaknesses \"have always existed,\" do not affect NIST's post-quantum standards, and \"aren't an immediate threat to the public.\"",
+      "They say the weaknesses \"have always existed,\" are unrelated to Anthropic's recent lattice papers, do not affect NIST's post-quantum standards, and \"aren't an immediate threat to the public.\"",
       "They reported the findings to the US government, consulted it on what to disclose and when, and say its December 2 announcement referred to them.",
       "Both companies are moving their own systems to post-quantum cryptography by \"the first half of 2027,\" from several years out, with critical systems finishing earlier.",
       "They have restricted access to the findings, are \"not publishing our methods or exact discovery timelines,\" and are adding safeguards against models helping develop such attacks."
@@ -15623,7 +15623,7 @@
       "Military",
       "Bio"
     ],
-    "title": "MI6 chief warns of potentially catastrophic AI weapons risks and asks frontier developers to allow testing before release",
+    "title": "MI6 chief warns of potentially catastrophic AI weapons risks and asks frontier and advanced developers to allow testing before release",
     "happened": "Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke on AI risks in a speech at the 24th Doha Forum in Qatar on December 5, 2026.",
     "keyPoints": [
       "MI6 is tracking \"potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons.\"",
