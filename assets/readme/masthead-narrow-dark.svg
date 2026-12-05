@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 790" width="390" height="790" role="img" aria-label="Keeping watch on AI. A burst chart of the SafeAI.watch record: 823 dated, sourced entries from Mar 2023 to Dec 2026, one dot each: 169 warnings, 207 incidents, 203 governance, 244 research. Distance from the centre is the entry's date; dashed rings mark January 1. The record is a selection, so density shows what it covers, not how often things happen.">
-<title>Keeping watch on AI. A burst chart of the SafeAI.watch record: 823 dated, sourced entries from Mar 2023 to Dec 2026, one dot each: 169 warnings, 207 incidents, 203 governance, 244 research. Distance from the centre is the entry's date; dashed rings mark January 1. The record is a selection, so density shows what it covers, not how often things happen.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 790" width="390" height="790" role="img" aria-label="Keeping watch on AI. A burst chart of the SafeAI.watch record: 823 dated, sourced entries from Mar 2023 to Dec 2026, one dot each: 169 warnings, 208 incidents, 203 governance, 243 research. Distance from the centre is the entry's date; dashed rings mark January 1. The record is a selection, so density shows what it covers, not how often things happen.">
+<title>Keeping watch on AI. A burst chart of the SafeAI.watch record: 823 dated, sourced entries from Mar 2023 to Dec 2026, one dot each: 169 warnings, 208 incidents, 203 governance, 243 research. Distance from the centre is the entry's date; dashed rings mark January 1. The record is a selection, so density shows what it covers, not how often things happen.</title>
 <style>text{font-kerning:normal}.serif{font-family:Newsreader,Georgia,'Times New Roman',Times,serif}.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:.08em}
 @keyframes d0{0%,3.8%{opacity:0}5.9%,83.8%{opacity:1}88.8%,100%{opacity:0}}.d0{animation:d0 16s linear infinite}
 @keyframes d1{0%,3.8%{opacity:0}6%,83.8%{opacity:1}88.8%,100%{opacity:0}}.d1{animation:d1 16s linear infinite}
@@ -1217,6 +1217,7 @@
 <line class="d805" x1="195" y1="488" x2="283.5" y2="596.1" stroke="#5b5752" stroke-width=".8"/>
 <line class="d808" x1="195" y1="488" x2="323.5" y2="543" stroke="#5b5752" stroke-width=".8"/>
 <line class="d813" x1="195" y1="488" x2="248.1" y2="617.3" stroke="#5b5752" stroke-width=".8"/>
+<line class="d819" x1="195" y1="488" x2="301.9" y2="578.3" stroke="#5b5752" stroke-width=".8"/>
 <line class="d2" x1="195" y1="488" x2="172.7" y2="510.3" stroke="#5b5752" stroke-width=".8"/>
 <line class="d7" x1="195" y1="488" x2="169.1" y2="570.1" stroke="#5b5752" stroke-width=".8"/>
 <line class="d11" x1="195" y1="488" x2="115.6" y2="530.2" stroke="#5b5752" stroke-width=".8"/>
@@ -1663,7 +1664,6 @@
 <line class="d803" x1="195" y1="488" x2="144.1" y2="357.9" stroke="#5b5752" stroke-width=".8"/>
 <line class="d804" x1="195" y1="488" x2="89.8" y2="396.1" stroke="#5b5752" stroke-width=".8"/>
 <line class="d806" x1="195" y1="488" x2="59.1" y2="455.1" stroke="#5b5752" stroke-width=".8"/>
-<line class="d819" x1="195" y1="488" x2="121.1" y2="369.2" stroke="#5b5752" stroke-width=".8"/>
 <circle class="d0" data-cat="Warnings" cx="202.1" cy="480.9" r="3.6" fill="#e5a700"/>
 <circle class="d1" data-cat="Warnings" cx="200" cy="472.1" r="3.6" fill="#e5a700"/>
 <circle class="d4" data-cat="Warnings" cx="239.6" cy="464.3" r="3.6" fill="#e5a700"/>
@@ -2040,6 +2040,7 @@
 <circle class="d805" data-cat="Incidents" cx="283.5" cy="596.1" r="3.6" fill="#ff7733"/>
 <circle class="d808" data-cat="Incidents" cx="323.5" cy="543" r="3.6" fill="#ff7733"/>
 <circle class="d813" data-cat="Incidents" cx="248.1" cy="617.3" r="3.6" fill="#ff7733"/>
+<circle class="d819" data-cat="Incidents" cx="301.9" cy="578.3" r="3.6" fill="#ff7733"/>
 <circle class="d2" data-cat="Governance" cx="172.7" cy="510.3" r="3.6" fill="#f4f4e7"/>
 <circle class="d7" data-cat="Governance" cx="169.1" cy="570.1" r="3.6" fill="#f4f4e7"/>
 <circle class="d11" data-cat="Governance" cx="115.6" cy="530.2" r="3.6" fill="#f4f4e7"/>
@@ -2486,7 +2487,6 @@
 <circle class="d803" data-cat="Research" cx="144.1" cy="357.9" r="3.6" fill="#a89a1a"/>
 <circle class="d804" data-cat="Research" cx="89.8" cy="396.1" r="3.6" fill="#a89a1a"/>
 <circle class="d806" data-cat="Research" cx="59.1" cy="455.1" r="3.6" fill="#a89a1a"/>
-<circle class="d819" data-cat="Research" cx="121.1" cy="369.2" r="3.6" fill="#a89a1a"/>
 <rect x="167.5" y="445.1" width="55" height="11" fill="#292623"/><text class="mono" x="195" y="453.9" font-size="9" text-anchor="middle" fill="#a9a79c">JAN 2024</text>
 <rect x="167.5" y="410" width="55" height="11" fill="#292623"/><text class="mono" x="195" y="418.7" font-size="9" text-anchor="middle" fill="#a9a79c">JAN 2025</text>
 <rect x="167.5" y="375" width="55" height="11" fill="#292623"/><text class="mono" x="195" y="383.7" font-size="9" text-anchor="middle" fill="#a9a79c">JAN 2026</text>
@@ -2498,8 +2498,8 @@
 <text class="mono" x="32" y="664" font-size="9.5" fill="#a9a79c">823 ENTRIES · 402 PUBLISHERS · MAR 2023 TO DEC 2026</text>
 <text class="mono" x="32" y="680" font-size="9.5" fill="#a9a79c">ONE DOT PER ENTRY · FARTHER OUT = NEWER</text>
 <text class="mono" x="32" y="696" font-size="9.5" fill="#a9a79c">A SELECTION · DENSITY SHOWS COVERAGE, NOT FREQUENCY</text>
-<circle cx="36" cy="728.5" r="4.2" fill="#a89a1a"/><text class="mono" x="46" y="732" font-size="10.5" fill="#f4f4e7">RESEARCH <tspan fill="#c9c8bc">244</tspan></text>
+<circle cx="36" cy="728.5" r="4.2" fill="#a89a1a"/><text class="mono" x="46" y="732" font-size="10.5" fill="#f4f4e7">RESEARCH <tspan fill="#c9c8bc">243</tspan></text>
 <circle cx="206" cy="728.5" r="4.2" fill="#e5a700"/><text class="mono" x="216" y="732" font-size="10.5" fill="#f4f4e7">WARNINGS <tspan fill="#c9c8bc">169</tspan></text>
 <circle cx="36" cy="752.5" r="4.2" fill="#f4f4e7"/><text class="mono" x="46" y="756" font-size="10.5" fill="#f4f4e7">GOVERNANCE <tspan fill="#c9c8bc">203</tspan></text>
-<circle cx="206" cy="752.5" r="4.2" fill="#ff7733"/><text class="mono" x="216" y="756" font-size="10.5" fill="#f4f4e7">INCIDENTS <tspan fill="#c9c8bc">207</tspan></text>
+<circle cx="206" cy="752.5" r="4.2" fill="#ff7733"/><text class="mono" x="216" y="756" font-size="10.5" fill="#f4f4e7">INCIDENTS <tspan fill="#c9c8bc">208</tspan></text>
 </svg>
