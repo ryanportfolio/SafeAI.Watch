@@ -4,31 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 810 dated, sourced entries drawn as a burst, one dot per entry: 163 warnings, 205 incidents, 200 governance, 242 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 823 dated, sourced entries drawn as a burst, one dot per entry: 169 warnings, 207 incidents, 203 governance, 244 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 810 entries from Mar 22, 2023 to Dec 3, 2026 (163 warnings, 205 incidents, 200 governance, 242 research), drawn from 398 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 823 entries from Mar 22, 2023 to Dec 5, 2026 (169 warnings, 207 incidents, 203 governance, 244 research), drawn from 402 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 3, 2026, filed under Governance:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 5, 2026, filed under Warnings:
 
-> **UN General Assembly adopts the lethal autonomous weapons and military AI resolutions, and puts AI in nuclear command and control on its next agenda**
+> **MI6 chief warns of catastrophic AI weapons risks and asks developers to allow testing before release**
 >
-> **What happened.** At its 46th plenary meeting on December 3, 2026, the UN General Assembly adopted all 70 texts sent to it by its First Committee, including two on AI and weapons.
+> **What happened.** Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke on AI risks in a speech at the 24th Doha Forum in Qatar on December 5, 2026.
 >
 > **Key points.**
 >
-> - The lethal autonomous weapons resolution passed 168 to 5 after 11 separate votes; the United States, Russia, Israel and North Korea were among those against, and China abstained.
-> - It asks states parties to the Convention on Certain Conventional Weapons to progress toward an instrument, building on measures from their expert group on these weapons.
-> - The military AI resolution passed 171 to 4 after 18 separate votes, with the United States, Russia, Israel and North Korea against and 5 abstentions.
-> - A Mexico-led decision, 137 to 7 with 30 abstentions, puts AI risks in nuclear command, control and communications on the next agenda; France, the UK and US opposed it.
+> - MI6 is tracking "potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons."
+> - Citing "imminent recursive self-improvement," she says mechanisms must ensure AI capabilities "don't surge beyond our ability to oversee or control them."
+> - She asks developers to give independent evaluators access before release, including for open-weight models, because "Released models cannot be recalled," and to keep "a human at the decision point."
+> - She says the UK and China can agree on "crisis hotlines and incident reporting, testing and evaluation," and that humans, "not algorithms, must remain in control."
 >
-> **Evidence.** UN meetings coverage of the plenary votes, read in its French edition; the summary above is a translation. It reports vote counts and the texts' aims in brief.
+> **Evidence.** Official transcript of a public speech by the head of the UK's foreign intelligence service. It states her assessment and requests; it gives no specific cases for the weapons risks it names.
 >
-> **Source.** [United Nations · Press release](https://press.un.org/fr/2026/ag12813.doc.htm)
+> **Source.** [GOV.UK · Speech transcript](https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026)
 
 ## Run it locally
 
