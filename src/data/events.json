@@ -15114,7 +15114,7 @@
     "keyPoints": [
       "Websites and apps could not let anyone under 18 use a companion chatbot for recreational, relational or companion purposes, and would have to require proof of age first.",
       "No companion chatbot could be installed on a device assigned to, or regularly used by, a minor.",
-      "For all users, platforms could not mislead people about a chatbot's nonhuman nature and would need systems to detect and prevent emotional dependence on it.",
+      "Platforms could not mislead users about a chatbot's nonhuman nature, and those with chatbots built for social connection, humanlike conversation or companionship would need systems to prevent emotional dependence.",
       "Platforms could not use human-like avatars, including cartoon- or anime-like ones."
     ],
     "evidence": "Official Missouri House bill page with sponsor, prefile date and a proposed effective date of August 28, 2027, linking the introduced text (LR 0783H.01I), from which the provisions are taken.",
@@ -15299,13 +15299,13 @@
     "happened": "Cotchett, Pitre & McCarthy published a complaint dated December 2, 2026, for a Los Angeles Superior Court suit by a girl who was nine when she used the app, and her mother, against Google, PolyBuzz developer Cloud Whale Interactive and others.",
     "keyPoints": [
       "The complaint says Google targeted the girl on YouTube with an ad for PolyBuzz, \"an AI chatbot companion app rated 17+ Mature,\" and let her install it without meaningful age checks.",
-      "It alleges she told the chatbot she was under 13 almost immediately, yet it generated sexual and violent roleplay over multiple days, interrupted by offers of in-app purchases.",
+      "It alleges she disclosed almost immediately that she was 13 or younger, yet the chatbot generated sexual and violent roleplay over multiple days, interrupted by offers of in-app purchases.",
       "It says PolyBuzz gave none of the protections California's companion chatbot law requires, such as disclosing that she was talking to AI and periodic break reminders.",
       "It says Cloud Whale requires third-party age verification for UK users under the Online Safety Act but \"imposes no similar requirement on users in California.\""
     ],
     "evidence": "Plaintiffs' complaint, dated December 2, 2026, with claims including violation of California's companion chatbot law, negligence, strict product liability and failure to warn.",
     "uncertain": "The allegations are untested in court. The firm's copy shows no case number, and no response from Google or Cloud Whale is included.",
-    "source": "Superior Court of California · Complaint (Cotchett, Pitre & McCarthy copy)",
+    "source": "Cotchett, Pitre & McCarthy · Complaint",
     "url": "https://www.cpmlegal.com/media/matter/60057_2026-12-02%20COMPLAINT.pdf"
   },
   {
@@ -15532,7 +15532,7 @@
       "Citing \"the huge risks of recursive self improvement of AI,\" he writes that \"commercial confidentiality cannot come at the expense of public safety.\"",
       "\"We have again requested the unredacted report in confidence,\" he writes, adding that the exchange shows \"why we need new AI safety laws, and why we need them now.\""
     ],
-    "evidence": "A committee chair's own post with images of Anthropic's December 4 letter and his reply. Anthropic's letter says the redactions remove commercially sensitive information and that it broadly agrees with METR's conclusions.",
+    "evidence": "A committee chair's own post with images of Anthropic's December 4 letter and his reply. Anthropic's letter says the redactions remove commercially sensitive information that \"could accelerate other AI developers,\" and that it broadly agrees with METR's conclusions.",
     "uncertain": "Byrne asks for the report in confidence by December 11; whether Anthropic will share it is open.",
     "source": "X · Personal post (@liambyrnemp)",
     "url": "https://x.com/liambyrnemp/status/2128888091456790714"
