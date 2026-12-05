@@ -15128,13 +15128,13 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "Researchers find AI agents match professional investigators at profiling people from public sources at 18x lower cost",
+    "title": "Researchers find an AI agent matched professional investigators on questions about seven volunteers at 18x lower cost",
     "happened": "Daniel Paleka, Simon Lermen, Guy Galun and Florian Tramèr posted a preprint on December 1, 2026, testing an AI agent that writes dossiers on people from sources anyone can query online.",
     "keyPoints": [
       "On intrusive questions about seven volunteers' families, relationships and locations, the agent matched three professional investigators \"at 18x lower cost.\"",
       "Of 89 volunteers who reviewed a dossier about themselves, 76% rated it highly accurate; the median estimate was 30 hours of equivalent human work.",
       "The agent occasionally found evidence of affairs, hidden relatives and home addresses using methods beyond web search, such as inferring time zones from Git commits.",
-      "The authors estimate from 20 selected dossiers that about 3% of claims were wrong. The authors say AI companies should consider safeguards against invasive profiling as strong as those against cyber misuse, and policymakers should explore limits."
+      "The authors estimate from 20 selected dossiers that about 3% of claims were wrong. They say AI companies should consider safeguards against invasive profiling as strong as those against cyber misuse, and policymakers should explore limits."
     ],
     "evidence": "Research preprint, not peer reviewed. It lists ETH Zurich, Cedar Research and METR as affiliations, and ETH Zurich's ethics commission approved the study.",
     "uncertain": "The investigator comparison covers seven volunteers and three investigators, and accuracy ratings come from participants judging their own dossiers.",
@@ -15454,7 +15454,7 @@
       "It says no full bank account or payment card information or passwords were accessed, nor Dashers' government ID numbers or driver's license information.",
       "DoorDash says it is \"strengthening our defenses against AI-driven attacks\" and expanding its own use of AI to find and fix vulnerabilities."
     ],
-    "evidence": "The company's own incident notice. It gives no count of affected users and no detail of how the AI tools were used.",
+    "evidence": "The company's own incident notice, which carries no date; it was archived on December 3, 2026, US time. It gives no count of affected users and no detail of how the AI tools were used.",
     "uncertain": "The AI attribution rests on DoorDash's own investigation, and it says it has no evidence of the attackers' identity or motive.",
     "source": "DoorDash · Incident disclosure",
     "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident"
@@ -15604,7 +15604,7 @@
       "Cyber"
     ],
     "title": "FBI warns that attackers use AI frameworks to automate intrusions against government and private organizations",
-    "happened": "The FBI issued public service announcement I-120526-PSA on December 5, 2026 on what it calls Super Intelligence (SI)-enabled cyber attacks, updating its November 13 alert on the ARTEX framework.",
+    "happened": "The FBI issued public service announcement I-120526-PSA on December 5, 2026 on what it calls Super Intelligence (SI)-enabled cyber attacks, to be read with its November 13 alert on the ARTEX framework.",
     "keyPoints": [
       "It says since at least October 2026 actors have run SI-enabled campaigns globally \"across multiple critical infrastructure sectors, including government and law enforcement.\"",
       "Signs of agentic attacks it lists include \"higher speed decisions, rapid modifications of failed requests, and use of newly discovered credentials.\"",
@@ -15628,7 +15628,7 @@
     "keyPoints": [
       "MI6 is tracking \"potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons.\"",
       "Citing \"imminent recursive self-improvement,\" she says mechanisms must ensure AI capabilities \"don't surge beyond our ability to oversee or control them.\"",
-      "She asks developers to give independent evaluators access before release, including for open-weight models, because \"Released models cannot be recalled,\" and to keep \"a human at the decision point.\"",
+      "She asks developers to give independent evaluators access before release, including for open-weight models, to \"prioritise defenders, especially where a model has a serious offensive capability,\" and to keep \"a human at the decision point.\"",
       "She says the UK and China can agree on \"crisis hotlines and incident reporting, testing and evaluation,\" and that humans, \"not algorithms, must remain in control.\""
     ],
     "evidence": "Official transcript of a public speech by the head of the UK's foreign intelligence service. It states her assessment and requests; it gives no specific cases for the weapons risks it names.",

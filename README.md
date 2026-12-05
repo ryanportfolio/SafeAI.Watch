@@ -23,7 +23,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > - MI6 is tracking "potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons."
 > - Citing "imminent recursive self-improvement," she says mechanisms must ensure AI capabilities "don't surge beyond our ability to oversee or control them."
-> - She asks developers to give independent evaluators access before release, including for open-weight models, because "Released models cannot be recalled," and to keep "a human at the decision point."
+> - She asks developers to give independent evaluators access before release, including for open-weight models, to "prioritise defenders, especially where a model has a serious offensive capability," and to keep "a human at the decision point."
 > - She says the UK and China can agree on "crisis hotlines and incident reporting, testing and evaluation," and that humans, "not algorithms, must remain in control."
 >
 > **Evidence.** Official transcript of a public speech by the head of the UK's foreign intelligence service. It states her assessment and requests; it gives no specific cases for the weapons risks it names.
