@@ -837,7 +837,7 @@
 <text class="serif" x="44" y="240" font-size="17.5" fill="#605b55">entry links its original source, gives its key</text>
 <text class="serif" x="44" y="265" font-size="17.5" fill="#605b55">points, and separates what happened from what</text>
 <text class="serif" x="44" y="290" font-size="17.5" fill="#605b55">the evidence shows.</text>
-<text class="mono" x="44" y="335" font-size="10" fill="#605b55">823 ENTRIES · 403 PUBLISHERS · MAR 2023 TO DEC 2026</text>
+<text class="mono" x="44" y="335" font-size="10" fill="#605b55">823 ENTRIES · 404 PUBLISHERS · MAR 2023 TO DEC 2026</text>
 <text class="mono" x="44" y="351" font-size="10" fill="#605b55">ONE DOT PER ENTRY · FARTHER OUT = NEWER</text>
 <text class="mono" x="44" y="367" font-size="10" fill="#605b55">A SELECTION · DENSITY SHOWS COVERAGE, NOT FREQUENCY</text>
 <circle cx="48" cy="396.5" r="4.2" fill="#677331"/><text class="mono" x="58" y="400" font-size="10.5" fill="#1a1614">RESEARCH <tspan fill="#605b55">243</tspan></text>
@@ -1007,12 +1007,12 @@
 <line class="d789" x1="652" y1="222" x2="767.7" y2="115.1" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d793" x1="652" y1="222" x2="705.3" y2="73.7" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d794" x1="652" y1="222" x2="793.9" y2="153.6" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d807" x1="652" y1="222" x2="746.4" y2="95.6" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d809" x1="652" y1="222" x2="677.4" y2="66.3" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d811" x1="652" y1="222" x2="779.2" y2="128.7" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d815" x1="652" y1="222" x2="721.8" y2="80.4" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d816" x1="652" y1="222" x2="801.1" y2="169.9" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d818" x1="652" y1="222" x2="760.2" y2="107" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d806" x1="652" y1="222" x2="746.4" y2="95.6" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d808" x1="652" y1="222" x2="677.4" y2="66.3" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d810" x1="652" y1="222" x2="779.2" y2="128.7" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d814" x1="652" y1="222" x2="721.8" y2="80.4" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d815" x1="652" y1="222" x2="801.1" y2="169.9" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d817" x1="652" y1="222" x2="760.2" y2="107" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d820" x1="652" y1="222" x2="694.9" y2="69.9" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d821" x1="652" y1="222" x2="789.2" y2="143.6" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d822" x1="652" y1="222" x2="737.4" y2="89.1" stroke="#b4b0a8" stroke-width=".8"/>
@@ -1220,9 +1220,9 @@
 <line class="d791" x1="652" y1="222" x2="727.9" y2="360.1" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d792" x1="652" y1="222" x2="783.1" y2="309.4" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d797" x1="652" y1="222" x2="684.3" y2="376.3" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d805" x1="652" y1="222" x2="751.9" y2="344" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d808" x1="652" y1="222" x2="797" y2="284.1" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d813" x1="652" y1="222" x2="711.9" y2="368" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d807" x1="652" y1="222" x2="752" y2="344.1" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d812" x1="652" y1="222" x2="797" y2="284.1" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d818" x1="652" y1="222" x2="712" y2="368.1" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d819" x1="652" y1="222" x2="772.6" y2="323.9" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d2" x1="652" y1="222" x2="625.3" y2="248.7" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d7" x1="652" y1="222" x2="622.5" y2="315.7" stroke="#b4b0a8" stroke-width=".8"/>
@@ -1423,10 +1423,10 @@
 <line class="d798" x1="652" y1="222" x2="523.3" y2="313.1" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d799" x1="652" y1="222" x2="579.9" y2="362.3" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d800" x1="652" y1="222" x2="502.3" y2="271.5" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d810" x1="652" y1="222" x2="542" y2="335.1" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d812" x1="652" y1="222" x2="606.7" y2="373.1" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d814" x1="652" y1="222" x2="513.7" y2="298" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d817" x1="652" y1="222" x2="564.4" y2="353.4" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d809" x1="652" y1="222" x2="542" y2="335.1" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d811" x1="652" y1="222" x2="606.7" y2="373.1" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d813" x1="652" y1="222" x2="513.7" y2="298" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d816" x1="652" y1="222" x2="564.4" y2="353.4" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d3" x1="652" y1="222" x2="618.9" y2="188.9" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d5" x1="652" y1="222" x2="565.3" y2="194.7" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d8" x1="652" y1="222" x2="604.8" y2="133.3" stroke="#b4b0a8" stroke-width=".8"/>
@@ -1669,7 +1669,7 @@
 <line class="d802" x1="652" y1="222" x2="508.1" y2="157.5" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d803" x1="652" y1="222" x2="594.5" y2="75.2" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d804" x1="652" y1="222" x2="533.2" y2="118.3" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d806" x1="652" y1="222" x2="498.7" y2="184.8" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d805" x1="652" y1="222" x2="498.7" y2="184.8" stroke="#b4b0a8" stroke-width=".8"/>
 <circle class="d0" data-cat="Warnings" cx="661.9" cy="212.1" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d1" data-cat="Warnings" cx="658.4" cy="201.6" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d4" data-cat="Warnings" cx="704" cy="194.4" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
@@ -1830,12 +1830,12 @@
 <circle class="d789" data-cat="Warnings" cx="767.7" cy="115.1" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d793" data-cat="Warnings" cx="705.3" cy="73.7" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d794" data-cat="Warnings" cx="793.9" cy="153.6" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d807" data-cat="Warnings" cx="746.4" cy="95.6" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d809" data-cat="Warnings" cx="677.4" cy="66.3" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d811" data-cat="Warnings" cx="779.2" cy="128.7" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d815" data-cat="Warnings" cx="721.8" cy="80.4" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d816" data-cat="Warnings" cx="801.1" cy="169.9" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d818" data-cat="Warnings" cx="760.2" cy="107" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d806" data-cat="Warnings" cx="746.4" cy="95.6" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d808" data-cat="Warnings" cx="677.4" cy="66.3" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d810" data-cat="Warnings" cx="779.2" cy="128.7" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d814" data-cat="Warnings" cx="721.8" cy="80.4" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d815" data-cat="Warnings" cx="801.1" cy="169.9" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d817" data-cat="Warnings" cx="760.2" cy="107" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d820" data-cat="Warnings" cx="694.9" cy="69.9" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d821" data-cat="Warnings" cx="789.2" cy="143.6" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d822" data-cat="Warnings" cx="737.4" cy="89.1" r="4.2" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
@@ -2043,9 +2043,9 @@
 <circle class="d791" data-cat="Incidents" cx="727.9" cy="360.1" r="4.2" fill="#bd4a28"/>
 <circle class="d792" data-cat="Incidents" cx="783.1" cy="309.4" r="4.2" fill="#bd4a28"/>
 <circle class="d797" data-cat="Incidents" cx="684.3" cy="376.3" r="4.2" fill="#bd4a28"/>
-<circle class="d805" data-cat="Incidents" cx="751.9" cy="344" r="4.2" fill="#bd4a28"/>
-<circle class="d808" data-cat="Incidents" cx="797" cy="284.1" r="4.2" fill="#bd4a28"/>
-<circle class="d813" data-cat="Incidents" cx="711.9" cy="368" r="4.2" fill="#bd4a28"/>
+<circle class="d807" data-cat="Incidents" cx="752" cy="344.1" r="4.2" fill="#bd4a28"/>
+<circle class="d812" data-cat="Incidents" cx="797" cy="284.1" r="4.2" fill="#bd4a28"/>
+<circle class="d818" data-cat="Incidents" cx="712" cy="368.1" r="4.2" fill="#bd4a28"/>
 <circle class="d819" data-cat="Incidents" cx="772.6" cy="323.9" r="4.2" fill="#bd4a28"/>
 <circle class="d2" data-cat="Governance" cx="625.3" cy="248.7" r="4.2" fill="#1a1614"/>
 <circle class="d7" data-cat="Governance" cx="622.5" cy="315.7" r="4.2" fill="#1a1614"/>
@@ -2246,10 +2246,10 @@
 <circle class="d798" data-cat="Governance" cx="523.3" cy="313.1" r="4.2" fill="#1a1614"/>
 <circle class="d799" data-cat="Governance" cx="579.9" cy="362.3" r="4.2" fill="#1a1614"/>
 <circle class="d800" data-cat="Governance" cx="502.3" cy="271.5" r="4.2" fill="#1a1614"/>
-<circle class="d810" data-cat="Governance" cx="542" cy="335.1" r="4.2" fill="#1a1614"/>
-<circle class="d812" data-cat="Governance" cx="606.7" cy="373.1" r="4.2" fill="#1a1614"/>
-<circle class="d814" data-cat="Governance" cx="513.7" cy="298" r="4.2" fill="#1a1614"/>
-<circle class="d817" data-cat="Governance" cx="564.4" cy="353.4" r="4.2" fill="#1a1614"/>
+<circle class="d809" data-cat="Governance" cx="542" cy="335.1" r="4.2" fill="#1a1614"/>
+<circle class="d811" data-cat="Governance" cx="606.7" cy="373.1" r="4.2" fill="#1a1614"/>
+<circle class="d813" data-cat="Governance" cx="513.7" cy="298" r="4.2" fill="#1a1614"/>
+<circle class="d816" data-cat="Governance" cx="564.4" cy="353.4" r="4.2" fill="#1a1614"/>
 <circle class="d3" data-cat="Research" cx="618.9" cy="188.9" r="4.2" fill="#677331"/>
 <circle class="d5" data-cat="Research" cx="565.3" cy="194.7" r="4.2" fill="#677331"/>
 <circle class="d8" data-cat="Research" cx="604.8" cy="133.3" r="4.2" fill="#677331"/>
@@ -2492,7 +2492,7 @@
 <circle class="d802" data-cat="Research" cx="508.1" cy="157.5" r="4.2" fill="#677331"/>
 <circle class="d803" data-cat="Research" cx="594.5" cy="75.2" r="4.2" fill="#677331"/>
 <circle class="d804" data-cat="Research" cx="533.2" cy="118.3" r="4.2" fill="#677331"/>
-<circle class="d806" data-cat="Research" cx="498.7" cy="184.8" r="4.2" fill="#677331"/>
+<circle class="d805" data-cat="Research" cx="498.7" cy="184.8" r="4.2" fill="#677331"/>
 <rect x="623.2" y="171.9" width="57.7" height="11.5" fill="#d7d7d0"/><text class="mono" x="652" y="181.1" font-size="9.5" text-anchor="middle" fill="#605b55">JAN 2024</text>
 <rect x="623.2" y="133" width="57.7" height="11.5" fill="#d7d7d0"/><text class="mono" x="652" y="142.2" font-size="9.5" text-anchor="middle" fill="#605b55">JAN 2025</text>
 <rect x="623.2" y="94.2" width="57.7" height="11.5" fill="#d7d7d0"/><text class="mono" x="652" y="103.4" font-size="9.5" text-anchor="middle" fill="#605b55">JAN 2026</text>

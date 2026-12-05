@@ -9,13 +9,13 @@
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 823 entries from Mar 22, 2023 to Dec 5, 2026 (169 warnings, 208 incidents, 203 governance, 243 research), drawn from 403 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 823 entries from Mar 22, 2023 to Dec 5, 2026 (169 warnings, 208 incidents, 203 governance, 243 research), drawn from 404 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
 Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 5, 2026, filed under Warnings:
 
-> **MI6 chief warns of potentially catastrophic AI weapons risks and asks developers to allow testing before release**
+> **MI6 chief warns of potentially catastrophic AI weapons risks and asks frontier developers to allow testing before release**
 >
 > **What happened.** Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke on AI risks in a speech at the 24th Doha Forum in Qatar on December 5, 2026.
 >
@@ -23,7 +23,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > - MI6 is tracking "potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons."
 > - Citing "imminent recursive self-improvement," she says mechanisms must ensure AI capabilities "don't surge beyond our ability to oversee or control them."
-> - She asks developers to give independent evaluators access before release, including for open-weight models, to "prioritise defenders, especially where a model has a serious offensive capability," and to keep "a human at the decision point."
+> - She asks "every frontier and advanced developer" to give independent evaluators access before release, including for open-weight models, to "prioritise defenders, especially where a model has a serious offensive capability," and to keep "a human at the decision point."
 > - She says the UK and China can agree on "crisis hotlines and incident reporting, testing and evaluation," and that humans, "not algorithms, must remain in control."
 >
 > **Evidence.** Official transcript of a public speech by the head of the UK's foreign intelligence service. It states her assessment and requests; it gives no specific cases for the weapons risks it names.

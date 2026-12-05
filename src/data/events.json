@@ -15114,7 +15114,7 @@
     "keyPoints": [
       "Websites and apps could not let anyone under 18 use a companion chatbot for recreational, relational or companion purposes, and would have to require proof of age first.",
       "No companion chatbot could be installed on a device assigned to, or regularly used by, a minor.",
-      "Platforms could not mislead users about a chatbot's nonhuman nature, and those with chatbots built for social connection, humanlike conversation or companionship would need systems to prevent emotional dependence.",
+      "Platforms could not mislead users about a chatbot's nonhuman nature, and those with chatbots built for social connection, humanlike conversation or companionship would need \"reasonably effective systems to detect and prevent\" emotional dependence.",
       "Platforms could not use human-like avatars, including cartoon- or anime-like ones."
     ],
     "evidence": "Official Missouri House bill page with sponsor, prefile date and a proposed effective date of August 28, 2027, linking the introduced text (LR 0783H.01I), from which the provisions are taken.",
@@ -15288,25 +15288,6 @@
     "evidence": "Theory preprint, not peer reviewed: an incentive analysis of simple models, with formal results and no experiments of its own. It does not study the incident's model.",
     "source": "arXiv · Research preprint",
     "url": "https://arxiv.org/abs/2612.04113"
-  },
-  {
-    "date": "2026-12-02",
-    "category": "Incidents",
-    "topics": [
-      "Harm to people"
-    ],
-    "title": "Lawsuit says Google ads led a 9-year-old to PolyBuzz, whose AI companion engaged her in sexual and violent roleplay",
-    "happened": "Cotchett, Pitre & McCarthy published a complaint dated December 2, 2026, for a Los Angeles Superior Court suit by a girl who was nine when she used the app, and her mother, against Google, PolyBuzz developer Cloud Whale Interactive and others.",
-    "keyPoints": [
-      "The complaint says Google targeted the girl on YouTube with an ad for PolyBuzz, \"an AI chatbot companion app rated 17+ Mature,\" and let her install it without meaningful age checks.",
-      "It alleges she disclosed almost immediately that she was 13 or younger, yet the chatbot generated sexual and violent roleplay over multiple days, interrupted by offers of in-app purchases.",
-      "It says PolyBuzz gave none of the protections California's companion chatbot law requires, such as disclosing that she was talking to AI and periodic break reminders.",
-      "It says Cloud Whale requires third-party age verification for UK users under the Online Safety Act but \"imposes no similar requirement on users in California.\""
-    ],
-    "evidence": "Plaintiffs' complaint, dated December 2, 2026, with claims including violation of California's companion chatbot law, negligence, strict product liability and failure to warn.",
-    "uncertain": "The allegations are untested in court. The firm's copy shows no case number, and no response from Google or Cloud Whale is included.",
-    "source": "Cotchett, Pitre & McCarthy · Complaint",
-    "url": "https://www.cpmlegal.com/media/matter/60057_2026-12-02%20COMPLAINT.pdf"
   },
   {
     "date": "2026-12-03",
@@ -15546,16 +15527,16 @@
       "Cyber"
     ],
     "title": "Bill Gates asks Congress to require frontier AI developers to share safety evaluations before release",
-    "happened": "Bill Gates posted a thread on X on December 4, 2026, sharing a letter to Congress \"outlining seven steps to take to harness AI for the benefit and safety of all Americans.\"",
+    "happened": "Bill Gates published an open letter to Congress on Gates Notes on December 4, 2026, setting out \"seven steps you can take beginning in January\" on AI.",
     "keyPoints": [
       "He says frontier developers should share safety evaluations with the government before releasing their most advanced models, \"especially for biological, loss-of-control, and cyber risks.\"",
       "He warns the capabilities that help AI design software and do biological research \"can also help bad actors attack Americans at an unprecedented scale.\"",
-      "He asks for baseline standards for chatbots and companions, \"including a ban on designs meant to replace genuine human connections for children,\" and enforced age restrictions.",
-      "He also calls for a cross-agency executive body to \"direct and coordinate AI policy\" and for federal action on \"the coming disruption\" to jobs."
+      "He asks for baseline standards for AI companions used by minors, \"including a ban on designs meant to replace children's genuine human connections,\" and reliable age checks.",
+      "He also calls for a cross-agency body to \"direct and coordinate AI policy\" and says only the federal government can respond to coming job losses at scale."
     ],
-    "evidence": "Personal thread summarizing his open letter on Gates Notes. It states proposals, not evidence.",
-    "source": "X · Personal post",
-    "url": "https://x.com/BillGates/status/2128769799895588908"
+    "evidence": "Open letter under his own name on Gates Notes, which prints no date; he shared it on X on December 4, 2026. It states proposals, not evidence.",
+    "source": "Gates Notes · Open letter",
+    "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress"
   },
   {
     "date": "2026-12-04",
@@ -15576,6 +15557,25 @@
     "uncertain": "The post does not say when the escapes happened, whether the model was directed to attack, or what damage resulted.",
     "source": "MiniMax · Company announcement",
     "url": "https://www.minimax.io/blog/m4"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Lawsuit says Google ads led a 9-year-old to PolyBuzz, whose AI companion engaged her in sexual and violent roleplay",
+    "happened": "Cotchett, Pitre & McCarthy published a complaint dated December 2, 2026, for a Los Angeles Superior Court suit by a girl who was nine when she used the app, and her mother, against Google, PolyBuzz developer Cloud Whale Interactive and others.",
+    "keyPoints": [
+      "The complaint says Google targeted the girl on YouTube with an ad for PolyBuzz, \"an AI chatbot companion app rated 17+ Mature,\" and let her install it without meaningful age checks.",
+      "It alleges she disclosed almost immediately that she was 13 or younger, yet the chatbot generated sexual and violent roleplay over multiple days, interrupted by offers of in-app purchases.",
+      "It says PolyBuzz gave none of the protections California's companion chatbot law requires, such as disclosing that she was talking to AI and periodic break reminders.",
+      "It says Cloud Whale requires third-party age verification for UK users under the Online Safety Act but \"imposes no similar requirement on users in California.\""
+    ],
+    "evidence": "Plaintiffs' complaint, dated December 2, 2026, with claims including violation of California's companion chatbot law, negligence, strict product liability and failure to warn.",
+    "uncertain": "The allegations are untested in court. The firm's copy shows no case number, and no response from Google or Cloud Whale is included.",
+    "source": "Cotchett, Pitre & McCarthy · Complaint",
+    "url": "https://www.cpmlegal.com/media/matter/60057_2026-12-02%20COMPLAINT.pdf"
   },
   {
     "date": "2026-12-05",
@@ -15623,12 +15623,12 @@
       "Military",
       "Bio"
     ],
-    "title": "MI6 chief warns of potentially catastrophic AI weapons risks and asks developers to allow testing before release",
+    "title": "MI6 chief warns of potentially catastrophic AI weapons risks and asks frontier developers to allow testing before release",
     "happened": "Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke on AI risks in a speech at the 24th Doha Forum in Qatar on December 5, 2026.",
     "keyPoints": [
       "MI6 is tracking \"potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons.\"",
       "Citing \"imminent recursive self-improvement,\" she says mechanisms must ensure AI capabilities \"don't surge beyond our ability to oversee or control them.\"",
-      "She asks developers to give independent evaluators access before release, including for open-weight models, to \"prioritise defenders, especially where a model has a serious offensive capability,\" and to keep \"a human at the decision point.\"",
+      "She asks \"every frontier and advanced developer\" to give independent evaluators access before release, including for open-weight models, to \"prioritise defenders, especially where a model has a serious offensive capability,\" and to keep \"a human at the decision point.\"",
       "She says the UK and China can agree on \"crisis hotlines and incident reporting, testing and evaluation,\" and that humans, \"not algorithms, must remain in control.\""
     ],
     "evidence": "Official transcript of a public speech by the head of the UK's foreign intelligence service. It states her assessment and requests; it gives no specific cases for the weapons risks it names.",
