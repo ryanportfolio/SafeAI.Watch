@@ -1004,9 +1004,9 @@
 <line class="d807" x1="195" y1="488" x2="278.7" y2="376" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d809" x1="195" y1="488" x2="217.5" y2="350" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d811" x1="195" y1="488" x2="307.7" y2="405.3" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d816" x1="195" y1="488" x2="256.9" y2="362.5" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d817" x1="195" y1="488" x2="327.1" y2="441.9" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d819" x1="195" y1="488" x2="290.8" y2="386.1" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d815" x1="195" y1="488" x2="256.9" y2="362.5" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d816" x1="195" y1="488" x2="327.1" y2="441.9" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d818" x1="195" y1="488" x2="290.8" y2="386.1" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d820" x1="195" y1="488" x2="233" y2="353.3" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d821" x1="195" y1="488" x2="316.5" y2="418.5" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d822" x1="195" y1="488" x2="270.7" y2="370.2" stroke="#b4b0a8" stroke-width=".8"/>
@@ -1418,8 +1418,8 @@
 <line class="d800" x1="195" y1="488" x2="62.4" y2="531.9" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d810" x1="195" y1="488" x2="97.5" y2="588.2" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d812" x1="195" y1="488" x2="154.8" y2="621.9" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d815" x1="195" y1="488" x2="72.5" y2="555.4" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d818" x1="195" y1="488" x2="117.4" y2="604.4" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d814" x1="195" y1="488" x2="72.5" y2="555.4" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d817" x1="195" y1="488" x2="117.4" y2="604.4" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d3" x1="195" y1="488" x2="167" y2="460" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d5" x1="195" y1="488" x2="119.3" y2="464.1" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d8" x1="195" y1="488" x2="153.7" y2="410.3" stroke="#b4b0a8" stroke-width=".8"/>
@@ -1663,7 +1663,7 @@
 <line class="d803" x1="195" y1="488" x2="144.1" y2="357.9" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d804" x1="195" y1="488" x2="89.8" y2="396.1" stroke="#b4b0a8" stroke-width=".8"/>
 <line class="d806" x1="195" y1="488" x2="59.1" y2="455.1" stroke="#b4b0a8" stroke-width=".8"/>
-<line class="d814" x1="195" y1="488" x2="121.2" y2="369.3" stroke="#b4b0a8" stroke-width=".8"/>
+<line class="d819" x1="195" y1="488" x2="121.1" y2="369.2" stroke="#b4b0a8" stroke-width=".8"/>
 <circle class="d0" data-cat="Warnings" cx="202.1" cy="480.9" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d1" data-cat="Warnings" cx="200" cy="472.1" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d4" data-cat="Warnings" cx="239.6" cy="464.3" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
@@ -1827,9 +1827,9 @@
 <circle class="d807" data-cat="Warnings" cx="278.7" cy="376" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d809" data-cat="Warnings" cx="217.5" cy="350" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d811" data-cat="Warnings" cx="307.7" cy="405.3" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d816" data-cat="Warnings" cx="256.9" cy="362.5" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d817" data-cat="Warnings" cx="327.1" cy="441.9" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
-<circle class="d819" data-cat="Warnings" cx="290.8" cy="386.1" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d815" data-cat="Warnings" cx="256.9" cy="362.5" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d816" data-cat="Warnings" cx="327.1" cy="441.9" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
+<circle class="d818" data-cat="Warnings" cx="290.8" cy="386.1" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d820" data-cat="Warnings" cx="233" cy="353.3" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d821" data-cat="Warnings" cx="316.5" cy="418.5" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
 <circle class="d822" data-cat="Warnings" cx="270.7" cy="370.2" r="3.6" fill="#e5a700" stroke="#1a1614" stroke-width=".9"/>
@@ -2241,8 +2241,8 @@
 <circle class="d800" data-cat="Governance" cx="62.4" cy="531.9" r="3.6" fill="#1a1614"/>
 <circle class="d810" data-cat="Governance" cx="97.5" cy="588.2" r="3.6" fill="#1a1614"/>
 <circle class="d812" data-cat="Governance" cx="154.8" cy="621.9" r="3.6" fill="#1a1614"/>
-<circle class="d815" data-cat="Governance" cx="72.5" cy="555.4" r="3.6" fill="#1a1614"/>
-<circle class="d818" data-cat="Governance" cx="117.4" cy="604.4" r="3.6" fill="#1a1614"/>
+<circle class="d814" data-cat="Governance" cx="72.5" cy="555.4" r="3.6" fill="#1a1614"/>
+<circle class="d817" data-cat="Governance" cx="117.4" cy="604.4" r="3.6" fill="#1a1614"/>
 <circle class="d3" data-cat="Research" cx="167" cy="460" r="3.6" fill="#677331"/>
 <circle class="d5" data-cat="Research" cx="119.3" cy="464.1" r="3.6" fill="#677331"/>
 <circle class="d8" data-cat="Research" cx="153.7" cy="410.3" r="3.6" fill="#677331"/>
@@ -2486,7 +2486,7 @@
 <circle class="d803" data-cat="Research" cx="144.1" cy="357.9" r="3.6" fill="#677331"/>
 <circle class="d804" data-cat="Research" cx="89.8" cy="396.1" r="3.6" fill="#677331"/>
 <circle class="d806" data-cat="Research" cx="59.1" cy="455.1" r="3.6" fill="#677331"/>
-<circle class="d814" data-cat="Research" cx="121.2" cy="369.3" r="3.6" fill="#677331"/>
+<circle class="d819" data-cat="Research" cx="121.1" cy="369.2" r="3.6" fill="#677331"/>
 <rect x="167.5" y="445.1" width="55" height="11" fill="#d7d7d0"/><text class="mono" x="195" y="453.9" font-size="9" text-anchor="middle" fill="#605b55">JAN 2024</text>
 <rect x="167.5" y="410" width="55" height="11" fill="#d7d7d0"/><text class="mono" x="195" y="418.7" font-size="9" text-anchor="middle" fill="#605b55">JAN 2025</text>
 <rect x="167.5" y="375" width="55" height="11" fill="#d7d7d0"/><text class="mono" x="195" y="383.7" font-size="9" text-anchor="middle" fill="#605b55">JAN 2026</text>
