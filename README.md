@@ -15,7 +15,7 @@ The record holds 823 entries from Mar 22, 2023 to Dec 5, 2026 (169 warnings, 207
 
 Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 5, 2026, filed under Warnings:
 
-> **MI6 chief warns of catastrophic AI weapons risks and asks developers to allow testing before release**
+> **MI6 chief warns of potentially catastrophic AI weapons risks and asks developers to allow testing before release**
 >
 > **What happened.** Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke on AI risks in a speech at the 24th Doha Forum in Qatar on December 5, 2026.
 >
