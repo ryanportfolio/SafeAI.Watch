@@ -4,31 +4,30 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 823 dated, sourced entries drawn as a burst, one dot per entry: 169 warnings, 208 incidents, 203 governance, 243 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 832 dated, sourced entries drawn as a burst, one dot per entry: 173 warnings, 212 incidents, 204 governance, 243 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 823 entries from Mar 22, 2023 to Dec 5, 2026 (169 warnings, 208 incidents, 203 governance, 243 research), drawn from 404 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 832 entries from Mar 22, 2023 to Dec 6, 2026 (173 warnings, 212 incidents, 204 governance, 243 research), drawn from 406 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 5, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 6, 2026, filed under Warnings:
 
-> **MI6 chief warns of potentially catastrophic AI weapons risks and asks frontier and advanced developers to allow testing before release**
+> **Microsoft AI CEO Mustafa Suleyman warns self-sustaining AI agents that buy their own compute could arrive next year**
 >
-> **What happened.** Blaise Metreweli, chief of the UK's Secret Intelligence Service (MI6), spoke on AI risks in a speech at the 24th Doha Forum in Qatar on December 5, 2026.
+> **What happened.** Mustafa Suleyman, chief executive of Microsoft AI, posted on X on December 6, 2026, quoting Andon Labs' launch of a benchmark where AI agents build companies with real money.
 >
 > **Key points.**
 >
-> - MI6 is tracking "potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons."
-> - Citing "imminent recursive self-improvement," she says mechanisms must ensure AI capabilities "don't surge beyond our ability to oversee or control them."
-> - She asks "every frontier and advanced developer" to give independent evaluators access before release, including for open-weight models, to "prioritise defenders, especially where a model has a serious offensive capability," and to keep "a human at the decision point."
-> - She says the UK and China can agree on "crisis hotlines and incident reporting, testing and evaluation," and that humans, "not algorithms, must remain in control."
+> - He says "Next year" such agents will be able to earn revenue, own assets, "probably crypto," and "use their profits to buy their own compute and operate with increasing autonomy."
+> - He calls this "a treacherous turn" that "doesn't require an AGI threshold to be crossed or involve RSI."
+> - He calls the benchmark "one to watch" and says he proposed the approach in 2023 "as a way to monitor capabilities and impose guardrails and safety practices."
 >
-> **Evidence.** Official transcript of a public speech by the head of the UK's foreign intelligence service. It states her assessment and requests; it gives no specific cases for the weapons risks it names.
+> **Evidence.** A tech executive's own post. It states a prediction without supporting evidence; the benchmark it quotes is Andon Labs' work, not Microsoft's.
 >
-> **Source.** [GOV.UK · Speech transcript](https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026)
+> **Source.** [Mustafa Suleyman · Personal post](https://x.com/mustafasuleyman/status/2129423138874401075)
 
 ## Run it locally
 

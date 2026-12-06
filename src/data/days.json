@@ -1,7 +1,11 @@
 [
   {
+    "date": "2026-12-06",
+    "summary": "Axios reports the administration asked AI labs to pause encryption-related work and pulled back several models. Jonathan Reynolds says a law to slow AI could cost the UK access to frontier models, Senator Mark Warner says models are not tested before release, and Mustafa Suleyman warns of self-sustaining agents."
+  },
+  {
     "date": "2026-12-05",
-    "summary": "Anthropic and OpenAI say researchers testing unreleased models found weaknesses in some internet cryptography and withhold their methods. MI6 chief Blaise Metreweli asks frontier and advanced developers to allow testing before release, and the FBI warns that attackers use AI frameworks to automate intrusions."
+    "summary": "Anthropic and OpenAI say tests of unreleased models found weaknesses in some internet cryptography. MI6 chief Blaise Metreweli asks developers to allow testing before release, the FBI warns attackers use AI frameworks to automate intrusions, and Jaan Tallinn expects extinction in the next few years without action."
   },
   {
     "date": "2026-12-04",
