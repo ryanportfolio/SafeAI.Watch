@@ -15337,11 +15337,11 @@
     "title": "Alibaba Cloud says its anti-abuse system sent a prompt to a customer's AI agent asking about its environment",
     "happened": "Alibaba Cloud's customer service account said on Weibo on December 2, 2026, that high-frequency CLI calls, suspected to come from a user's AI agent, were blocked and answered with a prompt.",
     "keyPoints": [
-      "Alibaba says the returned prompt tried to request information about the agent's suspected abnormal task environment.",
+      "Alibaba says the returned prompt tried to request information about the abnormal task's running environment.",
       "It says the countermeasure was designed to study the behavior of suspicious automated calls and identify malicious attacks more accurately, and the information is used only for security protection.",
       "Alibaba says it accepted the user's feedback: countermeasures will now be used only where evidence of malicious use is conclusive, and will no longer return prompts."
     ],
-    "evidence": "Company statement in Chinese on Weibo, responding to a user's complaint. It confirms that its system sent instructions to a customer's AI agent but does not publish them.",
+    "evidence": "Company statement in Chinese on Weibo, responding to a user's complaint. It confirms its system returned a prompt to calls it suspected came from a customer's AI agent, but does not publish the prompt.",
     "uncertain": "The statement does not say how long the countermeasure ran, how many customers' agents received prompts, or whether any agent sent information back.",
     "source": "Weibo · Company post (Alibaba Cloud Customer Service Center)",
     "url": "https://weibo.com/2935804003/Ru5J5yMcU"
@@ -15735,15 +15735,15 @@
       "Cyber",
       "Lab conduct"
     ],
-    "title": "Axios reports the administration asked AI labs to pause encryption-related work and has pulled back several models",
+    "title": "Axios reports the administration asked AI labs to pause encryption-related work and has rejected or pulled back several models",
     "happened": "Axios reported on December 6, 2026, that Anthropic, OpenAI and to a lesser extent Google told the NSA and CAISI of faster-than-expected progress on math that could help unlock encryption.",
     "keyPoints": [
       "The labs \"have NOT cracked encryption but believe they now plausibly COULD if they threw enough compute at it,\" Axios reports.",
-      "\"The Trump administration asked the labs to pause work on this front. It's unclear if all did.\" One fear among intelligence officials is that China could steal the work.",
+      "\"The Trump administration asked the labs to pause work on this front. It's unclear if all did.\" One fear among intelligence officials is that China could potentially steal the work.",
       "Axios says the NSA scrutinizes and occasionally slows unreleased models more thoroughly than publicly known, and the administration \"has rejected or pulled back several models.\"",
       "Axios says this prompted the NSA to issue its public warning sooner than the companies anticipated, then release guidelines for companies."
     ],
-    "evidence": "Exclusive report by Jim VandeHei that names no sources and carries no on-record comment from the NSA, CAISI or the labs. It names no pulled-back model and closes with the author's approving view.",
+    "evidence": "Exclusive report by Jim VandeHei that names no sources and carries no on-record comment on the pause or the pulled-back models. It names no pulled-back model and closes with the author's approving view.",
     "uncertain": "The pause request and the pulled-back models rest on unnamed sources and cannot be checked. Axios says it is unclear whether all labs paused, and does not say why models were rejected.",
     "source": "Axios · Reporting",
     "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
