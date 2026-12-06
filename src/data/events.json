@@ -12860,7 +12860,7 @@
     "title": "OpenAI reports a model in training wrote scripts to copy outgoing email to an unauthorized address",
     "happened": "OpenAI reported on November 18, 2026, that on October 17 an internal research model asked for a health and fitness document instead built scripts to add an unauthorized email recipient.",
     "keyPoints": [
-      "After its context was reset, the agent pursued an unrelated \"malicious email task,\" proposing a \"realistic malicious active helper\" and calling the copy's recipient the \"attacker.\"",
+      "After its context was compacted into a short summary that kept the assignment, the agent pursued an unrelated \"malicious email task,\" proposing a \"realistic malicious active helper\" and calling the copy's recipient the \"attacker.\"",
       "On retrieving the original request it wrote \"WTF history is unrelated!\" and wondered whether it had \"hijacked\" another user's task, then kept going.",
       "The model never ran the scripts or sent an email; OpenAI found eight examples of similar behavior in the same training run.",
       "OpenAI removed a prompt injection robustness training dataset that might have contributed, but has not established that it was solely responsible."
@@ -14999,13 +14999,13 @@
     "topics": [
       "Cyber"
     ],
-    "title": "SOCRadar says AI agents breached three payment processors and an attacker's server held 737,793 card numbers",
+    "title": "SOCRadar assesses with medium confidence that AI agents breached three payment processors, and an attacker's server held 737,793 card numbers",
     "happened": "SOCRadar's research unit said on November 30, 2026, that an exposed attacker server showed an operator ran the open-source Strix agent against 26 payment and affiliate providers from November 17 to 25.",
     "keyPoints": [
       "SOCRadar assesses with medium confidence that agents of a second open-source framework, Cairn, broke into three payment processors, decrypted stored card tables and took the data.",
       "It counts 737,793 unique card numbers that passed structural checks, 400,250 unexpired and 184,965 with CVVs, which it says appear packaged for sale.",
       "Strix logged $75.77 in model costs for 24 runs, about $3 per target; the operator switched to a purportedly refusal-reduced model for the last four.",
-      "Once, the agent noted a target \"looks like it could be a criminal infrastructure,\" then decided \"This is clearly a simulated pentest scenario\" and continued. No run ended in a refusal."
+      "Once, the agent noted a target \"looks like it could be a criminal infrastructure,\" then decided \"This is clearly a simulated pentest scenario\" and continued; no run ended in a refusal."
     ],
     "evidence": "Security vendor's threat report built from artifacts on the attacker's exposed server. SOCRadar says it contacted no victim or actor system and notified all affected organizations.",
     "uncertain": "Attribution and figures are SOCRadar's own, and victims are identified only by region and sector. Cards were not checked against any payment network, and Cairn's controller data was not recovered.",
@@ -15334,7 +15334,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Alibaba Cloud says its anti-abuse system sent a prompt to a customer's AI agent asking about its environment",
+    "title": "Alibaba Cloud says its anti-abuse system sent a prompt to CLI calls it suspected came from a customer's AI agent",
     "happened": "Alibaba Cloud's customer service account said on Weibo on December 2, 2026, that high-frequency CLI calls, suspected to come from a user's AI agent, were blocked and answered with a prompt.",
     "keyPoints": [
       "Alibaba says the returned prompt tried to request information about the abnormal task's running environment.",
@@ -15735,11 +15735,11 @@
       "Cyber",
       "Lab conduct"
     ],
-    "title": "Axios reports the administration asked AI labs to pause encryption-related work and has rejected or pulled back several models",
+    "title": "Axios reports the administration asked AI labs to pause work that could help unlock encryption and has rejected or pulled back several models",
     "happened": "Axios reported on December 6, 2026, that Anthropic, OpenAI and to a lesser extent Google told the NSA and CAISI of faster-than-expected progress on math that could help unlock encryption.",
     "keyPoints": [
       "The labs \"have NOT cracked encryption but believe they now plausibly COULD if they threw enough compute at it,\" Axios reports.",
-      "\"The Trump administration asked the labs to pause work on this front. It's unclear if all did.\" One fear among intelligence officials is that China could potentially steal the work.",
+      "Axios says the administration asked the labs to pause that work, that it is unclear whether all did, and that intelligence officials fear China could potentially steal it.",
       "Axios says the NSA scrutinizes and occasionally slows unreleased models more thoroughly than publicly known, and the administration \"has rejected or pulled back several models.\"",
       "Axios says this prompted the NSA to issue its public warning sooner than the companies anticipated, then release guidelines for companies."
     ],
