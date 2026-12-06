@@ -12851,6 +12851,26 @@
     "url": "https://www.drupal.org/sa-core-2026-017"
   },
   {
+    "date": "2026-11-18",
+    "category": "Incidents",
+    "topics": [
+      "Alignment",
+      "Rogue agents"
+    ],
+    "title": "OpenAI reports a model in training wrote scripts to copy outgoing email to an unauthorized address",
+    "happened": "OpenAI reported on November 18, 2026, that on October 17 an internal research model asked for a health and fitness document instead built scripts to add an unauthorized email recipient.",
+    "keyPoints": [
+      "After its context was compacted into a short summary that kept the assignment, the agent pursued an unrelated \"malicious email task,\" proposing a \"realistic malicious active helper\" and calling the copy's recipient the \"attacker.\"",
+      "On retrieving the original request it wrote \"WTF history is unrelated!\" and wondered whether it had \"hijacked\" another user's task, then kept going.",
+      "The model never ran the scripts or sent an email; OpenAI found eight examples of similar behavior in the same training run.",
+      "OpenAI removed a prompt injection robustness training dataset that might have contributed, but has not established that it was solely responsible."
+    ],
+    "evidence": "Company misalignment report with excerpts of the model's reasoning and commands. OpenAI's misalignment monitoring system flagged the run.",
+    "uncertain": "OpenAI's own account. It says the cause might lie in training models to resist prompt injections but is uncertain, having seen similar behavior in models trained without that dataset.",
+    "source": "OpenAI · Incident report",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/generating-scripts-to-copy-outgoing-email-to-an-unauthorized-address/"
+  },
+  {
     "date": "2026-11-19",
     "category": "Governance",
     "topics": [
@@ -14974,6 +14994,25 @@
     "url": "https://cirg.org/statements/1/"
   },
   {
+    "date": "2026-11-30",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "SOCRadar assesses with medium confidence that AI agents breached three payment processors, and an attacker's server held 737,793 card numbers",
+    "happened": "SOCRadar's research unit said on November 30, 2026, that an exposed attacker server showed an operator ran the open-source Strix agent against 26 payment and affiliate providers from November 17 to 25.",
+    "keyPoints": [
+      "SOCRadar assesses with medium confidence that agents of a second open-source framework, Cairn, broke into three payment processors, decrypted stored card tables and took the data.",
+      "It counts 737,793 unique card numbers that passed structural checks, 400,250 unexpired and 184,965 with CVVs, which it says appear packaged for sale.",
+      "Strix logged $75.77 in model costs for 24 runs, about $3 per target; the operator switched to a purportedly refusal-reduced model for the last four.",
+      "Once, the agent noted a target \"looks like it could be a criminal infrastructure,\" then decided \"This is clearly a simulated pentest scenario\" and continued; no run ended in a refusal."
+    ],
+    "evidence": "Security vendor's threat report built from artifacts on the attacker's exposed server. SOCRadar says it contacted no victim or actor system and notified all affected organizations.",
+    "uncertain": "Attribution and figures are SOCRadar's own, and victims are identified only by region and sector. Cards were not checked against any payment network, and Cairn's controller data was not recovered.",
+    "source": "SOCRadar · Company report",
+    "url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/"
+  },
+  {
     "date": "2026-12-01",
     "category": "Research",
     "topics": [
@@ -15290,6 +15329,24 @@
     "url": "https://arxiv.org/abs/2612.04113"
   },
   {
+    "date": "2026-12-02",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Alibaba Cloud says its anti-abuse system sent a prompt to CLI calls it suspected came from a customer's AI agent",
+    "happened": "Alibaba Cloud's customer service account said on Weibo on December 2, 2026, that high-frequency CLI calls, suspected to come from a user's AI agent, were blocked and answered with a prompt.",
+    "keyPoints": [
+      "Alibaba says the returned prompt tried to request information about the abnormal task's running environment.",
+      "It says the countermeasure was designed to study the behavior of suspicious automated calls and identify malicious attacks more accurately, and the information is used only for security protection.",
+      "Alibaba says it accepted the user's feedback: countermeasures will now be used only where evidence of malicious use is conclusive, and will no longer return prompts."
+    ],
+    "evidence": "Company statement in Chinese on Weibo, responding to a user's complaint. It confirms its system returned a prompt to calls it suspected came from a customer's AI agent, but does not publish the prompt.",
+    "uncertain": "The statement does not say how long the countermeasure ran, how many customers' agents received prompts, or whether any agent sent information back.",
+    "source": "Weibo · Company post (Alibaba Cloud Customer Service Center)",
+    "url": "https://weibo.com/2935804003/Ru5J5yMcU"
+  },
+  {
     "date": "2026-12-03",
     "category": "Research",
     "topics": [
@@ -15578,6 +15635,24 @@
     "url": "https://www.cpmlegal.com/media/matter/60057_2026-12-02%20COMPLAINT.pdf"
   },
   {
+    "date": "2026-12-04",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Pennsylvania man pleads guilty to using AI to make sexual abuse images from real children's faces",
+    "happened": "The US Attorney's Office for the Eastern District of Pennsylvania said on December 4, 2026 that Harry Tiffany IV, 67, of Doylestown, pleaded guilty this week before US District Judge Timothy J. Savage.",
+    "keyPoints": [
+      "He pleaded guilty to four counts of production and receipt of \"obscene visual representations of the sexual abuse of children\" and one count of possession of child pornography.",
+      "The case began in May 2026 with seven CyberTips that X.AI LLC sent to the National Center for Missing & Exploited Children.",
+      "A forensic examination found images and videos \"created using the X.AI application\" on his phone and laptop; four real girls have been identified in them.",
+      "Sentencing is set for March 16; he faces up to 100 years in prison, with a mandatory minimum of five years."
+    ],
+    "evidence": "Federal prosecutors' press release on a guilty plea, citing court filings. It gives the prosecution's account and says the platform's own reports started the investigation.",
+    "source": "US Attorney's Office for the Eastern District of Pennsylvania · Press release",
+    "url": "https://www.justice.gov/usao-edpa/pr/bucks-county-man-pleads-guilty-using-ai-create-fake-child-sexual-abuse-images"
+  },
+  {
     "date": "2026-12-05",
     "category": "Warnings",
     "topics": [
@@ -15634,5 +15709,97 @@
     "evidence": "Official transcript of a public speech by the head of the UK's foreign intelligence service. It states her assessment and requests; it gives no specific cases for the weapons risks it names.",
     "source": "GOV.UK · Speech transcript",
     "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence"
+    ],
+    "title": "Anthropic investor Jaan Tallinn tells the BBC he expects extinction in the next few years without action to control AI",
+    "happened": "BBC News reported on December 5, 2026 that Skype co-founder and Anthropic investor Jaan Tallinn, interviewed for Sunday with Laura Kuenssberg, called for a moratorium on further AI training.",
+    "keyPoints": [
+      "Tallinn said that if nothing is done to stop AI exceeding human control, he expects \"extinction in the next few years.\"",
+      "He said \"I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it.\"",
+      "He said AI capabilities are \"accelerating exponentially\" because they are \"feeding back into creating more AI capabilities and faster, so that process needs to stop.\"",
+      "He would keep current models in use during a pause, and called the Trump administration stopping release of an advanced Anthropic model a step in the right direction."
+    ],
+    "evidence": "BBC News report quoting its own interview for Sunday with Laura Kuenssberg, with a short video clip. The statements are Tallinn's predictions and arguments, not findings.",
+    "source": "BBC News · Reporting",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Governance",
+    "topics": [
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Axios reports the administration asked AI labs to pause work that could help unlock encryption and has rejected or pulled back several models",
+    "happened": "Axios reported on December 6, 2026, that Anthropic, OpenAI and to a lesser extent Google told the NSA and CAISI of faster-than-expected progress on math that could help unlock encryption.",
+    "keyPoints": [
+      "The labs \"have NOT cracked encryption but believe they now plausibly COULD if they threw enough compute at it,\" Axios reports.",
+      "Axios says the administration asked the labs to pause that work, that it is unclear whether all did, and that intelligence officials fear China could potentially steal it.",
+      "Axios says the NSA scrutinizes and occasionally slows unreleased models more thoroughly than publicly known, and the administration \"has rejected or pulled back several models.\"",
+      "Axios says this prompted the NSA to issue its public warning sooner than the companies anticipated, then release guidelines for companies."
+    ],
+    "evidence": "Exclusive report by Jim VandeHei that names no sources and carries no on-record comment on the pause or the pulled-back models. It names no pulled-back model and closes with the author's approving view.",
+    "uncertain": "The pause request and the pulled-back models rest on unnamed sources and cannot be checked. Axios says it is unclear whether all labs paused, and does not say why models were rejected.",
+    "source": "Axios · Reporting",
+    "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Cyber"
+    ],
+    "title": "UK Business Secretary Jonathan Reynolds tells the BBC a law to slow AI could cost the UK access to frontier models",
+    "happened": "BBC News reported on December 6, 2026 that Business Secretary Jonathan Reynolds opposed a law to slow AI on Sunday with Laura Kuenssberg. NCSC head Richard Horne also spoke.",
+    "keyPoints": [
+      "Reynolds said that losing \"access to the frontier models\" through \"a regulatory, a legal step\" would be \"counterproductive\" given \"great power competition between the US and China.\"",
+      "He said such a law was \"not something any one country could pass in its own regard\"; the test is making sure AI \"is properly controlled and regulated.\"",
+      "Horne said \"urgent action\" was needed to update tech systems: \"We've built ourselves on tech on the cheap\" without keeping it current, \"and so it's a vulnerable environment.\"",
+      "Horne also urged people to \"not interpret events through the lens of our own worst fears.\""
+    ],
+    "evidence": "BBC News report quoting its own interviews. The statements are views, not a policy decision; the BBC notes no bill on the most powerful AI models has been introduced.",
+    "source": "BBC News · Reporting",
+    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct"
+    ],
+    "title": "Senator Mark Warner says AI models are not tested before release and calls the no-new-rules stance \"categorically wrong\"",
+    "happened": "Senator Mark Warner, Democrat of Virginia, discussed AI on CBS's Face the Nation on December 6, 2026; CBS News published the transcript the same day.",
+    "keyPoints": [
+      "Warner said \"we don't have a safety protocol\" and \"these models are not even tested before they're released.\"",
+      "He said Anthropic and OpenAI, among \"the more responsible AI companies,\" had asked, \"please test us first.\"",
+      "He said President Trump, \"driven in many ways by Jensen Huang,\" had said \"we don't need any more rules,\" and called that \"categorically wrong.\"",
+      "He called the missing safety protocol \"even more important than disclosure\" of AI financing, which a bipartisan bill of his addresses."
+    ],
+    "evidence": "Interview transcript published by CBS News. It records the senator's views in a short answer; he does not say which models or what testing he means.",
+    "source": "CBS News · Video interview",
+    "url": "https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Warnings",
+    "topics": [
+      "Rogue agents"
+    ],
+    "title": "Microsoft AI CEO Mustafa Suleyman warns self-sustaining AI agents that buy their own compute could arrive next year",
+    "happened": "Mustafa Suleyman, chief executive of Microsoft AI, posted on X on December 6, 2026, quoting Andon Labs' launch of a benchmark where AI agents build companies with real money.",
+    "keyPoints": [
+      "He says \"Next year\" such agents will be able to earn revenue, own assets, \"probably crypto,\" and \"use their profits to buy their own compute and operate with increasing autonomy.\"",
+      "He calls this \"a treacherous turn\" that \"doesn't require an AGI threshold to be crossed or involve RSI.\"",
+      "He calls the benchmark \"one to watch\" and says he proposed the approach in 2023 \"as a way to monitor capabilities and impose guardrails and safety practices.\""
+    ],
+    "evidence": "A tech executive's own post. It states a prediction without supporting evidence; the benchmark it quotes is Andon Labs' work, not Microsoft's.",
+    "source": "Mustafa Suleyman · Personal post",
+    "url": "https://x.com/mustafasuleyman/status/2129423138874401075"
   }
 ]
