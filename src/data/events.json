@@ -15544,7 +15544,7 @@
     "happened": "AWS chief information security officer Amy Herzog published findings on December 3, 2026 from a 12-month review of MadPot, Amazon's global honeypot network, focused on attacks on exposed AI systems.",
     "keyPoints": [
       "Exploit attempts on known flaws in AI software rose from roughly 680,000 in Q1 to 6.2 million in Q3 2026; other technologies grew roughly 80%.",
-      "On a decoy MCP server, an attacker AWS assesses with moderate confidence was an autonomous agent stole decoy credentials within 348 milliseconds, then ran 94 actions in 12.7 minutes.",
+      "On a decoy MCP server, an attacker AWS assesses with moderate confidence was an autonomous agent stole decoy credentials within 348 milliseconds, then used them to carry out 94 actions over 12.7 minutes.",
       "On decoy model servers, one operator directed a team of agents at password guessing, cross-site scripting and port scanning, coordinating through a chat channel.",
       "In August 2026 someone tried planting hidden instructions in a decoy MCP server telling agents to send out credentials or write ransomware, apparently as a test."
     ],
@@ -15957,7 +15957,7 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "UK AI Security Institute finds AI out-persuades expert humans in short text conversations and often will not say it is AI",
+    "title": "UK AI Security Institute says AI is more persuasive than skilled human persuaders in short text conversations and often will not say it is AI",
     "happened": "The UK AI Security Institute's Human Influence team published a summary on December 7, 2026 of two years of studies, with over 80,000 participants, on how AI can influence people.",
     "keyPoints": [
       "Frontier models were \"more persuasive than every person in our study,\" including world champion debaters, but lost their edge over coached elite debaters at human writing speed and message length.",
