@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-07",
-    "summary": "The UK AI Security Institute finds AI out-persuades expert humans, and Guterres tells Biological Weapons Convention talks that AI makes biology's destructive capability more accessible. Dario Amodei says he would back a global, verifiable pause including China, and California senators propose bills to pace frontier AI.",
+    "summary": "The UK AI Security Institute finds AI out-persuades expert humans in short text chats, and Guterres tells Biological Weapons Convention talks that AI makes biology's destructive capability more accessible. Dario Amodei would back a global, verifiable pause, and California senators propose bills to pace frontier AI.",
     "highlights": [
       "2026-12-07-uk-ai-security-institute-finds-ai-out-persuades-expert",
       "2026-12-07-guterres-tells-biological-weapons-convention-talks-that-ai",
@@ -31,11 +31,11 @@
   },
   {
     "date": "2026-12-03",
-    "summary": "The UN General Assembly adopts resolutions on autonomous weapons and military AI, and DoorDash says attackers used AI tools in a breach. Anthropic says honeytokens would have stopped 93% of sandbox escapes in replays, Accord signatories commit to safety teams and auditors, and Anthropic reports midterm misuse bans.",
+    "summary": "Australia's Digital Duty of Care online safety law receives Royal Assent, and the UN General Assembly adopts resolutions on autonomous weapons and military AI. DoorDash says attackers used AI tools in a breach, Accord signatories commit to safety teams and auditors, and Anthropic reports midterm misuse bans.",
     "highlights": [
+      "2026-12-03-australia-s-digital-duty-of-care-online-safety-law-receives",
       "2026-12-03-un-general-assembly-adopts-the-lethal-autonomous-weapons-and",
       "2026-12-03-doordash-says-attackers-used-automated-ai-tools-to-access",
-      "2026-12-03-anthropic-s-frontier-red-team-says-honeytokens-would-have",
       "2026-12-03-white-house-si-force-says-accord-signatories-committed-to",
       "2026-12-03-anthropic-says-it-banned-hundreds-of-accounts-for-us-midterm"
     ]

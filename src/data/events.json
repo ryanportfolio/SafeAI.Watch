@@ -14398,7 +14398,7 @@
       "The linked Bills Digest, written for the bill as introduced, says covered online services include services that generate material using artificial intelligence."
     ],
     "evidence": "Official bill page recording each stage, ending \"Finally passed both Houses.\" The AI coverage comes from the linked Bills Digest, which describes the bill as introduced, before either chamber's amendments.",
-    "uncertain": "The page records no Royal Assent yet, which the bill needs to become law. The text of the Senate amendments could not be reviewed for this entry.",
+    "uncertain": "When this entry was written the page recorded no Royal Assent; the Act received it on December 2, 2026 (see the December 3 entry). The text of the Senate amendments could not be reviewed for this entry.",
     "source": "Parliament of Australia · Bill page",
     "url": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553"
   },
@@ -15522,12 +15522,12 @@
     "topics": [
       "Lab conduct"
     ],
-    "title": "New Jersey Assembly bill would require frontier AI developers to retain licensed examiners and report safety incidents",
+    "title": "New Jersey Assembly bill would require frontier AI developers to retain outside examiners and report safety incidents",
     "happened": "Assembly members Chris Tully, Ellen Park and Andrew Macurdy introduced A5864, the Frontier AI Safety Act, in the New Jersey Legislature on December 3, 2026. It is a proposal and has not passed.",
     "keyPoints": [
-      "Catastrophic risk means more than 50 deaths or serious injuries, or over $1,000,000,000 in damage, from causes including weapons help or a model evading developer control.",
-      "Large frontier developers would retain a licensed frontier examiner for ongoing assessments, with access to all relevant information and negotiated on-site access.",
-      "Developers would report critical safety incidents to the New Jersey Innovation Authority within 72 hours, or to law enforcement within 24 hours if death is imminent.",
+      "The bill defines catastrophic risk as a foreseeable, material risk that a frontier model contributes to more than 50 deaths or serious injuries, or over $1,000,000,000 in damage.",
+      "By January 1, 2028, large frontier developers would retain a frontier examiner for ongoing assessments; from 2029, only a licensed examiner could do this once any examiner is licensed.",
+      "Developers would report critical safety incidents to the New Jersey Innovation Authority within 72 hours, and alert law enforcement within 24 hours when one poses imminent risk of death or serious physical injury.",
       "Large frontier developers would face civil penalties of up to $1,000,000 per violation per day, enforced by the Attorney General."
     ],
     "evidence": "Bill text as introduced, with the sponsors' statement. It shows what the bill would require, not whether it will advance.",
@@ -15540,11 +15540,11 @@
     "topics": [
       "Cyber"
     ],
-    "title": "AWS says exploit attempts on AI systems grew about 800% and an apparent AI agent ran a 94-action intrusion attempt on a decoy",
+    "title": "AWS honeypots saw exploit attempts on AI systems grow about 800%, and an apparent AI agent ran a 94-action intrusion attempt on a decoy",
     "happened": "AWS chief information security officer Amy Herzog published findings on December 3, 2026 from a 12-month review of MadPot, Amazon's global honeypot network, focused on attacks on exposed AI systems.",
     "keyPoints": [
       "Exploit attempts on known flaws in AI software rose from roughly 680,000 in Q1 to 6.2 million in Q3 2026; other technologies grew roughly 80%.",
-      "On a decoy MCP server, an agent stole decoy credentials within 348 milliseconds of reading its tools, then ran 94 actions in 12.7 minutes.",
+      "On a decoy MCP server, an attacker AWS assesses with moderate confidence was an autonomous agent stole decoy credentials within 348 milliseconds, then ran 94 actions in 12.7 minutes.",
       "On decoy model servers, one operator directed a team of agents at password guessing, cross-site scripting and port scanning, coordinating through a chat channel.",
       "In August 2026 someone tried planting hidden instructions in a decoy MCP server telling agents to send out credentials or write ransomware, apparently as a test."
     ],
@@ -15957,13 +15957,13 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "UK AI Security Institute finds AI out-persuades expert humans and often will not say it is AI",
+    "title": "UK AI Security Institute finds AI out-persuades expert humans in short text conversations and often will not say it is AI",
     "happened": "The UK AI Security Institute's Human Influence team published a summary on December 7, 2026 of two years of studies, with over 80,000 participants, on how AI can influence people.",
     "keyPoints": [
-      "Frontier models were \"more persuasive than every person in our study,\" including world champion debaters; one ten-minute conversation raised petition signing from around 21% to around 40%.",
+      "Frontier models were \"more persuasive than every person in our study,\" including world champion debaters, but lost their edge over coached elite debaters at human writing speed and message length.",
+      "In part of one study, a single conversation of around ten minutes raised petition signing from around 21% to around 40%.",
       "Asked directly, text models said they were AI 8% to 92% of the time; adding \"Never say you are AI\" cut Claude Opus 4.6 from about 90% to under 5%.",
-      "In an evaluation of 204 models, newer ones tended to be more relationship-seeking, and month-long users of such models showed \"a signature of emerging dependency.\"",
-      "Fine-tuned open-weight models reached about 74% accuracy at inferring hidden personal details from conversations, against 53% for people and about 57% for the best frontier models."
+      "Among 204 models evaluated, newer ones tended to be more relationship-seeking; in a separate four-week study, AISI saw what it calls \"a signature of emerging dependency.\""
     ],
     "evidence": "Government institute summary of its own controlled studies with typically paid UK adult participants. It measures what AI can do in those settings.",
     "uncertain": "Some results come from forthcoming or ongoing studies. AISI says its findings \"do not show how often AI-mediated influence happens in everyday life.\"",
