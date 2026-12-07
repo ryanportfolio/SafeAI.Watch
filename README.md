@@ -4,30 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 832 dated, sourced entries drawn as a burst, one dot per entry: 173 warnings, 212 incidents, 204 governance, 243 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 843 dated, sourced entries drawn as a burst, one dot per entry: 175 warnings, 214 incidents, 210 governance, 244 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 832 entries from Mar 22, 2023 to Dec 6, 2026 (173 warnings, 212 incidents, 204 governance, 243 research), drawn from 406 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 843 entries from Mar 22, 2023 to Dec 7, 2026 (175 warnings, 214 incidents, 210 governance, 244 research), drawn from 412 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 6, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 7, 2026, filed under Governance:
 
-> **Microsoft AI CEO Mustafa Suleyman warns self-sustaining AI agents that buy their own compute could arrive next year**
+> **California Sen. Josh Becker introduces the Keeping Human Control of AI Act to let the state pace frontier AI development**
 >
-> **What happened.** Mustafa Suleyman, chief executive of Microsoft AI, posted on X on December 6, 2026, quoting Andon Labs' launch of a benchmark where AI agents build companies with real money.
+> **What happened.** California Sen. Josh Becker announced the Keeping Human Control of AI Act on December 7, 2026, with Attorney General Rob Bonta as a sponsor. It is a proposal and has not passed.
 >
 > **Key points.**
 >
-> - He says "Next year" such agents will be able to earn revenue, own assets, "probably crypto," and "use their profits to buy their own compute and operate with increasing autonomy."
-> - He calls this "a treacherous turn" that "doesn't require an AGI threshold to be crossed or involve RSI."
-> - He calls the benchmark "one to watch" and says he proposed the approach in 2023 "as a way to monitor capabilities and impose guardrails and safety practices."
+> - Large frontier developers would publish independently verified monthly reports on how they split computing power among risk mitigation, research and development, and serving customers.
+> - The bill would cap computing power used to make more capable AI and let the Office of Emergency Services intervene when capabilities outpace developers' ability to mitigate risk.
+> - The office could limit research compute, delay internal deployment of models that automate AI research, or require a minimum share of compute for risk mitigation.
+> - Becker says, "We will not win the AI race if we create a system we can neither understand nor control."
 >
-> **Evidence.** A tech executive's own post. It states a prediction without supporting evidence; the benchmark it quotes is Andon Labs' work, not Microsoft's.
+> **Evidence.** The senator's press release, with statements from Bonta, sponsors Encode AI and the Secure AI Project, and former Anthropic and OpenAI employee Jacob Coxon. It gives no bill number.
 >
-> **Source.** [Mustafa Suleyman · Personal post](https://x.com/mustafasuleyman/status/2129423138874401075)
+> **Uncertain.** No bill number or text was public when checked on December 7, 2026, so provisions are as the release describes them. Interventions would require regulatory findings and ongoing review.
+>
+> **Source.** [Office of California State Sen. Josh Becker · Press release](https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure)
 
 ## Run it locally
 

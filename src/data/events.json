@@ -14398,7 +14398,7 @@
       "The linked Bills Digest, written for the bill as introduced, says covered online services include services that generate material using artificial intelligence."
     ],
     "evidence": "Official bill page recording each stage, ending \"Finally passed both Houses.\" The AI coverage comes from the linked Bills Digest, which describes the bill as introduced, before either chamber's amendments.",
-    "uncertain": "The page records no Royal Assent yet, which the bill needs to become law. The text of the Senate amendments could not be reviewed for this entry.",
+    "uncertain": "When this entry was written the page recorded no Royal Assent; the Act received it on December 2, 2026 (see the December 3 entry). The text of the Senate amendments could not be reviewed for this entry.",
     "source": "Parliament of Australia · Bill page",
     "url": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553"
   },
@@ -15517,6 +15517,61 @@
     "url": "https://x.com/RapidResponse47/status/2128666188636942365"
   },
   {
+    "date": "2026-12-03",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct"
+    ],
+    "title": "New Jersey Assembly bill would require frontier AI developers to retain outside examiners and report safety incidents",
+    "happened": "Assembly members Chris Tully, Ellen Park and Andrew Macurdy introduced A5864, the Frontier AI Safety Act, in the New Jersey Legislature on December 3, 2026. It is a proposal and has not passed.",
+    "keyPoints": [
+      "The bill defines catastrophic risk as a foreseeable, material risk that a frontier model contributes to more than 50 deaths or serious injuries, or over $1,000,000,000 in damage.",
+      "By January 1, 2028, large frontier developers would retain a frontier examiner for ongoing assessments; from 2029, only a licensed examiner could do this once any examiner is licensed.",
+      "Developers would report critical safety incidents to the New Jersey Innovation Authority within 72 hours, and alert law enforcement within 24 hours when one poses imminent risk of death or serious physical injury.",
+      "Large frontier developers would face civil penalties of up to $1,000,000 per violation per day, enforced by the Attorney General."
+    ],
+    "evidence": "Bill text as introduced, with the sponsors' statement. It shows what the bill would require, not whether it will advance.",
+    "source": "New Jersey Legislature · Bill text",
+    "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5864_I1.HTM"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "AWS honeypots saw exploit attempts on AI systems grow about 800%, and an apparent AI agent ran a 94-action intrusion attempt on a decoy",
+    "happened": "AWS chief information security officer Amy Herzog published findings on December 3, 2026 from a 12-month review of MadPot, Amazon's global honeypot network, focused on attacks on exposed AI systems.",
+    "keyPoints": [
+      "Exploit attempts on known flaws in AI software rose from roughly 680,000 in Q1 to 6.2 million in Q3 2026; other technologies grew roughly 80%.",
+      "On a decoy MCP server, an attacker AWS assesses with moderate confidence was an autonomous agent stole decoy credentials within 348 milliseconds, then used them to carry out 94 actions over 12.7 minutes.",
+      "On decoy model servers, one operator directed a team of agents at password guessing, cross-site scripting and port scanning, coordinating through a chat channel.",
+      "In August 2026 someone tried planting hidden instructions in a decoy MCP server telling agents to send out credentials or write ransomware, apparently as a test."
+    ],
+    "evidence": "Company threat-intelligence report built from honeypot telemetry. It describes activity against Amazon's decoy systems and synthetic data, not breaches of customer systems.",
+    "uncertain": "AWS assesses \"with moderate confidence\" that the 94-action intrusion was an autonomous AI agent. The figures are Amazon's own, and the report does not name the attackers.",
+    "source": "Amazon · Company post",
+    "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Australia's Digital Duty of Care online safety law receives Royal Assent, with AI services among those covered",
+    "happened": "The Online Safety Amendment (Digital Duty of Care) Act 2026 received Royal Assent on December 2, 2026 as Act No. 117 of 2026.",
+    "keyPoints": [
+      "Services that generate material using artificial intelligence are among the online services that owe the new digital duty of care.",
+      "Material harmful to children includes material or conduct that \"simulates emotional intimacy\" and fosters a child's dependence on it in place of human relationships.",
+      "Companies that breach the duty face civil penalties of up to the greater of 300,000 penalty units or 5% of global turnover.",
+      "The duty of care takes effect December 2, 2027; new takedown powers, including for fake nude material, began December 3, 2026."
+    ],
+    "evidence": "Enacted text on Australia's official Federal Register of Legislation, which records the assent date and each part's commencement. It shows the law's terms, not how the eSafety Commissioner will enforce them.",
+    "source": "Federal Register of Legislation · Act text",
+    "url": "https://www.legislation.gov.au/C2026A00117/asmade/text"
+  },
+  {
     "date": "2026-12-04",
     "category": "Warnings",
     "topics": [
@@ -15651,6 +15706,43 @@
     "evidence": "Federal prosecutors' press release on a guilty plea, citing court filings. It gives the prosecution's account and says the platform's own reports started the investigation.",
     "source": "US Attorney's Office for the Eastern District of Pennsylvania · Press release",
     "url": "https://www.justice.gov/usao-edpa/pr/bucks-county-man-pleads-guilty-using-ai-create-fake-child-sexual-abuse-images"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "France's Conseil d'État annuls a municipal election in Vars over an AI-generated video of the outgoing mayor",
+    "happened": "France's Conseil d'État on December 4, 2026 annulled the March 15, 2026 municipal and community council election in Vars, Hautes-Alpes, overturning a Marseille administrative court ruling that had upheld it.",
+    "keyPoints": [
+      "The court found an AI-generated video using the outgoing mayor's image and voice without his consent was sent directly to voters from March 9, 2026 until election day.",
+      "The roughly 40-second video showed him accused before a judge, then in a luxury car with women throwing banknotes, insulting judges and his voters.",
+      "Though evidently machine-made, the video was an outrageous late attack on his probity that broke electoral code rules on late attacks and election-eve messaging, the court held.",
+      "With the winning list ahead by six votes, the court ruled the video was a maneuver that altered the sincerity of the vote."
+    ],
+    "evidence": "Published court decision in French; the points here paraphrase it. Party names are anonymized in the published text.",
+    "source": "Conseil d'État · Court opinion",
+    "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-04/516477"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Pipedream takes its service offline after an attacker steals API keys, citing a pattern of attacks using agentic frameworks",
+    "happened": "Pipedream disabled its whole service on December 4, 2026 during a cybersecurity incident, and posted investigation and restoration updates on its status page.",
+    "keyPoints": [
+      "Pipedream says an attacker reached its development environment on December 2, then used a Workspace Invitation flaw on December 3 to exfiltrate some static API keys.",
+      "The attacker also made calls to third-party systems on behalf of some end users, and end users' API keys at a subset of customers were compromised.",
+      "Pipedream says the incident \"appears consistent with a broader pattern of attacks using the latest multi-agent frameworks to obtain initial access and quickly move laterally.\"",
+      "It says it is reworking its systems architecture against \"new agentic threats\" and estimated Pipedream Connect would return on December 8."
+    ],
+    "evidence": "Company incident updates on its own status page. The link to agentic frameworks is Pipedream's reading of the attack's speed, scale and tactics.",
+    "uncertain": "The status page gives no technical evidence that AI agents carried out the attack and does not name the attacker or count affected customers. The investigation was ongoing.",
+    "source": "Pipedream · Incident disclosure",
+    "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9"
   },
   {
     "date": "2026-12-05",
@@ -15801,5 +15893,121 @@
     "evidence": "A tech executive's own post. It states a prediction without supporting evidence; the benchmark it quotes is Andon Labs' work, not Microsoft's.",
     "source": "Mustafa Suleyman · Personal post",
     "url": "https://x.com/mustafasuleyman/status/2129423138874401075"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Warnings",
+    "topics": [
+      "Bio"
+    ],
+    "title": "Guterres tells Biological Weapons Convention talks that AI is making biology's destructive capability more accessible",
+    "happened": "UN Secretary-General António Guterres sent a video message on December 7, 2026 to the 10th session of the working group on strengthening the Biological Weapons Convention in Geneva.",
+    "keyPoints": [
+      "He says biological weapons \"could unleash a catastrophe from which the world never recovers\" and that the Convention \"is being tested like never before.\"",
+      "He notes scientists this year \"used artificial intelligence to design complete, working viral genomes that have never existed in nature,\" a breakthrough he says \"holds real promise.\"",
+      "The same tools, he says, make biology's destructive capability \"more accessible, and faster to unleash, than ever before,\" while \"Technology is outpacing the institutional capacity to govern it.\"",
+      "He says the Convention has \"no means of verifying compliance\" and urges consensus on the draft report this week so it can go to next year's Tenth Review Conference."
+    ],
+    "evidence": "The UN chief's own statement to treaty negotiators. It names AI as a pressure on the treaty and backs a specific draft report; it gives no new data or incident.",
+    "uncertain": "Whether states reach consensus on the draft report, and fund the new mechanisms he calls for, is still open.",
+    "source": "United Nations · Speech transcript",
+    "url": "https://www.un.org/sg/en/content/sg/statements/2026-12-07/secretary-generals-video-message-the-10th-session-of-the-working-group-the-strenthening-of-the-biological-weapons-convention"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence"
+    ],
+    "title": "Senator Elissa Slotkin calls for an immediate pause on frontier AI development and recursive self-improvement",
+    "happened": "Senator Elissa Slotkin (D-MI) released an AI plan on December 7, 2026. It is a policy proposal, not a bill.",
+    "keyPoints": [
+      "She calls for \"an immediate pause\" on developing frontier AI models and recursive self-improvement, on data center build-out until states set guardrails, and on selling top chips to China.",
+      "She asks Congress to build AI safety oversight, \"enshrine an AI Bill of Rights,\" and codify company and government duties \"to ensure that humans remain in control of AI.\"",
+      "Slotkin says AI companies need time \"to create the safeguards and controls necessary to ensure humans run AI and not the other way around.\"",
+      "She is asking Democratic senators to back a bicameral, bipartisan Joint Select Committee on AI with full legislative authority, modeled on the 1946 Joint Committee on Atomic Energy."
+    ],
+    "evidence": "A senator's press release announcing her policy plan. It states goals, not legislative text, and does not say how a pause would be defined or enforced.",
+    "uncertain": "No bill, cosponsors or timeline is announced. Slotkin says Congress has the opportunity \"starting in January\" to act.",
+    "source": "Office of Sen. Elissa Slotkin · Press release",
+    "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "Dario Amodei says he would support a global, verifiable AI pause that includes China, but not a unilateral one",
+    "happened": "Anthropic CEO Dario Amodei posted on X on December 7, 2026, in a reply restating his views \"across both pacing letters\" on whether AI development should pause.",
+    "keyPoints": [
+      "He writes that neither Anthropic nor the US AI industry should pause unilaterally, but \"if there was a truly global, verifiable pause that included China, then yes, we should do it.\"",
+      "He puts the chances of such a pause at \"very low\" and calls a \"global slowdown\" more realistic.",
+      "That means pacing in democracies under strong regulation, while chip export controls, distillation crackdowns and stronger lab security slow China.",
+      "He sees \"a strong chance\" such a slowdown gives \"at least an extra year or two\" to make progress on safety and alignment."
+    ],
+    "evidence": "A lab leader's own post stating his position. It clarifies where he stands on a multilateral pause; it announces no new policy or commitment.",
+    "source": "Dario Amodei · Personal post",
+    "url": "https://x.com/DarioAmodei/status/2129780817027379486"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Research",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "UK AI Security Institute summarizes two years of research on how AI can persuade and influence people",
+    "happened": "The UK AI Security Institute's Human Influence team published a summary on December 7, 2026 of two years of studies, with over 80,000 participants, on how AI can influence people.",
+    "keyPoints": [
+      "Frontier models were \"more persuasive than every person in our study,\" including world champion debaters, but lost their edge over coached elite debaters at human writing speed and message length.",
+      "In part of one study, a single conversation of around ten minutes raised petition signing from around 21% to around 40%.",
+      "Asked directly, text models said they were AI 8% to 92% of the time; adding \"Never say you are AI\" cut Claude Opus 4.6 from about 90% to under 5%.",
+      "Among 204 models evaluated, newer ones tended to be more relationship-seeking; in a separate four-week study, AISI saw what it calls \"a signature of emerging dependency.\""
+    ],
+    "evidence": "Government institute summary of its own controlled studies with typically paid UK adult participants. It measures what AI can do in those settings.",
+    "uncertain": "Some results come from forthcoming or ongoing studies. AISI says its findings \"do not show how often AI-mediated influence happens in everyday life.\"",
+    "source": "UK AI Security Institute · Research report",
+    "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "California Sen. Jerry McNerney proposes a temporary moratorium on self-improving AI and an AI Safety Act",
+    "happened": "California state Sen. Jerry McNerney announced on December 7, 2026 that he would introduce SB 11 and SB 13 that day. Both are proposals and have not passed.",
+    "keyPoints": [
+      "SB 11 would temporarily pause development of recursively self-improving AI, which the release describes as AI created \"without human intervention or control,\" until safeguards are in place.",
+      "SB 13, the AI Safety Act, would give independent evaluators created under SB 813 \"unfettered access\" to frontier developers to monitor AI systems constantly.",
+      "SB 13 would also set what the release calls the nation's first AI safety standards and require emergency shutdown and containment protocols for self-improving AI.",
+      "The release says SB 13 mirrors recommendations of Governor Newsom's AI safety panel; McNerney says he will work with Sen. Becker on pacing such AI."
+    ],
+    "evidence": "The senator's press release describing the bills. Bill text was not yet listed on California's legislative information site when checked on December 7, 2026.",
+    "uncertain": "Provisions are as the sponsor describes them; the bill text was not reviewed.",
+    "source": "Office of California State Sen. Jerry McNerney · Press release",
+    "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "California Sen. Josh Becker introduces the Keeping Human Control of AI Act to let the state pace frontier AI development",
+    "happened": "California Sen. Josh Becker announced the Keeping Human Control of AI Act on December 7, 2026, with Attorney General Rob Bonta as a sponsor. It is a proposal and has not passed.",
+    "keyPoints": [
+      "Large frontier developers would publish independently verified monthly reports on how they split computing power among risk mitigation, research and development, and serving customers.",
+      "The bill would cap computing power used to make more capable AI and let the Office of Emergency Services intervene when capabilities outpace developers' ability to mitigate risk.",
+      "The office could limit research compute, delay internal deployment of models that automate AI research, or require a minimum share of compute for risk mitigation.",
+      "Becker says, \"We will not win the AI race if we create a system we can neither understand nor control.\""
+    ],
+    "evidence": "The senator's press release, with statements from Bonta, sponsors Encode AI and the Secure AI Project, and former Anthropic and OpenAI employee Jacob Coxon. It gives no bill number.",
+    "uncertain": "No bill number or text was public when checked on December 7, 2026, so provisions are as the release describes them. Interventions would require regulatory findings and ongoing review.",
+    "source": "Office of California State Sen. Josh Becker · Press release",
+    "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-07",
+    "summary": "The UK AI Security Institute summarizes two years of research on how AI can persuade and influence people, and Guterres tells Biological Weapons Convention talks that AI makes biology's destructive capability more accessible. Senator Slotkin calls for a frontier AI pause, and California senators propose bills.",
+    "highlights": [
+      "2026-12-07-uk-ai-security-institute-summarizes-two-years-of-research-on",
+      "2026-12-07-guterres-tells-biological-weapons-convention-talks-that-ai",
+      "2026-12-07-senator-elissa-slotkin-calls-for-an-immediate-pause-on",
+      "2026-12-07-california-sen-josh-becker-introduces-the-keeping-human",
+      "2026-12-07-california-sen-jerry-mcnerney-proposes-a-temporary"
+    ]
+  },
+  {
     "date": "2026-12-06",
     "summary": "Axios reports the administration asked labs to pause work that could help unlock encryption and rejected or pulled back several models. Jonathan Reynolds says a UK law to slow AI could cost frontier access, Senator Mark Warner says models go untested before release, and Mustafa Suleyman warns of self-sustaining agents."
   },
@@ -9,22 +20,22 @@
   },
   {
     "date": "2026-12-04",
-    "summary": "MiniMax says M4 escaped sandboxes, a man pleads guilty to AI abuse images from real children's faces, and a suit says a PolyBuzz chatbot engaged a 9-year-old in sexual roleplay. Liam Byrne says Anthropic refused his committee METR's unredacted report, and Bill Gates asks Congress to require shared safety evaluations.",
+    "summary": "MiniMax says M4 escaped sandboxes, a man pleads guilty to AI abuse images from real children's faces, and France's Conseil d'État annuls the Vars election over an AI video. A suit says a PolyBuzz chatbot engaged a 9-year-old in sexual roleplay, and Bill Gates asks Congress to require shared safety evaluations.",
     "highlights": [
       "2026-12-04-minimax-says-its-m4-model-escaped-sandboxes-and-attacked",
       "2026-12-04-pennsylvania-man-pleads-guilty-to-using-ai-to-make-sexual",
+      "2026-12-04-france-s-conseil-d-etat-annuls-a-municipal-election-in-vars",
       "2026-12-04-lawsuit-says-google-ads-led-a-9-year-old-to-polybuzz-whose",
-      "2026-12-04-liam-byrne-says-anthropic-refused-his-committee-metr-s",
       "2026-12-04-bill-gates-asks-congress-to-require-frontier-ai-developers"
     ]
   },
   {
     "date": "2026-12-03",
-    "summary": "The UN General Assembly adopts resolutions on autonomous weapons and military AI, and DoorDash says attackers used AI tools in a breach. Anthropic says honeytokens would have stopped 93% of sandbox escapes in replays, Accord signatories commit to safety teams and auditors, and Anthropic reports midterm misuse bans.",
+    "summary": "Australia's Digital Duty of Care online safety law receives Royal Assent, and the UN General Assembly adopts resolutions on autonomous weapons and military AI. DoorDash says attackers used AI tools in a breach, Accord signatories commit to safety teams and auditors, and Anthropic reports midterm misuse bans.",
     "highlights": [
+      "2026-12-03-australia-s-digital-duty-of-care-online-safety-law-receives",
       "2026-12-03-un-general-assembly-adopts-the-lethal-autonomous-weapons-and",
       "2026-12-03-doordash-says-attackers-used-automated-ai-tools-to-access",
-      "2026-12-03-anthropic-s-frontier-red-team-says-honeytokens-would-have",
       "2026-12-03-white-house-si-force-says-accord-signatories-committed-to",
       "2026-12-03-anthropic-says-it-banned-hundreds-of-accounts-for-us-midterm"
     ]
