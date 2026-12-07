@@ -30,7 +30,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > **Uncertain.** No bill number or text was public when checked on December 7, 2026, so provisions are as the release describes them. Interventions would require regulatory findings and ongoing review.
 >
-> **Source.** [California State Senate (Sen. Josh Becker) · Press release](https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure)
+> **Source.** [Office of California State Sen. Josh Becker · Press release](https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure)
 
 ## Run it locally
 

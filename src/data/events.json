@@ -15347,24 +15347,6 @@
     "url": "https://weibo.com/2935804003/Ru5J5yMcU"
   },
   {
-    "date": "2026-12-02",
-    "category": "Governance",
-    "topics": [
-      "Harm to people"
-    ],
-    "title": "Australia's Digital Duty of Care online safety law receives Royal Assent, with AI services among those covered",
-    "happened": "The Online Safety Amendment (Digital Duty of Care) Act 2026 received Royal Assent on December 2, 2026 as Act No. 117 of 2026.",
-    "keyPoints": [
-      "Services that generate material using artificial intelligence are among the online services that owe the new digital duty of care.",
-      "Material harmful to children includes material or conduct that \"simulates emotional intimacy\" and fosters a child's dependence on it in place of human relationships.",
-      "Companies that breach the duty face civil penalties of the greater of 300,000 penalty units or 5% of global turnover.",
-      "The duty of care takes effect December 2, 2027; new takedown powers, including for fake nude material, began December 3, 2026."
-    ],
-    "evidence": "Enacted text on Australia's official Federal Register of Legislation, which records the assent date and each part's commencement. It shows the law's terms, not how the eSafety Commissioner will enforce them.",
-    "source": "Federal Register of Legislation · Act text",
-    "url": "https://www.legislation.gov.au/C2026A00117/asmade/text"
-  },
-  {
     "date": "2026-12-03",
     "category": "Research",
     "topics": [
@@ -15558,7 +15540,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "AWS says exploit attempts on AI systems grew about 800% and an apparent AI agent ran a 94-action intrusion on a decoy",
+    "title": "AWS says exploit attempts on AI systems grew about 800% and an apparent AI agent ran a 94-action intrusion attempt on a decoy",
     "happened": "AWS chief information security officer Amy Herzog published findings on December 3, 2026 from a 12-month review of MadPot, Amazon's global honeypot network, focused on attacks on exposed AI systems.",
     "keyPoints": [
       "Exploit attempts on known flaws in AI software rose from roughly 680,000 in Q1 to 6.2 million in Q3 2026; other technologies grew roughly 80%.",
@@ -15570,6 +15552,24 @@
     "uncertain": "AWS assesses \"with moderate confidence\" that the 94-action intrusion was an autonomous AI agent. The figures are Amazon's own, and the report does not name the attackers.",
     "source": "Amazon · Company post",
     "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Australia's Digital Duty of Care online safety law receives Royal Assent, with AI services among those covered",
+    "happened": "The Online Safety Amendment (Digital Duty of Care) Act 2026 received Royal Assent on December 2, 2026 as Act No. 117 of 2026.",
+    "keyPoints": [
+      "Services that generate material using artificial intelligence are among the online services that owe the new digital duty of care.",
+      "Material harmful to children includes material or conduct that \"simulates emotional intimacy\" and fosters a child's dependence on it in place of human relationships.",
+      "Companies that breach the duty face civil penalties of up to the greater of 300,000 penalty units or 5% of global turnover.",
+      "The duty of care takes effect December 2, 2027; new takedown powers, including for fake nude material, began December 3, 2026."
+    ],
+    "evidence": "Enacted text on Australia's official Federal Register of Legislation, which records the assent date and each part's commencement. It shows the law's terms, not how the eSafety Commissioner will enforce them.",
+    "source": "Federal Register of Legislation · Act text",
+    "url": "https://www.legislation.gov.au/C2026A00117/asmade/text"
   },
   {
     "date": "2026-12-04",
@@ -15965,7 +15965,7 @@
       "In an evaluation of 204 models, newer ones tended to be more relationship-seeking, and month-long users of such models showed \"a signature of emerging dependency.\"",
       "Fine-tuned open-weight models reached about 74% accuracy at inferring hidden personal details from conversations, against 53% for people and about 57% for the best frontier models."
     ],
-    "evidence": "Government institute summary of its own controlled studies with paid UK adult participants. It measures what AI can do in those settings.",
+    "evidence": "Government institute summary of its own controlled studies with typically paid UK adult participants. It measures what AI can do in those settings.",
     "uncertain": "Some results come from forthcoming or ongoing studies. AISI says its findings \"do not show how often AI-mediated influence happens in everyday life.\"",
     "source": "UK AI Security Institute · Research report",
     "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
@@ -16007,7 +16007,7 @@
     ],
     "evidence": "The senator's press release, with statements from Bonta, sponsors Encode AI and the Secure AI Project, and former Anthropic and OpenAI employee Jacob Coxon. It gives no bill number.",
     "uncertain": "No bill number or text was public when checked on December 7, 2026, so provisions are as the release describes them. Interventions would require regulatory findings and ongoing review.",
-    "source": "California State Senate (Sen. Josh Becker) · Press release",
+    "source": "Office of California State Sen. Josh Becker · Press release",
     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
   }
 ]
