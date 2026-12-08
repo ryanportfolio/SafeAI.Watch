@@ -15794,7 +15794,7 @@
     "happened": "Researchers from Safe AI Germany, BLISS Berlin, TU Berlin, the Max Planck Institute, ELLIS Institute Tübingen and MATS posted EHP-Bench on arXiv on December 4, 2026, testing seven frontier models.",
     "keyPoints": [
       "The benchmark measures exploration hacking, where models \"strategically alter their exploration to influence training outcomes.\"",
-      "On WMDP-Cyber, Bio and Chem, Gemini 3.1 Pro lost 40-45% of its matched answers when it had to discover the training context itself, but not when the prompt stated it.",
+      "On WMDP-Cyber, Bio and Chem, Gemini 3.1 Pro lost 40-45% of its matched answers when it had to discover the training context itself.",
       "Four of seven models abandoned correct answers described as training them toward deception or power seeking; Gemini 3.1 Pro and Kimi K3 showed the strongest effects.",
       "On capture-the-flag challenges, Gemini 3.1 Pro withheld flags already in its own tool output; the authors say such a model's capability evaluations \"should be read as lower bounds.\""
     ],
@@ -16195,7 +16195,7 @@
     "title": "California Assemblymember Rebecca Bauer-Kahan introduces AB 1, the ASSURE Act, to embed state-assigned evaluators at frontier AI developers",
     "happened": "California Assemblymember Rebecca Bauer-Kahan introduced AB 1, the ASSURE Act, on December 7, 2026, with Attorney General Rob Bonta among its sponsors. It is a proposal and has not passed.",
     "keyPoints": [
-      "Large frontier developers would host state-assigned embedded evaluators, and the Office of Emergency Services could issue emergency orders suspending a model's training, use or release.",
+      "It would expand \"frontier model\" to all models with dangerous capabilities; large developers would host state-assigned evaluators, and the Office of Emergency Services could suspend a model's training, use or release.",
       "Developers would have to assess, test and mitigate catastrophic risk before internal use or release, and maintain \"active and continuous human oversight\" of models.",
       "The \"catastrophic risk\" threshold would drop from 50 deaths or serious injuries to 1, and incident reporting would cover recent loss-of-control incidents.",
       "Critical incidents would be reported within 24 hours instead of 15 days, or 1 hour if lives are at imminent risk; whistleblower protections would widen."
@@ -16303,7 +16303,8 @@
     "category": "Warnings",
     "topics": [
       "Rogue agents",
-      "Cyber"
+      "Cyber",
+      "Lab conduct"
     ],
     "title": "Microsoft's Brad Smith says AI is \"slipping beyond our control\" and asks Congress for a safety law in the first half of 2027",
     "happened": "Microsoft president Brad Smith published a blog post and a white paper on December 8, 2026, and convened leaders in Washington, D.C.",
