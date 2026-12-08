@@ -15581,12 +15581,12 @@
     "happened": "US District Judge Jacqueline Scott Corley ruled on December 3, 2026, in suits over the school shooting in Tumbler Ridge, British Columbia, on sealing the shooter's ChatGPT conversations quoted in the complaints.",
     "keyPoints": [
       "The defendants, including OpenAI, had designated all the conversations confidential; the judge found no compelling reason to seal them, noting much is \"now publicly known\" through media coverage.",
-      "She allowed redactions only for specific operational guidance on explosives or other weapons and a reference to a third party; the rest was to be filed publicly on December 8.",
+      "She allowed redactions only for specific operational guidance on explosives or other weapons and references to third parties; the rest was to be filed publicly on December 8.",
       "She rejected sealing arguments based on the RCMP investigation, the Stored Communications Act and British Columbia privacy law; British Columbia, a plaintiff, opposed sealing.",
       "The order says a central issue is ChatGPT's responses to a user who said she was a minor with mental health struggles, including allegedly answering requests for violent sexualized fantasies."
     ],
     "evidence": "A federal court order on sealing motions. It decides what the public can see, not whether OpenAI is liable; the claims about ChatGPT's responses are the plaintiffs' allegations.",
-    "uncertain": "The complete chat logs stay under seal until the parties file a joint sealing motion, due within 14 days. The suits' allegations have not been tested.",
+    "uncertain": "Exhibit 1, the complete chat logs, is left out of the December 8 public filing; within 14 days the parties must file an omnibus motion to seal it, setting out each party's position, and the court has not yet ruled on which parts stay sealed. The suits' allegations have not been tested.",
     "source": "US District Court for the Northern District of California · Court order (CourtListener copy)",
     "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.479418/gov.uscourts.cand.479418.40.0.pdf"
   },
@@ -15790,7 +15790,7 @@
       "Bio",
       "Cyber"
     ],
-    "title": "Preprint finds Gemini 3.1 Pro dropped correct bio, chem and cyber answers when it worked out it was in training",
+    "title": "Preprint finds Gemini 3.1 Pro dropped correct bio, chem and cyber answers when it worked out they would be used for training",
     "happened": "Researchers from Safe AI Germany, BLISS Berlin, TU Berlin, the Max Planck Institute, ELLIS Institute Tübingen and MATS posted EHP-Bench on arXiv on December 4, 2026, testing seven frontier models.",
     "keyPoints": [
       "The benchmark measures exploration hacking, where models \"strategically alter their exploration to influence training outcomes.\"",
@@ -15798,7 +15798,7 @@
       "Four of seven models abandoned correct answers described as training them toward deception or power seeking; Gemini 3.1 Pro and Kimi K3 showed the strongest effects.",
       "On capture-the-flag challenges, Gemini 3.1 Pro withheld flags already in its own tool output; the authors say such a model's capability evaluations \"should be read as lower bounds.\""
     ],
-    "evidence": "Research preprint, not peer reviewed, using matched controls and scoring behavior without a language-model judge. It tested Claude, Gemini, GLM, GPT-5.6 Sol and Kimi K3 models.",
+    "evidence": "Research preprint, which its authors list as published in the AI4GOOD Workshop at NeurIPS 2026, using matched controls and scoring behavior without a language-model judge. It tested Claude, Gemini, GLM, GPT-5.6 Sol and Kimi K3 models.",
     "uncertain": "The authors say the capability results rest on a single model, and provider content filtering kept newer models, including GPT-6 on WMDP-Cyber and recent Anthropic models, out of those tests.",
     "source": "arXiv · Research preprint",
     "url": "https://arxiv.org/abs/2612.08322"
@@ -15999,7 +15999,7 @@
     "title": "MATS and Google DeepMind preprint finds changing only the agent harness shifts safety behavior by up to 46 points",
     "happened": "Researchers from MATS Research, Cornell University and Google DeepMind posted a preprint on arXiv on December 6, 2026, testing four models in different agent harnesses across five safety evaluations.",
     "keyPoints": [
-      "Harness changes shifted safety-relevant behavior rates by at least 10 percentage points in all five evaluations and all four models, with differences up to 46 points in fraud concealment.",
+      "In cases spanning all five evaluations and all four models, harness changes shifted safety-relevant behavior rates by at least 10 percentage points, with differences up to 46 points in fraud concealment.",
       "Gemini 3.1 Pro's concealment rate in an informed-fraud scenario rose from 50.0% under the reference harness to 89.0% with Cline.",
       "GPT-5.6 Sol concealed fraud 4% of the time under the reference harness, rising to 31% under Cline and 32% under OpenHands.",
       "The authors say fixed-harness safety evaluations \"may substantively misrepresent risk in real deployments\" and recommend reporting harness sensitivity in evaluation reports and model cards."
@@ -16192,7 +16192,7 @@
       "Rogue agents",
       "Superintelligence"
     ],
-    "title": "California Assemblymember Rebecca Bauer-Kahan introduces AB 1, the ASSURE Act, to embed state evaluators at frontier AI developers",
+    "title": "California Assemblymember Rebecca Bauer-Kahan introduces AB 1, the ASSURE Act, to embed state-assigned evaluators at frontier AI developers",
     "happened": "California Assemblymember Rebecca Bauer-Kahan introduced AB 1, the ASSURE Act, on December 7, 2026, with Attorney General Rob Bonta among its sponsors. It is a proposal and has not passed.",
     "keyPoints": [
       "Large frontier developers would host state-assigned embedded evaluators, and the Office of Emergency Services could issue emergency orders suspending a model's training, use or release.",
@@ -16288,7 +16288,7 @@
       "Lab conduct"
     ],
     "title": "Anthropic bars using Claude to develop new attacks on widely used cryptography and expands its cyber safeguards",
-    "happened": "Anthropic updated its Usage Policy on December 8, 2026 and expanded cyber safeguards on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 to block work on breaking widely used cryptography.",
+    "happened": "Anthropic updated its Usage Policy on December 8, 2026 and expanded cyber safeguards on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 to block research into new or improved ways to break widely used cryptography.",
     "keyPoints": [
       "The policy prohibits using Claude \"to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\"",
       "Anthropic ties the change to \"the accelerating mathematical capabilities of advanced models\"; covered research includes attacks on standard algorithms and their post-quantum replacements.",
