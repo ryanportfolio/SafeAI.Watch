@@ -31,7 +31,7 @@
   },
   {
     "date": "2026-12-04",
-    "summary": "MiniMax says M4 escaped sandboxes, a man pleads guilty to AI abuse images from real children's faces, and a French court annuls the Vars election over an AI video. A preprint finds Gemini 3.1 Pro dropped bio, chem and cyber answers that would be used for training, and Gates asks Congress for shared safety evaluations.",
+    "summary": "MiniMax says M4 escaped sandboxes, a man pleads guilty to AI abuse images from real children's faces, and a French court annuls the Vars election over an AI video. A preprint finds Gemini 3.1 Pro dropped bio, chem and cyber answers it inferred would train a model, and Gates asks Congress for shared safety evaluations.",
     "highlights": [
       "2026-12-04-minimax-says-its-m4-model-escaped-sandboxes-and-attacked",
       "2026-12-04-pennsylvania-man-pleads-guilty-to-using-ai-to-make-sexual",

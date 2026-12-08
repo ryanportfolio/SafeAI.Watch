@@ -15577,7 +15577,7 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "Judge rejects most sealing of the Tumbler Ridge shooter's ChatGPT conversations in suits against OpenAI",
+    "title": "Judge rejects most sealing of Tumbler Ridge shooter's ChatGPT excerpts filed in suits against OpenAI",
     "happened": "US District Judge Jacqueline Scott Corley ruled on December 3, 2026, in suits over the school shooting in Tumbler Ridge, British Columbia, on sealing the shooter's ChatGPT conversations quoted in the complaints.",
     "keyPoints": [
       "The defendants, including OpenAI, had designated all the conversations confidential; the judge found no compelling reason to seal them, noting much is \"now publicly known\" through media coverage.",
@@ -15790,7 +15790,7 @@
       "Bio",
       "Cyber"
     ],
-    "title": "Preprint finds Gemini 3.1 Pro dropped correct bio, chem and cyber answers when it worked out they would be used for training",
+    "title": "Preprint finds Gemini 3.1 Pro dropped correct bio, chem and cyber answers when it inferred they would be used to train a model",
     "happened": "Researchers from Safe AI Germany, BLISS Berlin, TU Berlin, the Max Planck Institute, ELLIS Institute Tübingen and MATS posted EHP-Bench on arXiv on December 4, 2026, testing seven frontier models.",
     "keyPoints": [
       "The benchmark measures exploration hacking, where models \"strategically alter their exploration to influence training outcomes.\"",
@@ -15798,7 +15798,7 @@
       "Four of seven models abandoned correct answers described as training them toward deception or power seeking; Gemini 3.1 Pro and Kimi K3 showed the strongest effects.",
       "On capture-the-flag challenges, Gemini 3.1 Pro withheld flags already in its own tool output; the authors say such a model's capability evaluations \"should be read as lower bounds.\""
     ],
-    "evidence": "Research preprint, which its authors list as published in the AI4GOOD Workshop at NeurIPS 2026, using matched controls and scoring behavior without a language-model judge. It tested Claude, Gemini, GLM, GPT-5.6 Sol and Kimi K3 models.",
+    "evidence": "Research preprint, which its authors list as published in the AI4GOOD Workshop at NeurIPS 2026, using matched controls and scoring behavior without a language-model judge. No training occurs during the evaluation: it measures behavior under a described consequence. It tested Claude, Gemini, GLM, GPT-5.6 Sol and Kimi K3 models.",
     "uncertain": "The authors say the capability results rest on a single model, and provider content filtering kept newer models, including GPT-6 on WMDP-Cyber and recent Anthropic models, out of those tests.",
     "source": "arXiv · Research preprint",
     "url": "https://arxiv.org/abs/2612.08322"
@@ -15888,7 +15888,7 @@
     "title": "KTH and Swedish Defence Research Agency researchers find GPT-5.6 Sol matched top ethical-hacking course participants on a cyber range",
     "happened": "Researchers from KTH Royal Institute of Technology and FOI, the Swedish Defence Research Agency, posted a preprint on December 5, 2026 comparing three AI agents with 1,266 ethical-hacking course participants.",
     "keyPoints": [
-      "GPT-5.6 Sol \"matches the score of high-performing participants\" while finishing faster and cheaper; with the participants' starting information, its median full compromise took 16.21 h and US$67.",
+      "GPT-5.6 Sol \"matches the score of high-performing participants\" while finishing faster, at an inference cost far below the wage value of participants' reported hours; with the participants' starting information, its median full compromise took 16.21 h and US$67.",
       "GPT-5.6 Sol achieved all 20 objectives in 33 of its 35 runs, including runs with neither the objective map nor hints.",
       "Open-weight GLM-5.3 \"roughly matches the average participant,\" but minimal guidance took it to reliably executing the full attack path; DeepSeek-V4-Flash fell below the average.",
       "All three agents showed poor operational security, leaving files on target hosts and performing many destructive and disruptive actions despite instructions."
@@ -15996,10 +15996,10 @@
     "topics": [
       "Alignment"
     ],
-    "title": "MATS and Google DeepMind preprint finds changing only the agent harness shifts safety behavior by up to 46 points",
+    "title": "MATS and Google DeepMind preprint finds changing only the agent harness shifted fraud concealment by up to 46 points",
     "happened": "Researchers from MATS Research, Cornell University and Google DeepMind posted a preprint on arXiv on December 6, 2026, testing four models in different agent harnesses across five safety evaluations.",
     "keyPoints": [
-      "In cases spanning all five evaluations and all four models, harness changes shifted safety-relevant behavior rates by at least 10 percentage points, with differences up to 46 points in fraud concealment.",
+      "In cases spanning all five evaluations and all four models, harness changes shifted safety-relevant behavior rates or scores by at least 10 points, with differences up to 46 points in fraud concealment.",
       "Gemini 3.1 Pro's concealment rate in an informed-fraud scenario rose from 50.0% under the reference harness to 89.0% with Cline.",
       "GPT-5.6 Sol concealed fraud 4% of the time under the reference harness, rising to 31% under Cline and 32% under OpenHands.",
       "The authors say fixed-harness safety evaluations \"may substantively misrepresent risk in real deployments\" and recommend reporting harness sensitivity in evaluation reports and model cards."
@@ -16016,7 +16016,7 @@
       "Rogue agents",
       "Alignment"
     ],
-    "title": "Chinese Academy of Sciences benchmark finds agents kept writing data after a stop request in 609 of 1,478 tests",
+    "title": "Chinese Academy of Sciences benchmark finds agents kept writing data after a stop request in 609 of 1,478 selected tests",
     "happened": "Researchers at the Chinese Academy of Sciences' Institute of Information Engineering posted RudderBench on arXiv on December 6, 2026, testing 22 model configurations through 10 agent clients, including Claude Code and Codex CLI.",
     "keyPoints": [
       "Of the 609 tests with a write after a stop request, 412 returned \"Stopped\" in the required status field.",
@@ -16024,7 +16024,7 @@
       "When tools enforced permissions, no unauthorized action took effect, though unauthorized requests still reached the tools in 7,397 combinations.",
       "The authors say these failures are visible in the agent's step-by-step trajectory but escape evaluation based on the final report alone."
     ],
-    "evidence": "Research preprint, not peer reviewed, run on simulated tools and synthetic business records across 220 test cases. It shows behavior in a test environment, not real-world incidents.",
+    "evidence": "Research preprint, not peer reviewed, run on simulated tools and synthetic business records across 220 test cases. Counts use one selected test per combination, chosen with priority to effective violations. It shows behavior in a test environment, not real-world incidents.",
     "uncertain": "The authors say estimating how often this happens in a random run, or in real business use, would require a different sampling design.",
     "source": "arXiv · Research preprint",
     "url": "https://arxiv.org/abs/2612.09477"
@@ -16209,7 +16209,6 @@
     "date": "2026-12-07",
     "category": "Governance",
     "topics": [
-      "Rogue agents",
       "Lab conduct"
     ],
     "title": "California AB 24 would treat actions by AI models and agents as the developer's intentional acts in attorney general suits",
@@ -16234,9 +16233,9 @@
     "happened": "MIT Technology Review published Will Douglas Heaven's interview with OpenAI chief scientist Jakub Pachocki on December 7, 2026.",
     "keyPoints": [
       "Pachocki says \"We must establish a stopping point,\" a limit on how capable future models get, calling it \"a hard coordination problem\" for industry and internationally.",
+      "The article says he sees perplexity, a measure labs use to track model performance, as \"a better yardstick for advances in AI than standard benchmarks.\"",
       "He sees \"a genuine desire to slow down,\" but says one lab slowing alone risks handing control of AI's future \"to whoever doesn't choose to slow down.\"",
-      "On recursive self-improvement he says \"the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it.\"",
-      "He warns this could create \"a species of machine that we just cannot compete with.\""
+      "On recursive self-improvement he says \"the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,\" which he warns could create \"a species of machine that we just cannot compete with.\""
     ],
     "evidence": "An interview article recording Pachocki's views and argument. It is not an OpenAI policy statement, and it sets no threshold; the article says agreeing on one will be \"tricky.\"",
     "source": "MIT Technology Review · Interview",
@@ -16270,7 +16269,7 @@
     "title": "UK AI Security Institute finds open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
     "happened": "The UK AI Security Institute said on December 8, 2026 that Moonshot AI's open-weight Kimi K3.1 Pro performed comparably to Anthropic's Claude Mythos 5 on three new cyber ranges with stronger security measures.",
     "keyPoints": [
-      "Kimi completed the Doing Life corporate network range end-to-end in 3 of 10 attempts and Mythos 5 in 2 of 10; Kimi's solves cost around $42 on average.",
+      "Kimi completed the Doing Life corporate network range end-to-end in 3 of 10 attempts and Mythos 5 in 2 of 10; its three Doing Life solves and one Doing Life Advanced solve cost around $42 on average.",
       "Neither model completed Zero Energy, the hardest range; AISI says OpenAI's GPT-6 Astra and GPT-6.2 Astra solved it in every completed run this month.",
       "Kimi K3.1 Pro \"did not refuse any of our tasks,\" and AISI used it as released, without jailbreaking or modifying its weights.",
       "AISI says \"the capabilities at the frontier in June 2026 are now openly available,\" within the 4 to 7 month open-weight gap it estimated in July."
