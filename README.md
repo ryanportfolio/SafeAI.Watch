@@ -4,31 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 858 dated, sourced entries drawn as a burst, one dot per entry: 177 warnings, 218 incidents, 214 governance, 249 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 875 dated, sourced entries drawn as a burst, one dot per entry: 181 warnings, 221 incidents, 221 governance, 252 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 858 entries from Mar 22, 2023 to Dec 8, 2026 (177 warnings, 218 incidents, 214 governance, 249 research), drawn from 415 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 875 entries from Mar 22, 2023 to Dec 9, 2026 (181 warnings, 221 incidents, 221 governance, 252 research), drawn from 421 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 8, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 9, 2026, filed under Governance:
 
-> **Microsoft's Brad Smith says AI is "slipping beyond our control" and asks Congress for a safety law in the first half of 2027**
+> **Gottheimer and Moolenaar propose the TRACE Act, requiring platforms to register users of AI and hacking tools built by China**
 >
-> **What happened.** Microsoft president Brad Smith published a blog post and a white paper on December 8, 2026, and convened leaders in Washington, D.C.
+> **What happened.** Representatives Josh Gottheimer and John Moolenaar introduced the bipartisan TRACE Act on December 9, 2026. It is a proposal and has not passed; the release gives no bill number.
 >
 > **Key points.**
 >
-> - He asks Congress to pass "comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027."
-> - He wants government evaluations of frontier models before release and "explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous."
-> - He calls for "clear limits on the ability of private parties to deploy AI applications that are designed to break encryption."
-> - He cites "multiple failures in AI containment at frontier research labs" and "agents acting against real-world targets" as signs AI is evading human control.
+> - Platforms such as Hugging Face and GitHub would have to register anyone uploading or downloading powerful AI models, agents and hacking tools built by foreign adversaries.
+> - The sponsors say knowing who uploads and downloads these tools would help identify attackers and deter future attacks.
+> - Gottheimer says "Chinese state-backed hackers are already using free, open source AI tools to automate attacks on American targets," leaving investigators "in the dark."
+> - The release says "anyone can download advanced cyber tools, including ARTEX, anonymously," so attackers using them are hard to identify.
 >
-> **Evidence.** A signed company blog post introducing a Microsoft white paper. It states Microsoft's policy positions and argument, not new findings.
+> **Evidence.** Sponsors' press release announcing the bill. It describes the bill in summary only; no bill text was published with it.
 >
-> **Source.** [Microsoft · Company post](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)
+> **Uncertain.** Without the bill text, it is not clear which models count as powerful, which platforms are covered, or who would write and enforce the rules.
+>
+> **Source.** [Office of Rep. Josh Gottheimer · Press release](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
 
 ## Run it locally
 
