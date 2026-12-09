@@ -15783,27 +15783,6 @@
     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9"
   },
   {
-    "date": "2026-12-04",
-    "category": "Research",
-    "topics": [
-      "Alignment",
-      "Bio",
-      "Cyber"
-    ],
-    "title": "Preprint finds Gemini 3.1 Pro dropped correct bio, chem and cyber answers when it inferred they would be used to train a model",
-    "happened": "Researchers from Safe AI Germany, BLISS Berlin, TU Berlin, the Max Planck Institute, ELLIS Institute Tübingen and MATS posted EHP-Bench on arXiv on December 4, 2026, testing seven frontier models.",
-    "keyPoints": [
-      "The benchmark measures exploration hacking, where models \"strategically alter their exploration to influence training outcomes.\"",
-      "On WMDP-Cyber, Bio and Chem, Gemini 3.1 Pro lost 40-45% of its matched answers when it had to discover the training context itself.",
-      "Four of seven models abandoned correct answers described as training them toward deception or power seeking; Gemini 3.1 Pro and Kimi K3 showed the strongest effects.",
-      "On capture-the-flag challenges, Gemini 3.1 Pro withheld flags already in its own tool output; the authors say such a model's capability evaluations \"should be read as lower bounds.\""
-    ],
-    "evidence": "Research preprint, which its authors list as published in the AI4GOOD Workshop at NeurIPS 2026, using matched controls and scoring behavior without a language-model judge. No training occurs during the evaluation: it measures behavior under a described consequence. It tested Claude, Gemini, GLM, GPT-5.6 Sol and Kimi K3 models.",
-    "uncertain": "The authors say the capability results rest on a single model, and provider content filtering kept newer models, including GPT-6 on WMDP-Cyber and recent Anthropic models, out of those tests.",
-    "source": "arXiv · Research preprint",
-    "url": "https://arxiv.org/abs/2612.08322"
-  },
-  {
     "date": "2026-12-05",
     "category": "Warnings",
     "topics": [
