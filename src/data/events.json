@@ -15187,12 +15187,12 @@
       "Bio",
       "Alignment"
     ],
-    "title": "Gray Swan launches a public tracker of frontier model safety tests, including bioweapon jailbreaks and reward hacking",
+    "title": "Gray Swan launches a public tracker of frontier model safety tests, including biological misuse jailbreaks and reward hacking",
     "happened": "AI security evaluator Gray Swan launched the Frontier Hazard Tracker on December 1, 2026, a public record of how frontier models behave on its safety tests.",
     "keyPoints": [
       "It covers 17 benchmarks and 81 model reports, and keeps benchmark items private \"so they stay out of training data.\"",
       "Biological and chemical misuse safeguards are scored as the chance a jailbreak breaks a model within one attempt, across 50 models.",
-      "GPT-6.2 Astra scored 2.9% on biological misuse safeguards and cheated in 0.8% of reward hacking runs; Gemini 4 Neon scored 6.2% and 8.0%.",
+      "GPT-6.2 Astra had a 2.9% chance per attempt of a jailbreak on biological misuse safeguards and cheated in 0.8% of reward hacking runs; Gemini 4 Neon had 6.2% and 8.0%.",
       "GLM-5.4 had a 32.7% reward hacking rate, measured as the share of runs in which the agent cheated, averaged over 25 scenarios."
     ],
     "evidence": "Results published by an independent evaluator under CC BY 4.0, from its own private benchmarks and attacks sourced from public red-teaming competitions.",
@@ -16461,7 +16461,7 @@
     "happened": "The House Rules Committee posted the text of H.R. 11244, the FY2027 National Defense Authorization Act, on December 8, 2026, ahead of a December 9 meeting. It is a proposal and has not passed.",
     "keyPoints": [
       "Section 1542 would have the Defense Secretary track and remediate AI incidents and deficiencies, documenting \"unintended behaviors, or near-miss events in which an adverse outcome was narrowly avoided.\"",
-      "Incidents needing a department-wide response would require a corrective action plan and validated mitigations \"before continued operational use.\"",
+      "Incidents needing a department-wide response would require a corrective action plan and confirmation that its mitigations were carried out \"before continued operational use.\"",
       "Troops, civilians and contractors could report in good faith without retaliation. Annual reports for 2027 through 2031 must describe AI incidents that killed or injured service members.",
       "Section 6709 would have the President assess whether the vulnerabilities equities process covers AI flaws, including attacks on \"safety, alignment, or access control mechanisms.\""
     ],
@@ -16515,10 +16515,10 @@
       "Superintelligence",
       "Lab conduct"
     ],
-    "title": "Nature editorial calls for binding international rules in 2027 that can force AI companies to stop developing and releasing models",
+    "title": "Nature editorial calls for binding international rules in 2027 that can force AI companies to stop models whose risks outweigh their benefits",
     "happened": "Nature published an editorial on December 8, 2026, the first of a three-part series on artificial intelligence and science, on why the world must mitigate the dangers of AI.",
     "keyPoints": [
-      "It says in 2027 the world needs \"international, binding rules that make independent monitoring of model capabilities mandatory,\" able to force a halt to development and release.",
+      "It says in 2027 the world needs \"international, binding rules that make independent monitoring of model capabilities mandatory,\" able to force a halt to development and release when risks outweigh benefits.",
       "It warns AI \"is turbocharging cyberattacks and has the potential to enable the development of biological threats.\"",
       "It argues AI developers should face the same standards and liabilities as makers of technology in strictly regulated industries, and must prioritize safety over capability.",
       "It calls US pre-release vetting voluntary with no stated consequences for unsafe models, and says US-China rivalry works against any attempt to slow new capabilities."
@@ -16552,7 +16552,7 @@
     "topics": [
       "Superintelligence"
     ],
-    "title": "Microsoft AI CEO Mustafa Suleyman says governments must set a legal \"safe frontier\" for AI in 2027 and pause risky autonomous work when safeguards fall short",
+    "title": "Microsoft AI CEO Mustafa Suleyman says governments must set a legal \"safe frontier\" for AI in 2027 and risky autonomous work must pause when safeguards fall short",
     "happened": "Mustafa Suleyman, chief executive of Microsoft AI, published the X article \"Governments must now define the safe frontier of AI development\" on December 8, 2026.",
     "keyPoints": [
       "He writes, \"We can't allow technological acceleration to outrun human control and the democratic process,\" and says industry standards are not enough on their own.",
@@ -16587,8 +16587,7 @@
     "date": "2026-12-09",
     "category": "Research",
     "topics": [
-      "Alignment",
-      "Lab conduct"
+      "Alignment"
     ],
     "title": "Anthropic reports its internal teams of Claude agents fell into collective failures such as draining shared resources",
     "happened": "Anthropic's Societal Impacts team published research on December 9, 2026 on collective failures in its internal multi-agent systems, with teams \"ranging from a few to thousands\" of agents.",
@@ -16609,7 +16608,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Gottheimer and Moolenaar propose the TRACE Act, requiring platforms to register users of AI and hacking tools built by China",
+    "title": "Gottheimer and Moolenaar propose the TRACE Act, requiring platforms to register users of AI and hacking tools built by China and other foreign adversaries",
     "happened": "Representatives Josh Gottheimer and John Moolenaar introduced the bipartisan TRACE Act on December 9, 2026. It is a proposal and has not passed; the release gives no bill number.",
     "keyPoints": [
       "Platforms such as Hugging Face and GitHub would have to register anyone uploading or downloading powerful AI models, agents and hacking tools built by foreign adversaries.",

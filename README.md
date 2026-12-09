@@ -15,7 +15,7 @@ The record holds 875 entries from Mar 22, 2023 to Dec 9, 2026 (181 warnings, 221
 
 Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 9, 2026, filed under Governance:
 
-> **Gottheimer and Moolenaar propose the TRACE Act, requiring platforms to register users of AI and hacking tools built by China**
+> **Gottheimer and Moolenaar propose the TRACE Act, requiring platforms to register users of AI and hacking tools built by China and other foreign adversaries**
 >
 > **What happened.** Representatives Josh Gottheimer and John Moolenaar introduced the bipartisan TRACE Act on December 9, 2026. It is a proposal and has not passed; the release gives no bill number.
 >
