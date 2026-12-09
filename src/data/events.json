@@ -16310,7 +16310,7 @@
       "Businesses with annual gross revenues over $25 million could not use an AI model for commercial purposes unless it \"has passed a qualifying safety review.\"",
       "An independent verification organization would check whether refusal behavior was removed or weakened and whether the model \"is designed to engage in recursive self improvement.\"",
       "It would also check whether training data \"could facilitate the development of chemical, biological, or nuclear weapons, advanced cyberattacks, or other catastrophic harms.\"",
-      "Violations would carry civil penalties of $1 million to $3 million each, enforced only by the Attorney General. Updated models would need a new review."
+      "Violations would carry civil penalties of $1 million to $3 million each, enforced only by the Attorney General. A model would need a new review after an update to its operating system."
     ],
     "evidence": "Bill text as introduced, with the Legislative Counsel's digest. Safety standards and review procedures would be set later by Government Operations Agency regulations.",
     "uncertain": "The bill is pending referral to committee and can be acted on from January 7, 2027. As an urgency statute it needs a two-thirds vote.",
@@ -16499,7 +16499,7 @@
     "happened": "OpenAI said on December 8, 2026 that Adam Kues of Searchlight Cyber found NemesIIS, a serious vulnerability in .NET on Windows, using Codex and OpenAI's Daybreak models.",
     "keyPoints": [
       "NemesIIS is a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server; OpenAI used Codex to analyze both products' binaries.",
-      "On the Exchange server OpenAI tested, an attacker could run code without signing in; SharePoint required an account able to add or edit site content.",
+      "On the Exchange server OpenAI tested, an attacker could run code without signing in; on the SharePoint server it tested, this required an account able to add or edit site content.",
       "OpenAI and Searchlight Cyber reported it to Microsoft and notified CISA; OpenAI used Codex to test temporary protections while Microsoft built a patch.",
       "OpenAI expects such discoveries \"to become increasingly common\" and says attackers will gain these capabilities too, giving defenders \"a narrowing window to get ahead.\""
     ],
