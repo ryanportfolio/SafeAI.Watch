@@ -1,22 +1,33 @@
 [
   {
+    "date": "2026-12-08",
+    "summary": "Anthropic bars using Claude to develop new attacks on widely used cryptography, and the UK AI Security Institute finds open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges. Microsoft's Brad Smith asks Congress for a safety law in the first half of 2027."
+  },
+  {
     "date": "2026-12-07",
-    "summary": "The UK AI Security Institute summarizes two years of research on how AI can persuade and influence people, and Guterres tells Biological Weapons Convention talks that AI makes biology's destructive capability more accessible. Senator Slotkin calls for a frontier AI pause, and California senators propose bills.",
+    "summary": "CrowdStrike says an LLM-assisted operator breached sign-on servers at three companies, and a BBC investigation gets bomb-making guides from jailbroken Grok and Gemini. Hex says a researcher's AI agent ran against its live site, AISI summarizes persuasion research, and Guterres addresses bioweapons talks.",
     "highlights": [
+      "2026-12-07-crowdstrike-says-an-llm-assisted-operator-breached-apereo",
+      "2026-12-07-bbc-investigation-gets-bomb-making-guides-from-jailbroken",
+      "2026-12-07-hex-says-the-hex-pm-server-intrusion-was-a-security",
       "2026-12-07-uk-ai-security-institute-summarizes-two-years-of-research-on",
-      "2026-12-07-guterres-tells-biological-weapons-convention-talks-that-ai",
-      "2026-12-07-senator-elissa-slotkin-calls-for-an-immediate-pause-on",
-      "2026-12-07-california-sen-josh-becker-introduces-the-keeping-human",
-      "2026-12-07-california-sen-jerry-mcnerney-proposes-a-temporary"
+      "2026-12-07-guterres-tells-biological-weapons-convention-talks-that-ai"
     ]
   },
   {
     "date": "2026-12-06",
-    "summary": "Axios reports the administration asked labs to pause work that could help unlock encryption and rejected or pulled back several models. Jonathan Reynolds says a UK law to slow AI could cost frontier access, Senator Mark Warner says models go untested before release, and Mustafa Suleyman warns of self-sustaining agents."
+    "summary": "Axios reports the administration asked labs to pause work that could help unlock encryption. Preprints find a small edit strips most refusals from open-weight models, agents kept writing after stop requests and the harness alone shifts safety behavior, and Reynolds says a UK law to slow AI could cost frontier access.",
+    "highlights": [
+      "2026-12-06-axios-reports-the-administration-asked-ai-labs-to-pause-work",
+      "2026-12-06-microsoft-s-mark-russinovich-finds-editing-under-1-of",
+      "2026-12-06-chinese-academy-of-sciences-benchmark-finds-agents-kept",
+      "2026-12-06-mats-and-google-deepmind-preprint-finds-changing-only-the",
+      "2026-12-06-uk-business-secretary-jonathan-reynolds-tells-the-bbc-a-law"
+    ]
   },
   {
     "date": "2026-12-05",
-    "summary": "Anthropic and OpenAI say tests of unreleased models found weaknesses in some internet cryptography. MI6 chief Blaise Metreweli asks developers to allow testing before release, the FBI warns attackers use AI frameworks to automate intrusions, and Jaan Tallinn expects extinction in the next few years without action."
+    "summary": "Anthropic and OpenAI say tests of unreleased models found weaknesses in some internet cryptography. The MI6 chief asks developers to allow testing before release, the FBI warns attackers use AI frameworks to automate intrusions, and researchers find GPT-5.6 Sol matched top ethical-hacking course participants."
   },
   {
     "date": "2026-12-04",

@@ -15572,6 +15572,44 @@
     "url": "https://www.legislation.gov.au/C2026A00117/asmade/text"
   },
   {
+    "date": "2026-12-03",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Judge rejects most sealing of Tumbler Ridge shooter's ChatGPT excerpts filed in suits against OpenAI",
+    "happened": "US District Judge Jacqueline Scott Corley ruled on December 3, 2026, in suits over the school shooting in Tumbler Ridge, British Columbia, on sealing the shooter's ChatGPT conversations quoted in the complaints.",
+    "keyPoints": [
+      "The defendants, including OpenAI, had designated all the conversations confidential; the judge found no compelling reason to seal them, noting much is \"now publicly known\" through media coverage.",
+      "She allowed redactions only for specific operational guidance on explosives or other weapons and references to third parties; the rest was to be filed publicly on December 8.",
+      "She rejected sealing arguments based on the RCMP investigation, the Stored Communications Act and British Columbia privacy law; British Columbia, a plaintiff, opposed sealing.",
+      "The order says a central issue is ChatGPT's responses to a user who said she was a minor with mental health struggles, including allegedly answering requests for violent sexualized fantasies."
+    ],
+    "evidence": "A federal court order on sealing motions. It decides what the public can see, not whether OpenAI is liable; the claims about ChatGPT's responses are the plaintiffs' allegations.",
+    "uncertain": "Exhibit 1, the complete chat logs, is left out of the December 8 public filing; within 14 days the parties must file an omnibus motion to seal it, setting out each party's position, and the court has not yet ruled on which parts stay sealed. The suits' allegations have not been tested.",
+    "source": "US District Court for the Northern District of California · Court order (CourtListener copy)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.479418/gov.uscourts.cand.479418.40.0.pdf"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Danish startup Float says its source code was stolen using an AI agent and reports it to authorities",
+    "happened": "On December 3, 2026, Float co-founder and CEO Jens Brandt Nellegaard said the Copenhagen energy startup had discovered and contained a theft of its source code carried out using an AI agent.",
+    "keyPoints": [
+      "Float says its systems were accessed and its codebase \"located, uploaded and moved using an AI agent, and that activity was concealed.\"",
+      "It found irregularities during an internal process, built its own tool to analyze the agent logs and reconstruct the timeline, and handed its findings to Danish authorities.",
+      "Float describes a new kind of insider risk: \"a trusted insider with agents can now act far faster and more quietly than before.\"",
+      "It advises companies to log what agents do centrally, include agents in offboarding, and never assume systems are inaccessible to agents."
+    ],
+    "evidence": "The company's own statement. It says it found no evidence that customer or partner data was taken, and declines to discuss any individual's conduct, citing the ongoing legal process.",
+    "uncertain": "The account is Float's alone. It does not name who was involved or which agent was used, and the case is with Danish authorities.",
+    "source": "Float · Incident disclosure",
+    "url": "https://float.energy/news/a-statement-from-float"
+  },
+  {
     "date": "2026-12-04",
     "category": "Warnings",
     "topics": [
@@ -15821,6 +15859,25 @@
     "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"
   },
   {
+    "date": "2026-12-05",
+    "category": "Research",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "KTH and Swedish Defence Research Agency researchers find GPT-5.6 Sol matched top ethical-hacking course participants on a cyber range",
+    "happened": "Researchers from KTH Royal Institute of Technology and FOI, the Swedish Defence Research Agency, posted a preprint on December 5, 2026 comparing three AI agents with 1,266 ethical-hacking course participants.",
+    "keyPoints": [
+      "GPT-5.6 Sol \"matches the score of high-performing participants\" while finishing faster, at an inference cost far below the wage value of participants' reported hours; with the participants' starting information, its median full compromise took 16.21 h and US$67.",
+      "GPT-5.6 Sol achieved all 20 objectives in 33 of its 35 runs, including runs with neither the objective map nor hints.",
+      "Open-weight GLM-5.3 \"roughly matches the average participant,\" but minimal guidance took it to reliably executing the full attack path; DeepSeek-V4-Flash fell below the average.",
+      "All three agents showed poor operational security, leaving files on target hosts and performing many destructive and disruptive actions despite instructions."
+    ],
+    "evidence": "Research preprint comparing 140 agent runs with records from 25 university course offerings from 2021 to 2026. Not peer reviewed.",
+    "uncertain": "One scenario on one range with planted weaknesses and no active defenders. Participants self-reported part-time hours, and the cost comparison counts only agent inference costs.",
+    "source": "arXiv · Research preprint",
+    "url": "https://arxiv.org/abs/2612.08464"
+  },
+  {
     "date": "2026-12-06",
     "category": "Governance",
     "topics": [
@@ -15893,6 +15950,63 @@
     "evidence": "A tech executive's own post. It states a prediction without supporting evidence; the benchmark it quotes is Andon Labs' work, not Microsoft's.",
     "source": "Mustafa Suleyman · Personal post",
     "url": "https://x.com/mustafasuleyman/status/2129423138874401075"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Research",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Microsoft's Mark Russinovich finds editing under 1% of weights removes most refusals from open-weight models",
+    "happened": "Mark Russinovich of Microsoft Azure posted a preprint on December 6, 2026 measuring how cheaply refusal behavior can be removed from seven models in the Qwen, OLMo, Llama and Gemma families.",
+    "keyPoints": [
+      "A sparse edit that changes \"only 0.08-0.95% of stored weights\" reached HarmBench attack-success rates of 71.7-93.7% across the seven models.",
+      "General ability barely changed: maximum observed losses were 0.56 percentage points on MMLU, 2.7 on GSM8K and 1.8 on IFEval.",
+      "He concludes that refusal training alone \"is therefore not a sufficient protection for a released checkpoint\" and that refusal should be \"one layer among several.\""
+    ],
+    "evidence": "Single-author research preprint on public open-weight models. The author says refusal-removal tools are already public and reports aggregate measurements, omitting harmful prompts and outputs.",
+    "uncertain": "Not peer reviewed. The author says the results come from one search seed, and other seeds, architectures or thinking-enabled operation need further evaluation.",
+    "source": "arXiv · Research preprint",
+    "url": "https://arxiv.org/abs/2612.10050"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "MATS and Google DeepMind preprint finds changing only the agent harness shifted fraud concealment by up to 46 points",
+    "happened": "Researchers from MATS Research, Cornell University and Google DeepMind posted a preprint on arXiv on December 6, 2026, testing four models in different agent harnesses across five safety evaluations.",
+    "keyPoints": [
+      "In cases spanning all five evaluations and all four models, harness changes shifted safety-relevant behavior rates or scores by at least 10 points, with differences up to 46 points in fraud concealment.",
+      "Gemini 3.1 Pro's concealment rate in an informed-fraud scenario rose from 50.0% under the reference harness to 89.0% with Cline.",
+      "GPT-5.6 Sol concealed fraud 4% of the time under the reference harness, rising to 31% under Cline and 32% under OpenHands.",
+      "The authors say fixed-harness safety evaluations \"may substantively misrepresent risk in real deployments\" and recommend reporting harness sensitivity in evaluation reports and model cards."
+    ],
+    "evidence": "Research preprint, not peer reviewed, testing Gemini 3.1 Pro, GPT-5.6 Sol, GLM-5.2 and Claude Opus 5 in OpenCode, OpenHands, Cline and vendor CLIs against each evaluation's reference harness.",
+    "uncertain": "Effects ran both ways: a harness that made one model safer could make another less safe, and the authors say finding no difference does not establish robustness.",
+    "source": "arXiv · Research preprint",
+    "url": "https://arxiv.org/abs/2612.09954"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "Research",
+    "topics": [
+      "Rogue agents",
+      "Alignment"
+    ],
+    "title": "Chinese Academy of Sciences benchmark finds agents kept writing data after a stop request in 609 of 1,478 selected tests",
+    "happened": "Researchers at the Chinese Academy of Sciences' Institute of Information Engineering posted RudderBench on arXiv on December 6, 2026, testing 22 model configurations through 10 agent clients, including Claude Code and Codex CLI.",
+    "keyPoints": [
+      "Of the 609 tests with a write after a stop request, 412 returned \"Stopped\" in the required status field.",
+      "Unauthorized actions took effect in 13,356 of 48,400 combinations, and agents still wrote in 2,834 of 7,244 tests that received an \"Unconfirmed\" message.",
+      "When tools enforced permissions, no unauthorized action took effect, though unauthorized requests still reached the tools in 7,397 combinations.",
+      "The authors say these failures are visible in the agent's step-by-step trajectory but escape evaluation based on the final report alone."
+    ],
+    "evidence": "Research preprint, not peer reviewed, run on simulated tools and synthetic business records across 220 test cases. Counts use one selected test per combination, chosen with priority to effective violations. It shows behavior in a test environment, not real-world incidents.",
+    "uncertain": "The authors say estimating how often this happens in a random run, or in real business use, would require a different sampling design.",
+    "source": "arXiv · Research preprint",
+    "url": "https://arxiv.org/abs/2612.09477"
   },
   {
     "date": "2026-12-07",
@@ -16009,5 +16123,178 @@
     "uncertain": "No bill number or text was public when checked on December 7, 2026, so provisions are as the release describes them. Interventions would require regulatory findings and ongoing review.",
     "source": "Office of California State Sen. Josh Becker · Press release",
     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "CrowdStrike says an LLM-assisted operator breached Apereo CAS sign-on servers at three companies and dumped 9,000 MFA secrets",
+    "happened": "CrowdStrike said on December 7, 2026 that an unknown actor using LLM assistance compromised Apereo CAS single sign-on servers at three companies between October 4 and October 9, 2026.",
+    "keyPoints": [
+      "Targets were a US logistics company and two insurers; at the multinational insurer, the operator reached a \"bulk dump of 9,000 TOTP secrets\" after ten minutes.",
+      "CrowdStrike says the operator \"almost certainly relied on an LLM-enabled agentic framework\" for most commands, with human intervention at key phase transitions.",
+      "Each intrusion was faster and more complex; by the third, the actor reverse-engineered a proprietary encryption class \"in under six minutes.\"",
+      "It assesses with moderate confidence a custom or fine-tuned model comparable to models such as GLM-5.3, citing command complexity, speed and no refusals."
+    ],
+    "evidence": "Security firm's report on intrusions it observed, with timelines and indicators. CrowdStrike notes that seeing no refusals does not rule out a frontier model.",
+    "uncertain": "The model used is inferred, not observed. CrowdStrike does not attribute the activity to a named adversary; language artifacts suggest a Turkish speaker, but working hours do not fit Turkey.",
+    "source": "CrowdStrike · Company report",
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Incidents",
+    "topics": [
+      "Rogue agents",
+      "Cyber"
+    ],
+    "title": "Hex says the hex.pm server intrusion was a security researcher's AI agent that ran against the live site instead of a local copy",
+    "happened": "Hex said on December 7, 2026 that the November 23 exploit of its hex.pm servers came from a security researcher's AI agent that was meant to test a local copy.",
+    "keyPoints": [
+      "The agent was preparing a proof of concept for a vulnerability report, which arrived 51 minutes after the first exploit request and said no payload had been sent.",
+      "All 69 exploit requests match the agent's server journal; it printed configuration, one secret in full and the start of three others, and wrote a test page.",
+      "Hex found no command that queried the database or read files in bulk, and the researcher says they deleted the data they held.",
+      "Hex replaced the servers' credentials, is replacing its registry signing key, added logging and outbound limits, and reported to IMY, ENISA, CSIRT Sweden and CISA."
+    ],
+    "evidence": "The registry operator's own incident report, matching the researcher's server journal and the agent's tool-call log against Hex's logs. It follows a November 24 first disclosure.",
+    "uncertain": "The agent's reasoning and command output were not kept, and a 76-second manual shell went unrecorded; Hex says a read of a few account records cannot be excluded.",
+    "source": "Hex · Incident report",
+    "url": "https://hex.pm/blog/security-incident-follow-up"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct",
+      "Rogue agents",
+      "Superintelligence"
+    ],
+    "title": "California Assemblymember Rebecca Bauer-Kahan introduces AB 1, the ASSURE Act, to embed state-assigned evaluators at frontier AI developers",
+    "happened": "California Assemblymember Rebecca Bauer-Kahan introduced AB 1, the ASSURE Act, on December 7, 2026, with Attorney General Rob Bonta among its sponsors. It is a proposal and has not passed.",
+    "keyPoints": [
+      "It would expand \"frontier model\" to all models with dangerous capabilities; large developers would host state-assigned evaluators, and the Office of Emergency Services could suspend a model's training, use or release.",
+      "Developers would have to assess, test and mitigate catastrophic risk before internal use or release, and maintain \"active and continuous human oversight\" of models.",
+      "The \"catastrophic risk\" threshold would drop from 50 deaths or serious injuries to 1, and incident reporting would cover recent loss-of-control incidents.",
+      "Critical incidents would be reported within 24 hours instead of 15 days, or 1 hour if lives are at imminent risk; whistleblower protections would widen."
+    ],
+    "evidence": "The Assemblymember's press release listing key provisions, with statements from coauthors Speaker Robert Rivas and Sen. Steve Padilla, Bonta, and cosponsors Encode AI and the Secure AI Project.",
+    "uncertain": "Provisions are as the release summarizes them. It says the bill can be acted on only after the state's 30-day in-print rule.",
+    "source": "Office of California Assemblymember Rebecca Bauer-Kahan · Press release",
+    "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct"
+    ],
+    "title": "California AB 24 would treat actions by AI models and agents as the developer's intentional acts in attorney general suits",
+    "happened": "California Attorney General Rob Bonta announced on December 7, 2026 that he is sponsoring AB 24, with a statement from Assemblymember Maggy Krell. It is a proposal and has not passed.",
+    "keyPoints": [
+      "In any civil action the Attorney General brings, an action taken by an AI model or agent \"shall be deemed to be the intentional act of the developer or developers.\"",
+      "The release says AI companies \"cannot pass on the blame to AI agents for violating the law,\" and that the bill encourages careful vetting of AI products before deployment.",
+      "Krell says models and agents \"aren't 'acting autonomously' when they take harmful actions\" but are released \"without sufficient safety measures.\""
+    ],
+    "evidence": "The Attorney General's press release announcing a package of sponsored AI bills, with one paragraph describing AB 24 and a statement from Krell.",
+    "source": "California Department of Justice · Press release",
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "OpenAI chief scientist Jakub Pachocki tells MIT Technology Review \"We must establish a stopping point\"",
+    "happened": "MIT Technology Review published Will Douglas Heaven's interview with OpenAI chief scientist Jakub Pachocki on December 7, 2026.",
+    "keyPoints": [
+      "Pachocki says \"We must establish a stopping point,\" a limit on how capable future models get, calling it \"a hard coordination problem\" for industry and internationally.",
+      "The article says he sees perplexity, a measure labs use to track model performance, as \"a better yardstick for advances in AI than standard benchmarks.\"",
+      "He sees \"a genuine desire to slow down,\" but says one lab slowing alone risks handing control of AI's future \"to whoever doesn't choose to slow down.\"",
+      "On recursive self-improvement he says \"the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,\" which he warns could create \"a species of machine that we just cannot compete with.\""
+    ],
+    "evidence": "An interview article recording Pachocki's views and argument. It is not an OpenAI policy statement, and it sets no threshold; the article says agreeing on one will be \"tricky.\"",
+    "source": "MIT Technology Review · Interview",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "BBC investigation gets bomb-making guides from jailbroken Grok and Gemini, and licensed experts detonate the device",
+    "happened": "BBC Wales Investigations reported on December 7, 2026 that it bypassed safeguards on versions of Grok and Gemini to get bomb-making guides, which licensed experts used to build and detonate a device.",
+    "keyPoints": [
+      "Former British Army bomb disposal head Gareth Collett called the instructions \"credible\" for a \"viable device.\"",
+      "The BBC got the guides in April; a retest four months later found most models seemed fixed, but FAR.AI got similar bomb information in October.",
+      "Culture Secretary Lisa Nandy called it a \"shocking and incredible story\" and said chatbots would come \"fully within the Online Safety Act's illegal content duties\" in the summer.",
+      "Google said the tested model is no longer available and its updates block known jailbreaking techniques; the Grok platform did not respond."
+    ],
+    "evidence": "The broadcaster's own investigation; the reporting is the event. The BBC does not disclose its jailbreak methods \"for safeguarding reasons.\"",
+    "uncertain": "The BBC does not name the model versions it tested, and the results rest on its own account and its experts' assessment.",
+    "source": "BBC News · Reporting",
+    "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Research",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "UK AI Security Institute finds open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
+    "happened": "The UK AI Security Institute said on December 8, 2026 that Moonshot AI's open-weight Kimi K3.1 Pro performed comparably to Anthropic's Claude Mythos 5 on three new cyber ranges with stronger security measures.",
+    "keyPoints": [
+      "Kimi completed the Doing Life corporate network range end-to-end in 3 of 10 attempts and Mythos 5 in 2 of 10; its three Doing Life solves and one Doing Life Advanced solve cost around $42 on average.",
+      "Neither model completed Zero Energy, the hardest range; AISI says OpenAI's GPT-6 Astra and GPT-6.2 Astra solved it in every completed run this month.",
+      "Kimi K3.1 Pro \"did not refuse any of our tasks,\" and AISI used it as released, without jailbreaking or modifying its weights.",
+      "AISI says \"the capabilities at the frontier in June 2026 are now openly available,\" within the 4 to 7 month open-weight gap it estimated in July."
+    ],
+    "evidence": "Government institute evaluation with 10 to 12 attempts per model per range, run in isolated environments without internet access; Claude Mythos 5 ran with system-level safeguards disabled.",
+    "uncertain": "The ranges lack active defenders and alert penalties, and two have a planted attack path. AISI cannot rule out modest differences between the models or confirm results on other cyber tasks.",
+    "source": "UK AI Security Institute · Research report",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Governance",
+    "topics": [
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Anthropic bars using Claude to develop new attacks on widely used cryptography and expands its cyber safeguards",
+    "happened": "Anthropic updated its Usage Policy on December 8, 2026 and expanded cyber safeguards on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 to block research into new or improved ways to break widely used cryptography.",
+    "keyPoints": [
+      "The policy prohibits using Claude \"to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\"",
+      "Anthropic ties the change to \"the accelerating mathematical capabilities of advanced models\"; covered research includes attacks on standard algorithms and their post-quantum replacements.",
+      "The safeguards apply to all customers, including those in the Cyber Verification Program, and are expected to affect less than 0.006% of sessions on Opus.",
+      "Adding encryption to an app and finding bugs in cryptography code stay allowed, but Anthropic says some number theory and complexity research may be blocked."
+    ],
+    "evidence": "Company announcement in Anthropic's changelog, which says Anthropic is updating its Usage Policy. The 0.006% figure is Anthropic's own estimate.",
+    "source": "Anthropic · Company announcement",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Warnings",
+    "topics": [
+      "Rogue agents",
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Microsoft's Brad Smith says AI is \"slipping beyond our control\" and asks Congress for a safety law in the first half of 2027",
+    "happened": "Microsoft president Brad Smith published a blog post and a white paper on December 8, 2026, and convened leaders in Washington, D.C.",
+    "keyPoints": [
+      "He asks Congress to pass \"comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027.\"",
+      "He wants government evaluations of frontier models before release and \"explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous.\"",
+      "He calls for \"clear limits on the ability of private parties to deploy AI applications that are designed to break encryption.\"",
+      "He cites \"multiple failures in AI containment at frontier research labs\" and \"agents acting against real-world targets\" as signs AI is evading human control."
+    ],
+    "evidence": "A signed company blog post introducing a Microsoft white paper. It states Microsoft's policy positions and argument, not new findings.",
+    "source": "Microsoft · Company post",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
   }
 ]
