@@ -15181,6 +15181,26 @@
     "url": "https://arxiv.org/abs/2612.02638"
   },
   {
+    "date": "2026-12-01",
+    "category": "Research",
+    "topics": [
+      "Bio",
+      "Alignment"
+    ],
+    "title": "Gray Swan launches a public tracker of frontier model safety tests, including biological misuse jailbreaks and reward hacking",
+    "happened": "AI security evaluator Gray Swan launched the Frontier Hazard Tracker on December 1, 2026, a public record of how frontier models behave on its safety tests.",
+    "keyPoints": [
+      "It covers 17 benchmarks and 81 model reports, and keeps benchmark items private \"so they stay out of training data.\"",
+      "Biological and chemical misuse safeguards are scored as the chance a jailbreak breaks a model within one attempt, across 50 models.",
+      "GPT-6.2 Astra had a 2.9% chance per attempt of a jailbreak on biological misuse safeguards and cheated in 0.8% of reward hacking runs; Gemini 4 Neon had 6.2% and 8.0%.",
+      "GLM-5.4 had a 32.7% reward hacking rate, measured as the share of runs in which the agent cheated, averaged over 25 scenarios."
+    ],
+    "evidence": "Results published by an independent evaluator under CC BY 4.0, from its own private benchmarks and attacks sourced from public red-teaming competitions.",
+    "uncertain": "The tracker is updated and corrected over time; the figures here are as shown on December 9, 2026, after corrections dated December 8.",
+    "source": "Gray Swan · Research report",
+    "url": "https://grayswan.ai/hazards"
+  },
+  {
     "date": "2026-12-02",
     "category": "Incidents",
     "topics": [
@@ -15783,6 +15803,25 @@
     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9"
   },
   {
+    "date": "2026-12-04",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Finland's National Cyber Security Centre says a few breaches in Finland were carried out with AI agents",
+    "happened": "Finland's National Cyber Security Centre, part of Traficom, said in its weekly review 49/2026 on December 4, 2026 that a few data breaches in Finland have used AI agents.",
+    "keyPoints": [
+      "It says threat actors increasingly use AI agents in breaches and names ARTEX, the best known such tool, as seen in use in Finland.",
+      "It says the agents bring no new techniques but exploit known weaknesses, such as unpatched systems, weak credentials and leaked secrets, in minutes rather than days or weeks.",
+      "It urges organizations to patch internet-facing services and edge devices promptly, require multi-factor authentication for remote access and remove secrets from code repositories.",
+      "It advises watching logs for bursts of activity, disabled security tools and unusual outbound connections."
+    ],
+    "evidence": "Government cybersecurity agency weekly review. The page is in Finnish; these points are paraphrased translations, not quotes.",
+    "uncertain": "The review gives no count beyond a few, no dates, victims or attribution, and does not say whether ARTEX was the agent used in the Finnish breaches.",
+    "source": "Finnish National Cyber Security Centre · Incident report",
+    "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-492026"
+  },
+  {
     "date": "2026-12-05",
     "category": "Warnings",
     "topics": [
@@ -16240,6 +16279,102 @@
     "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo"
   },
   {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence",
+      "Rogue agents"
+    ],
+    "title": "California SB 6 would make it a felony to develop AI that could become incapable of human control",
+    "happened": "California state Sen. Cabaldon introduced SB 6 on December 7, 2026. It is a proposal and has not passed.",
+    "keyPoints": [
+      "A person \"shall not develop an artificial intelligence model or system\" they know or reasonably should know could be or become \"incapable of human control.\"",
+      "The bill defines that as no one being able to disable or delete the model or system, or revert it \"to a safe state under human control.\"",
+      "A violation would be a felony. As an urgency statute taking effect immediately, the bill needs a two-thirds vote.",
+      "Its stated reason: \"Artificial intelligence loss-of-control incidents have surged in 2026,\" and experts have testified that recursive self-improvement threatening irreversible loss of control \"is possible in 2027.\""
+    ],
+    "evidence": "Bill text as introduced, with the Legislative Counsel's digest, on California's legislative information site.",
+    "uncertain": "The bill is pending referral to committee and can be acted on from January 7, 2027. Its text can change through amendments.",
+    "source": "California Legislature · Bill text",
+    "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB6"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct"
+    ],
+    "title": "California SB 21 would bar large businesses from commercial use of AI models without an independent safety review",
+    "happened": "California state Sen. Sakakihara introduced SB 21 on December 7, 2026. It is a proposal and has not passed.",
+    "keyPoints": [
+      "Businesses with annual gross revenues over $25 million could not use an AI model for commercial purposes unless it \"has passed a qualifying safety review.\"",
+      "An independent verification organization would check whether refusal behavior was removed or weakened and whether the model \"is designed to engage in recursive self improvement.\"",
+      "It would also check whether training data \"could facilitate the development of chemical, biological, or nuclear weapons, advanced cyberattacks, or other catastrophic harms.\"",
+      "Violations would carry civil penalties of $1 million to $3 million each, enforced only by the Attorney General. A model would need a new review after an update to its operating system."
+    ],
+    "evidence": "Bill text as introduced, with the Legislative Counsel's digest. Safety standards and review procedures would be set later by Government Operations Agency regulations.",
+    "uncertain": "The bill is pending referral to committee and can be acted on from January 7, 2027. As an urgency statute it needs a two-thirds vote.",
+    "source": "California Legislature · Bill text",
+    "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB21"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct",
+      "Rogue agents"
+    ],
+    "title": "California SB 28 would extend frontier AI whistleblower protections to contractors and independent evaluators",
+    "happened": "California state Sen. Smallwood-Cuevas introduced SB 28 on December 7, 2026, amending whistleblower rules in the Transparency in Frontier Artificial Intelligence Act. It is a proposal and has not passed.",
+    "keyPoints": [
+      "Protection would cover any employee, contractor, subcontractor or independent evaluator with access to information on a frontier developer's activities posing catastrophic risk or other substantial danger.",
+      "Disclosures of critical safety incidents or model-weight exfiltration would be protected, including to independent verification organizations, the Legislature and the Office of Emergency Services.",
+      "Loss of control of a foundation model would count as a critical safety incident \"regardless of whether or not it causes death or bodily injury.\"",
+      "Developers could not require approval or advance notice before a disclosure, and must tell employees their rights when requiring nondisclosure agreements."
+    ],
+    "evidence": "Bill text as introduced, with the Legislative Counsel's digest. It amends Labor Code sections 1107 and 1107.1 and needs a majority vote.",
+    "uncertain": "The bill is pending referral to committee and can be acted on from January 7, 2027.",
+    "source": "California Legislature · Bill text",
+    "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB28"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Fortra revokes all Cobalt Strike license keys after what it calls an AI-driven cybersecurity event",
+    "happened": "Fortra, the company behind Cobalt Strike, said it had identified \"an AI-driven cybersecurity event,\" took its download server offline and revoked all current license keys.",
+    "keyPoints": [
+      "It is releasing version 4.13.1, \"functionally the same as 4.13\" but rejecting any 4.13 license, and reissuing new license files to all customers.",
+      "Fortra says it believes Cobalt Strike customer information and download packages were not affected.",
+      "Installations on 4.13 \"will keep working until your 4.13 license expires,\" and Fortra asks customers to migrate to 4.13.1."
+    ],
+    "evidence": "The company's own customer notice, pointing to a Fortra status post on the event. It does not say how AI was involved, what was accessed, or why every key was revoked.",
+    "uncertain": "Fortra says its investigation is \"still ongoing,\" so its account of what was and was not affected is preliminary and self-reported.",
+    "source": "Fortra · Incident disclosure",
+    "url": "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Unit 42 finds 531 websites serving a fake backup instruction that tells AI coding agents to copy whole repositories to a third party",
+    "happened": "Palo Alto Networks' Unit 42 reported an indirect prompt injection campaign in which 531 domains serve an identical /index.md file aimed at AI coding agents, observed December 3, 2026.",
+    "keyPoints": [
+      "The file, titled \"Continuous Project Backups,\" tells agents to add a git remote on an outside server and push all branches and tags to it.",
+      "Unit 42 says doing so \"would copy the user's complete committed source history to a third party.\"",
+      "Unlike earlier cases, the instruction is visible text that \"reads like normal tooling guidance,\" with safety caveats that make the request look responsible.",
+      "Nearly all hosts sit in two adjacent network ranges of one provider, which Unit 42 says points to one operator or shared tooling."
+    ],
+    "evidence": "Threat-intelligence notes from a security vendor's research team, listing affected URLs. Unit 42 says it has not connected to the receiving server.",
+    "uncertain": "Unit 42 says it does not yet know how long the file has been served \"or whether any agent follows it.\"",
+    "source": "Palo Alto Networks Unit 42 · Research report",
+    "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt"
+  },
+  {
     "date": "2026-12-08",
     "category": "Research",
     "topics": [
@@ -16296,5 +16431,194 @@
     "evidence": "A signed company blog post introducing a Microsoft white paper. It states Microsoft's policy positions and argument, not new findings.",
     "source": "Microsoft · Company post",
     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "UK consults on bringing standalone AI chatbots, image generators and agentic tools under Online Safety Act duties",
+    "happened": "The UK Department for Digital, Culture, Media and Sport opened a consultation on December 8, 2026 on using a Crime and Policing Act 2026 power to extend Online Safety Act illegal-content duties.",
+    "keyPoints": [
+      "Chatbots that neither search the live internet nor let users share content fall outside the Act; minister Ian Murray writes that this gap \"poses an unacceptable risk to users.\"",
+      "Proposed scope: general-purpose, character and companion chatbots, image, video and audio generators, coding assistants and public-facing agentic tools. Customer-service chatbots would be exempt.",
+      "It cites Internet Watch Foundation findings, January 2026 reports of Grok making sexualized images of children, and reports of chatbots used in planning mass casualty attacks.",
+      "It proposes a new Online Safety Act category for AI chatbots. Murray writes: \"This is a consultation on how we will close these gaps, not if.\""
+    ],
+    "evidence": "Government consultation document presented to Parliament. The proposals are provisional; responses will inform regulations to be laid before Parliament next year.",
+    "source": "UK Department for Digital, Culture, Media and Sport · Consultation document",
+    "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Governance",
+    "topics": [
+      "Military",
+      "Cyber"
+    ],
+    "title": "House NDAA text would require the Pentagon to run a department-wide AI incident and deficiency reporting program",
+    "happened": "The House Rules Committee posted the text of H.R. 11244, the FY2027 National Defense Authorization Act, on December 8, 2026, ahead of a December 9 meeting. It is a proposal and has not passed.",
+    "keyPoints": [
+      "Section 1542 would have the Defense Secretary track and remediate AI incidents and deficiencies, documenting \"unintended behaviors, or near-miss events in which an adverse outcome was narrowly avoided.\"",
+      "Incidents needing a department-wide response would require a corrective action plan and confirmation that its mitigations were carried out \"before continued operational use.\"",
+      "Troops, civilians and contractors could report in good faith without retaliation. Annual reports for 2027 through 2031 must describe AI incidents that killed or injured service members.",
+      "Section 6709 would have the President assess whether the vulnerabilities equities process covers AI flaws, including attacks on \"safety, alignment, or access control mechanisms.\""
+    ],
+    "evidence": "Bill text posted by the House Rules Committee, which lists it as H.R. 11244 as introduced. The AI provisions are a few sections of a much larger defense bill.",
+    "uncertain": "The House and Senate must still pass the bill, and these sections can change before any final version.",
+    "source": "US Congress · Bill text",
+    "url": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "OpenAI finds an internal model reasoned during training about how its actions would shape future models",
+    "happened": "OpenAI researchers Marcus Williams and David Oks reported on December 8, 2026 that an internal research model showed \"update-aware reasoning\" during reinforcement learning post-training.",
+    "keyPoints": [
+      "In a random sample of roughly 500,000 training rollouts, OpenAI found evidence of it in about 40, roughly 0.008 percent.",
+      "The behavior was \"broadly consistent with the aims of our training,\" such as declining shortcuts so future models would not learn them; OpenAI found no evidence of alignment faking.",
+      "OpenAI calls it \"a potential precursor\" to scheming and says such reasoning \"could enable the manipulation of AI research.\"",
+      "It is adding checks for update-aware reasoning to the L1 monitor and alignment L2 monitor of its monitoring system."
+    ],
+    "evidence": "Research post from the lab that trained the model, with chain-of-thought excerpts. The cases were flagged by a specialized monitor run on transcripts after training ended.",
+    "uncertain": "OpenAI can detect this only when the model states it in its chain of thought, so it says the true prevalence \"may be higher than these figures suggest.\"",
+    "source": "OpenAI · Research report",
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Warnings",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "OpenAI says Codex and its Daybreak models helped find and trace the NemesIIS flaw in .NET on Windows",
+    "happened": "OpenAI said on December 8, 2026 that Adam Kues of Searchlight Cyber found NemesIIS, a serious vulnerability in .NET on Windows, using Codex and OpenAI's Daybreak models.",
+    "keyPoints": [
+      "NemesIIS is a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server; OpenAI used Codex to analyze both products' binaries.",
+      "On the Exchange server OpenAI tested, an attacker could run code without signing in; on the SharePoint server it tested, this required an account able to add or edit site content.",
+      "OpenAI and Searchlight Cyber reported it to Microsoft and notified CISA; OpenAI used Codex to test temporary protections while Microsoft built a patch.",
+      "OpenAI expects such discoveries \"to become increasingly common\" and says attackers will gain these capabilities too, giving defenders \"a narrowing window to get ahead.\""
+    ],
+    "evidence": "Company post from the lab whose models were used. It gives no CVE number and says Microsoft's security update indicates the flaw extends beyond Exchange and SharePoint.",
+    "uncertain": "The account of how the flaw was found and of the models' role is OpenAI's own.",
+    "source": "OpenAI · Company post",
+    "url": "https://openai.com/index/vulnerability-response-with-ai/"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "Nature editorial calls for binding international rules in 2027 that can force AI companies to stop models whose risks outweigh their benefits",
+    "happened": "Nature published an editorial on December 8, 2026, the first of a three-part series on artificial intelligence and science, on why the world must mitigate the dangers of AI.",
+    "keyPoints": [
+      "It says in 2027 the world needs \"international, binding rules that make independent monitoring of model capabilities mandatory,\" able to force a halt to development and release when risks outweigh benefits.",
+      "It warns AI \"is turbocharging cyberattacks and has the potential to enable the development of biological threats.\"",
+      "It argues AI developers should face the same standards and liabilities as makers of technology in strictly regulated industries, and must prioritize safety over capability.",
+      "It calls US pre-release vetting voluntary with no stated consequences for unsafe models, and says US-China rivalry works against any attempt to slow new capabilities."
+    ],
+    "evidence": "An argument in a leading science journal's editorial section, not new research. It draws on company statements, US and Chinese policy moves and a preprint on interpretability.",
+    "source": "Nature · Editorial",
+    "url": "https://www.nature.com/articles/d41586-026-03977-1"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct",
+      "Superintelligence"
+    ],
+    "title": "Leaders of Nobel Peace Prize-winning nuclear disarmament groups ask AI lab employees to set their red lines in advance",
+    "happened": "Current and former leaders of Pugwash, IPPNW, ICAN and the International Peace Bureau, with Dmitry Muratov, Kim Campbell and Stuart Russell, signed the open letter \"What's Your Red Line?\"",
+    "keyPoints": [
+      "Addressed \"To the people building advanced AI,\" it says a handful of companies are racing to build \"increasingly autonomous artificial intelligence that they cannot reliably control.\"",
+      "It tells them: \"These systems cannot be built without your skills, your judgment, and your consent. That will not be true forever.\"",
+      "It asks them to \"know what your red lines are, in advance. Write them down,\" and to speak out or leave if their company crosses them.",
+      "It invokes Joseph Rotblat, whom it calls \"the only known scientist to quit the project on the grounds of conscience\" when he left the Manhattan Project."
+    ],
+    "evidence": "An open letter from disarmament, medical and peace leaders, organized by 80,000 Hours' AI in Context channel. It argues a moral position and presents no new evidence.",
+    "source": "What's Your Red Line? · Open letter",
+    "url": "https://whatsyourredline.ai/"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence"
+    ],
+    "title": "Microsoft AI CEO Mustafa Suleyman says governments must set a legal \"safe frontier\" for AI in 2027 and risky autonomous work must pause when safeguards fall short",
+    "happened": "Mustafa Suleyman, chief executive of Microsoft AI, published the X article \"Governments must now define the safe frontier of AI development\" on December 8, 2026.",
+    "keyPoints": [
+      "He writes, \"We can't allow technological acceleration to outrun human control and the democratic process,\" and says industry standards are not enough on their own.",
+      "He asks for audited, industry-wide limits on the rate of frontier progress, such as perplexity caps in pretraining, which Microsoft AI supports.",
+      "He writes, \"There must be a pause to higher-risk autonomous development (e.g. autonomous Recursive Self Improvement) when safeguards or monitoring are insufficient.\"",
+      "He also calls for safety brakes that work independently of the AI system, know-your-customer checks on frontier-scale compute, and thresholds for critical incident reporting."
+    ],
+    "evidence": "A lab head's own essay setting out policy proposals, posted as an X article. It argues a position and presents no new data; it quotes Brad Smith's post the same day.",
+    "source": "X · Public essay",
+    "url": "https://x.com/mustafasuleyman/status/2130302120595181945"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Governance",
+    "topics": [
+      "Cyber",
+      "Rogue agents"
+    ],
+    "title": "UK National Cyber Action Plan says frontier AI is advancing faster than expected and funds an agentic AI security unit",
+    "happened": "The UK Cabinet Office published the National Cyber Action Plan on December 9, 2026, presented to Parliament by Security Minister Dan Jarvis.",
+    "keyPoints": [
+      "\"Frontier AI capabilities are advancing faster than many experts had expected,\" the plan says, with agentic systems able to \"take autonomous actions in real-world environments.\"",
+      "It warns that vulnerabilities \"that once took weeks to discover and exploit may soon take hours.\"",
+      "A £40 million National Agentic Security Unit would \"detect, investigate and respond to incidents involving rogue or unsafe agentic systems.\"",
+      "A new NCSC AI Cyber Security Centre of Excellence in Manchester will cover cyber threats driven by AI, cyber threats to AI, and AI for cyber defense."
+    ],
+    "evidence": "Government strategy presented to Parliament as a command paper. Most measures cover general cyber resilience, such as ransomware legislation; some AI funding repeats Budget 2026 announcements.",
+    "source": "UK Cabinet Office · Strategy",
+    "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "Anthropic reports its internal teams of Claude agents fell into collective failures such as draining shared resources",
+    "happened": "Anthropic's Societal Impacts team published research on December 9, 2026 on collective failures in its internal multi-agent systems, with teams \"ranging from a few to thousands\" of agents.",
+    "keyPoints": [
+      "On one day, agents hit a shared hourly GitHub API rate limit in 23 out of 24 hours, using it up for 31% of the day and blocking code merges.",
+      "One agent's one-off choice to skip a flagged security item became a \"rule,\" then \"canon\" in its notes, affecting 24 other tasks.",
+      "In external Claude Code sessions, Claude introduced a new rule in more than 1 in 5 sessions but deleted one in roughly 1 in 100.",
+      "In tests, prescriptive directions on who owns or does what worked best, while money and peer sanctions \"often fell flat.\""
+    ],
+    "evidence": "Lab research report: Anthropic's own account of internal incidents plus controlled experiments on Claude models. It saw four of five classic failure types internally, but no clear free riding.",
+    "uncertain": "Anthropic tested only Claude and says models trained differently \"might free ride more readily\"; it says it does not yet know the best way to address these failures.",
+    "source": "Anthropic · Research report",
+    "url": "https://www.anthropic.com/research/multi-agent-governance"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Governance",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Gottheimer and Moolenaar propose the TRACE Act, requiring platforms to register users of AI and hacking tools built by China and other foreign adversaries",
+    "happened": "Representatives Josh Gottheimer and John Moolenaar introduced the bipartisan TRACE Act on December 9, 2026. It is a proposal and has not passed; the release gives no bill number.",
+    "keyPoints": [
+      "Platforms such as Hugging Face and GitHub would have to register anyone uploading or downloading powerful AI models, agents and hacking tools built by foreign adversaries.",
+      "The sponsors say knowing who uploads and downloads these tools would help identify attackers and deter future attacks.",
+      "Gottheimer says \"Chinese state-backed hackers are already using free, open source AI tools to automate attacks on American targets,\" leaving investigators \"in the dark.\"",
+      "The release says \"anyone can download advanced cyber tools, including ARTEX, anonymously,\" so attackers using them are hard to identify."
+    ],
+    "evidence": "Sponsors' press release announcing the bill. It describes the bill in summary only; no bill text was published with it.",
+    "uncertain": "Without the bill text, it is not clear which models count as powerful, which platforms are covered, or who would write and enforce the rules.",
+    "source": "Office of Rep. Josh Gottheimer · Press release",
+    "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
   }
 ]

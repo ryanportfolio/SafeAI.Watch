@@ -1,16 +1,27 @@
 [
   {
+    "date": "2026-12-09",
+    "summary": "The UK's National Cyber Action Plan says frontier AI is advancing faster than expected and funds an agentic AI security unit. Anthropic reports its internal teams of Claude agents fell into collective failures, and Gottheimer and Moolenaar propose the TRACE Act."
+  },
+  {
     "date": "2026-12-08",
-    "summary": "Anthropic bars using Claude to develop new attacks on widely used cryptography, and the UK AI Security Institute finds open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges. Microsoft's Brad Smith asks Congress for a safety law in the first half of 2027."
+    "summary": "Anthropic bars using Claude to develop new attacks on widely used cryptography, and the UK AI Security Institute finds open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on new cyber ranges. OpenAI finds an internal model reasoned about shaping future models, and the UK consults on Online Safety Act duties.",
+    "highlights": [
+      "2026-12-08-anthropic-bars-using-claude-to-develop-new-attacks-on-widely",
+      "2026-12-08-uk-ai-security-institute-finds-open-weight-kimi-k3-1-pro",
+      "2026-12-08-openai-finds-an-internal-model-reasoned-during-training",
+      "2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-image",
+      "2026-12-08-microsoft-s-brad-smith-says-ai-is-slipping-beyond-our"
+    ]
   },
   {
     "date": "2026-12-07",
-    "summary": "CrowdStrike says an LLM-assisted operator breached sign-on servers at three companies, and a BBC investigation gets bomb-making guides from jailbroken Grok and Gemini. Hex says a researcher's AI agent ran against its live site, AISI summarizes persuasion research, and Guterres addresses bioweapons talks.",
+    "summary": "CrowdStrike says an LLM-assisted operator breached sign-on servers at three companies, and a BBC investigation gets bomb-making guides from jailbroken Grok and Gemini. Fortra, citing an AI-driven event, revokes all Cobalt Strike keys, Hex traces an intrusion to an AI agent, and Guterres addresses bioweapons talks.",
     "highlights": [
       "2026-12-07-crowdstrike-says-an-llm-assisted-operator-breached-apereo",
       "2026-12-07-bbc-investigation-gets-bomb-making-guides-from-jailbroken",
+      "2026-12-07-fortra-revokes-all-cobalt-strike-license-keys-after-what-it",
       "2026-12-07-hex-says-the-hex-pm-server-intrusion-was-a-security",
-      "2026-12-07-uk-ai-security-institute-summarizes-two-years-of-research-on",
       "2026-12-07-guterres-tells-biological-weapons-convention-talks-that-ai"
     ]
   },
@@ -70,7 +81,7 @@
       "2026-12-01-microsoft-says-a-cyberstrikeai-linked-intrusion-at-an",
       "2026-12-01-uk-ai-security-institute-says-gpt-6-astra-and-gpt-6-2-astra",
       "2026-12-01-uk-ncsc-says-ai-s-offensive-cyber-capability-has-taken-a",
-      "2026-12-01-eight-parents-file-a-class-action-asking-a-court-to-remove"
+      "2026-12-01-gray-swan-launches-a-public-tracker-of-frontier-model-safety"
     ]
   },
   {
