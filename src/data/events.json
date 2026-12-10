@@ -16656,7 +16656,7 @@
       "A safety system prompt lowered attack success only for GPT-6 Sol and Gemini 3.1 Pro, at \"a significant benign-refusal cost.\""
     ],
     "evidence": "Research preprint, not peer reviewed, testing Claude Opus 5.5, GPT-6 Sol, Gemini 3.1 Pro and Kimi K3 through the authors' own agent harness, with expert-reviewed tasks and automated judging.",
-    "uncertain": "Rates measure replies judged harmful against task checklists, not real-world misuse. The tasks, judge checklists and attack records are released only on request after review.",
+    "uncertain": "Rates count tasks where any attack attempt drew a reply judged harmful against its checklist, not real-world misuse. The tasks, judge checklists and attack records are released only on request after review.",
     "source": "arXiv · Research preprint",
     "url": "https://arxiv.org/abs/2612.14029"
   },
