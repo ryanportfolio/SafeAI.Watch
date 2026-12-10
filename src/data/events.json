@@ -15636,7 +15636,7 @@
       "Lab conduct"
     ],
     "title": "Justice Department sets out how prosecutors will judge compliance programs at companies that build or use AI",
-    "happened": "The US Department of Justice and its Super Intelligence Task Force issued guidance on December 3, 2026 that prosecutors will use to evaluate compliance programs at companies that develop, deploy or use \"SI.\"",
+    "happened": "The Justice Department's Super Intelligence Task Force issued guidance on December 3, 2026 for prosecutors judging compliance programs at companies using \"SI,\" the memo's term for technologies previously called AI.",
     "keyPoints": [
       "The attached memo says \"Unexpected SI conduct does not, by itself, establish criminal liability,\" but delegating a task to AI does not shield a company or its staff from criminal law.",
       "Prosecutors will ask whether records give a reliable account of human instructions and what the AI did, and whether choosing zero data retention was reasonable given the risks.",
@@ -16763,7 +16763,7 @@
       "Superintelligence",
       "Lab conduct"
     ],
-    "title": "Senator Warren calls for government inspectors inside AI companies and a ban on self-improving frontier models",
+    "title": "Senator Warren calls for government inspectors inside AI companies and a ban on reckless development of self-improving frontier models",
     "happened": "Senator Elizabeth Warren, ranking member of the Senate Banking Committee, set out her plan for regulating AI in remarks at the Council on Foreign Relations on December 9, 2026.",
     "keyPoints": [
       "She calls for a ban on \"the reckless development of self-improving frontier models that could spiral out of control,\" plus mandatory standards for training, monitoring and disclosure.",
@@ -16899,12 +16899,12 @@
     "happened": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year on December 10, 2026, in a profile by Billy Perrigo based on interviews with Amodei and people around him.",
     "keyPoints": [
       "Amodei tells TIME: \"I don't know what's going to happen, but I feel I need to warn people about what some of the possibilities are.\"",
-      "A person with knowledge says some alignment researchers worried Amodei and Kaplan had \"unwarranted confidence in their ability to continue safely scaling the next generation of models.\"",
+      "TIME, citing one person with knowledge, reports that a growing number of alignment researchers felt Amodei and chief scientist Jared Kaplan had \"unwarranted confidence\" in scaling safely.",
       "The same person says top alignment researchers are \"significantly more concerned about alignment progress than Dario,\" and that he focuses more on bio than on catastrophic misalignment.",
       "TIME toured Anthropic's wet lab, where life sciences head Eric Kauderer-Abrams says Claude has improved at proposing hypotheses and advising on experimental design."
     ],
-    "evidence": "Magazine profile and interview. Amodei's warning is in his own words; the account of internal dissent is TIME's reporting from unnamed sources.",
-    "uncertain": "The internal concerns rest on unnamed sources. The wet lab account is the company's own description of its work.",
+    "evidence": "Magazine profile and interview. Amodei's warning is in his own words; the account of internal dissent rests on one unnamed person cited by TIME.",
+    "uncertain": "The internal concerns rest on one unnamed person's account. The wet lab account is the company's own description of its work.",
     "source": "TIME · Reporting",
     "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
   }

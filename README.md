@@ -22,13 +22,13 @@ Every entry sets out what happened, the source's key points and what the evidenc
 > **Key points.**
 >
 > - Amodei tells TIME: "I don't know what's going to happen, but I feel I need to warn people about what some of the possibilities are."
-> - A person with knowledge says some alignment researchers worried Amodei and Kaplan had "unwarranted confidence in their ability to continue safely scaling the next generation of models."
+> - TIME, citing one person with knowledge, reports that a growing number of alignment researchers felt Amodei and chief scientist Jared Kaplan had "unwarranted confidence" in scaling safely.
 > - The same person says top alignment researchers are "significantly more concerned about alignment progress than Dario," and that he focuses more on bio than on catastrophic misalignment.
 > - TIME toured Anthropic's wet lab, where life sciences head Eric Kauderer-Abrams says Claude has improved at proposing hypotheses and advising on experimental design.
 >
-> **Evidence.** Magazine profile and interview. Amodei's warning is in his own words; the account of internal dissent is TIME's reporting from unnamed sources.
+> **Evidence.** Magazine profile and interview. Amodei's warning is in his own words; the account of internal dissent rests on one unnamed person cited by TIME.
 >
-> **Uncertain.** The internal concerns rest on unnamed sources. The wet lab account is the company's own description of its work.
+> **Uncertain.** The internal concerns rest on one unnamed person's account. The wet lab account is the company's own description of its work.
 >
 > **Source.** [TIME · Reporting](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/)
 

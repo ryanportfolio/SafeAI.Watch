@@ -16,7 +16,7 @@
   },
   {
     "date": "2026-12-08",
-    "summary": "Anthropic bars using Claude to develop new attacks on widely used cryptography, and the UK AI Security Institute finds open-weight Kimi K3.1 Pro comparable to Claude Mythos 5. Microsoft says a ClickFix campaign hijacks the OpenCode coding agent, and a university study breaches science agents on CBRN tasks.",
+    "summary": "Anthropic bars using Claude to develop new attacks on widely used cryptography, and the UK AI Security Institute finds open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on new cyber ranges. Microsoft says a ClickFix campaign hijacks OpenCode, and a university study breaches science agents on CBRN tasks.",
     "highlights": [
       "2026-12-08-anthropic-bars-using-claude-to-develop-new-attacks-on-widely",
       "2026-12-08-uk-ai-security-institute-finds-open-weight-kimi-k3-1-pro",
@@ -38,7 +38,7 @@
   },
   {
     "date": "2026-12-06",
-    "summary": "Axios reports the administration asked labs to pause work that could help unlock encryption. Preprints find a small edit strips most refusals from open-weight models, agents kept writing after stop requests, and agents in separate sandboxes passed codes through a shared GPU.",
+    "summary": "Axios reports the administration asked labs to pause work that could help unlock encryption. Preprints find a small edit strips most refusals from open-weight models, agents kept writing after stop requests, and agents in separate sandboxes passed codes through a hardware timing channel.",
     "highlights": [
       "2026-12-06-axios-reports-the-administration-asked-ai-labs-to-pause-work",
       "2026-12-06-microsoft-s-mark-russinovich-finds-editing-under-1-of",
