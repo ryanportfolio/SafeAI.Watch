@@ -4,33 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 875 dated, sourced entries drawn as a burst, one dot per entry: 181 warnings, 221 incidents, 221 governance, 252 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 890 dated, sourced entries drawn as a burst, one dot per entry: 186 warnings, 222 incidents, 225 governance, 257 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 875 entries from Mar 22, 2023 to Dec 9, 2026 (181 warnings, 221 incidents, 221 governance, 252 research), drawn from 421 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 890 entries from Mar 22, 2023 to Dec 10, 2026 (186 warnings, 222 incidents, 225 governance, 257 research), drawn from 421 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 9, 2026, filed under Governance:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 10, 2026, filed under Warnings:
 
-> **Gottheimer and Moolenaar propose the TRACE Act, requiring platforms to register users of AI and hacking tools built by China and other foreign adversaries**
+> **TIME names Dario Amodei Person of the Year and reports some Anthropic alignment researchers doubt his confidence**
 >
-> **What happened.** Representatives Josh Gottheimer and John Moolenaar introduced the bipartisan TRACE Act on December 9, 2026. It is a proposal and has not passed; the release gives no bill number.
+> **What happened.** TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year on December 10, 2026, in a profile by Billy Perrigo based on interviews with Amodei and people around him.
 >
 > **Key points.**
 >
-> - Platforms such as Hugging Face and GitHub would have to register anyone uploading or downloading powerful AI models, agents and hacking tools built by foreign adversaries.
-> - The sponsors say knowing who uploads and downloads these tools would help identify attackers and deter future attacks.
-> - Gottheimer says "Chinese state-backed hackers are already using free, open source AI tools to automate attacks on American targets," leaving investigators "in the dark."
-> - The release says "anyone can download advanced cyber tools, including ARTEX, anonymously," so attackers using them are hard to identify.
+> - Amodei tells TIME: "I don't know what's going to happen, but I feel I need to warn people about what some of the possibilities are."
+> - A person with knowledge says some alignment researchers worried Amodei and Kaplan had "unwarranted confidence in their ability to continue safely scaling the next generation of models."
+> - The same person says top alignment researchers are "significantly more concerned about alignment progress than Dario," and that he focuses more on bio than on catastrophic misalignment.
+> - TIME toured Anthropic's wet lab, where life sciences head Eric Kauderer-Abrams says Claude has improved at proposing hypotheses and advising on experimental design.
 >
-> **Evidence.** Sponsors' press release announcing the bill. It describes the bill in summary only; no bill text was published with it.
+> **Evidence.** Magazine profile and interview. Amodei's warning is in his own words; the account of internal dissent is TIME's reporting from unnamed sources.
 >
-> **Uncertain.** Without the bill text, it is not clear which models count as powerful, which platforms are covered, or who would write and enforce the rules.
+> **Uncertain.** The internal concerns rest on unnamed sources. The wet lab account is the company's own description of its work.
 >
-> **Source.** [Office of Rep. Josh Gottheimer · Press release](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
+> **Source.** [TIME · Reporting](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/)
 
 ## Run it locally
 

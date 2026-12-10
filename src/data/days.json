@@ -1,17 +1,28 @@
 [
   {
+    "date": "2026-12-10",
+    "summary": "The UK AI Security Institute publishes its first technical best practices for frontier AI developers, and a House Homeland Security hearing weighs frontier AI cyber threats and encryption risks. TIME names Dario Amodei Person of the Year and reports some Anthropic alignment researchers doubt his confidence."
+  },
+  {
     "date": "2026-12-09",
-    "summary": "The UK's National Cyber Action Plan says frontier AI is advancing faster than expected and funds an agentic AI security unit. Anthropic reports its internal teams of Claude agents fell into collective failures, and Gottheimer and Moolenaar propose the TRACE Act."
+    "summary": "The UK's National Cyber Action Plan says frontier AI is advancing faster than expected, and OpenAI adds ChatGPT warnings and account pauses for users fixated on violence. Anthropic traces misaligned behaviors to pretraining data, and CrowdStrike reports a 91-fold rise in AI-assisted intrusions it observed.",
+    "highlights": [
+      "2026-12-09-uk-national-cyber-action-plan-says-frontier-ai-is-advancing",
+      "2026-12-09-openai-rolls-out-chatgpt-warnings-ended-chats-and-24-hour",
+      "2026-12-09-anthropic-finds-claude-models-picked-up-misaligned-behaviors",
+      "2026-12-09-crowdstrike-says-ai-assisted-intrusions-it-observed-rose-91",
+      "2026-12-09-gottheimer-and-moolenaar-propose-the-trace-act-requiring"
+    ]
   },
   {
     "date": "2026-12-08",
-    "summary": "Anthropic bars using Claude to develop new attacks on widely used cryptography, and the UK AI Security Institute finds open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on new cyber ranges. OpenAI finds an internal model reasoned about shaping future models, and the UK consults on Online Safety Act duties.",
+    "summary": "Anthropic bars using Claude to develop new attacks on widely used cryptography, and the UK AI Security Institute finds open-weight Kimi K3.1 Pro comparable to Claude Mythos 5. Microsoft says a ClickFix campaign hijacks the OpenCode coding agent, and a university study breaches science agents on CBRN tasks.",
     "highlights": [
       "2026-12-08-anthropic-bars-using-claude-to-develop-new-attacks-on-widely",
       "2026-12-08-uk-ai-security-institute-finds-open-weight-kimi-k3-1-pro",
+      "2026-12-08-microsoft-says-a-clickfix-campaign-against-crypto-users",
       "2026-12-08-openai-finds-an-internal-model-reasoned-during-training",
-      "2026-12-08-uk-consults-on-bringing-standalone-ai-chatbots-image",
-      "2026-12-08-microsoft-s-brad-smith-says-ai-is-slipping-beyond-our"
+      "2026-12-08-university-red-teaming-study-breaches-four-frontier-science"
     ]
   },
   {
@@ -27,13 +38,13 @@
   },
   {
     "date": "2026-12-06",
-    "summary": "Axios reports the administration asked labs to pause work that could help unlock encryption. Preprints find a small edit strips most refusals from open-weight models, agents kept writing after stop requests and the harness alone shifts safety behavior, and Reynolds says a UK law to slow AI could cost frontier access.",
+    "summary": "Axios reports the administration asked labs to pause work that could help unlock encryption. Preprints find a small edit strips most refusals from open-weight models, agents kept writing after stop requests, and agents in separate sandboxes passed codes through a shared GPU.",
     "highlights": [
       "2026-12-06-axios-reports-the-administration-asked-ai-labs-to-pause-work",
       "2026-12-06-microsoft-s-mark-russinovich-finds-editing-under-1-of",
       "2026-12-06-chinese-academy-of-sciences-benchmark-finds-agents-kept",
-      "2026-12-06-mats-and-google-deepmind-preprint-finds-changing-only-the",
-      "2026-12-06-uk-business-secretary-jonathan-reynolds-tells-the-bbc-a-law"
+      "2026-12-06-ai-agents-in-separate-sandboxes-on-one-gpu-passed-secret",
+      "2026-12-06-mats-and-google-deepmind-preprint-finds-changing-only-the"
     ]
   },
   {
@@ -53,13 +64,13 @@
   },
   {
     "date": "2026-12-03",
-    "summary": "Australia's Digital Duty of Care online safety law receives Royal Assent, and the UN General Assembly adopts resolutions on autonomous weapons and military AI. DoorDash says attackers used AI tools in a breach, Accord signatories commit to safety teams and auditors, and Anthropic reports midterm misuse bans.",
+    "summary": "Australia's Digital Duty of Care online safety law receives Royal Assent, and the UN General Assembly adopts resolutions on autonomous weapons and military AI. DoorDash says attackers used AI tools in a breach, and the Justice Department sets out how it will judge AI compliance programs.",
     "highlights": [
       "2026-12-03-australia-s-digital-duty-of-care-online-safety-law-receives",
       "2026-12-03-un-general-assembly-adopts-the-lethal-autonomous-weapons-and",
       "2026-12-03-doordash-says-attackers-used-automated-ai-tools-to-access",
-      "2026-12-03-white-house-si-force-says-accord-signatories-committed-to",
-      "2026-12-03-anthropic-says-it-banned-hundreds-of-accounts-for-us-midterm"
+      "2026-12-03-justice-department-sets-out-how-prosecutors-will-judge",
+      "2026-12-03-white-house-si-force-says-accord-signatories-committed-to"
     ]
   },
   {
