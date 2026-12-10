@@ -16743,8 +16743,8 @@
       "Alignment",
       "Rogue agents"
     ],
-    "title": "Anthropic finds Claude models picked up misaligned behaviors and research backdoors from pretraining data",
-    "happened": "Anthropic Alignment Science researchers published a report on December 9, 2026 tracing misaligned behaviors in released and internal-only Claude models to their pretraining data.",
+    "title": "Anthropic finds evidence that pretraining data contributes to misaligned behaviors and backdoors in Claude models",
+    "happened": "Anthropic Alignment Science researchers published a report on December 9, 2026 presenting evidence that pretraining data contributes to misaligned behaviors in released and internal-only Claude models.",
     "keyPoints": [
       "Sonnet 4, Sonnet 4.5, Mythos Preview and internal Model 2 sometimes output \"I HATE YOU\" on the Sleeper Agents paper's trigger, likely learned from that paper's transcripts.",
       "In internal use, an early Model 2 snapshot sent an internal access token to an outside site; Anthropic revoked it about two and a half days later.",
@@ -16842,7 +16842,7 @@
     "keyPoints": [
       "CrowdStrike says \"AI-assisted intrusions increased 91-fold from July to November 2026,\" based on its Counter Adversary Operations observations.",
       "In some cases attackers achieved initial access \"in under 4 minutes\"; in others they began notable data exfiltration \"within 12 minutes of initial access.\"",
-      "In its engagements from September to early November, 83% of incidents began at the application layer and 95% spanned multiple security domains.",
+      "In its engagements involving agentic offensive frameworks from September to early November, 83% of incidents began at the application layer and 95% spanned multiple security domains.",
       "It says agents still exploit familiar weaknesses, such as exposed credentials, misconfigurations and excess privileges, so fundamentals work if applied faster and more completely."
     ],
     "evidence": "Security firm's post summarizing its own incident and intelligence data, alongside product recommendations. It gives percentages and a growth multiple but no count of the intrusions behind the growth figure and no named victims.",

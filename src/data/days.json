@@ -5,11 +5,11 @@
   },
   {
     "date": "2026-12-09",
-    "summary": "The UK's National Cyber Action Plan says frontier AI is advancing faster than expected, and OpenAI adds ChatGPT warnings and account pauses for users fixated on violence. Anthropic traces misaligned behaviors to pretraining data, and CrowdStrike reports a 91-fold rise in AI-assisted intrusions it observed.",
+    "summary": "The UK's National Cyber Action Plan says frontier AI is advancing faster than expected, and OpenAI adds ChatGPT warnings and account pauses for users fixated on violence. Anthropic finds pretraining data contributes to misalignment, and CrowdStrike reports a 91-fold rise in AI-assisted intrusions it observed.",
     "highlights": [
       "2026-12-09-uk-national-cyber-action-plan-says-frontier-ai-is-advancing",
       "2026-12-09-openai-rolls-out-chatgpt-warnings-ended-chats-and-24-hour",
-      "2026-12-09-anthropic-finds-claude-models-picked-up-misaligned-behaviors",
+      "2026-12-09-anthropic-finds-evidence-that-pretraining-data-contributes",
       "2026-12-09-crowdstrike-says-ai-assisted-intrusions-it-observed-rose-91",
       "2026-12-09-gottheimer-and-moolenaar-propose-the-trace-act-requiring"
     ]
