@@ -15,7 +15,7 @@ The record holds 910 entries from Mar 22, 2023 to Dec 11, 2026 (190 warnings, 22
 
 Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 11, 2026, filed under Warnings:
 
-> **Obama tells his Democracy Forum that Congress cannot take three years of hearings to regulate AI**
+> **Obama tells his Democracy Forum "we can't take three years of hearings" to pass laws regulating AI**
 >
 > **What happened.** Former President Barack Obama spoke on the final day of the Obama Foundation's 2026 Democracy Forum on December 11, 2026, in a keynote on rebuilding trust in institutions.
 >
