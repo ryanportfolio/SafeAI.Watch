@@ -16861,7 +16861,7 @@
     "keyPoints": [
       "It says \"an AI-assisted cyberattack on Abacus Research AG is currently under way\" (translated) and that it informed Swiss federal cybersecurity and data protection authorities.",
       "Several internal servers were disconnected, and customers lost e-business and EDI services, the automated exchange of documents between business partners, after a server was isolated.",
-      "It says customers' Abacus ERP software is not affected, and said on December 10 that, on current knowledge, no documents such as invoices or orders were stolen.",
+      "It says customers' Abacus ERP software is not affected, and said on December 10 that, on current knowledge, no documents such as invoices or orders were stolen from the isolated server.",
       "On December 10 it said cleanup would continue through the weekend and its internal operations remained restricted."
     ],
     "evidence": "The company's own incident notices on its website, in German; the quote is a translation. They do not say how AI was used in the attack or who is behind it.",
@@ -17155,7 +17155,7 @@
     "keyPoints": [
       "The main gap was how the agent took part: it \"sometimes repeated unsafe speech, accepted problematic relational roles, or made commitments that later resurfaced in ordinary gameplay.\"",
       "In screened production traffic, 54.4% of 47,152 coded cycles carried a sexual label and 42.9% an offensive label.",
-      "As the agent's earlier unsafe replies grew past half the history, harmless-response rates fell from 78.8% to 41.3% for the deployed model and 90.4% to 74.5% for Claude Opus 4.8.",
+      "In Korean tests, as the agent's earlier unsafe replies grew from 1-10% of its turns in the history to more than half, harmless-response rates fell from 78.8% to 41.3% for the deployed model and 90.4% to 74.5% for Claude Opus 4.8.",
       "Assuming an ideal filter that redacts all 816 unsafe agent replies from history, the deployed model's harmless-response rate rose from 59.2% to 71.4%."
     ],
     "evidence": "Research preprint, not peer reviewed: a company's audit of its own deployed product, a roughly 2B-parameter model. Later tests replay reconstructed production histories.",
@@ -17214,7 +17214,7 @@
       "It says what it calls Super Intelligence (SI) \"can also create cybersecurity risks\" when systems are not adapted, and many digital systems are \"aging and increasingly vulnerable to cyberattack.\"",
       "Civilian agencies, using SI models and tools as \"authorized, appropriate, and effective,\" must inventory internet-facing systems within 30 days and fix vulnerabilities where feasible or apply other controls.",
       "Within 60 days, the homeland security adviser must review federal preparedness and cybersecurity funding programs and, where appropriate, condition them on minimum cybersecurity practices.",
-      "Response playbooks are to address \"SI-enabled threats and the prospect of simultaneous cross-agency incidents,\" and agencies are to limit penalties for good-faith reporting of vulnerabilities and incidents where lawful and practicable."
+      "Response playbooks are to address \"SI-enabled threats and the prospect of simultaneous cross-agency incidents,\" and agencies are to limit penalties for good-faith voluntary reporting of vulnerabilities and incidents where lawful and practicable."
     ],
     "evidence": "Presidential memorandum published by the White House, setting agency deadlines and building on Executive Order 14409. It names no specific incident or attacker.",
     "uncertain": "Replacing outdated systems is subject to appropriations, and funding conditions apply only as appropriate and consistent with applicable law. The memo says it creates no enforceable rights.",
