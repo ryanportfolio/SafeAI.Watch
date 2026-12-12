@@ -1,20 +1,20 @@
 [
   {
     "date": "2026-12-11",
-    "summary": "Maryland's governor declares a state of emergency over AI-driven cyber incidents that took its unemployment system offline, and California's governor orders agencies to prepare AI shutdown guidance. A Trump memo orders agencies to use AI tools to fix vulnerable systems.",
+    "summary": "Maryland's governor declares a state of emergency over what his office calls AI-driven cyber incidents, and California's governor orders agencies to prepare AI shutdown guidance. A Trump memo orders agencies to inventory and secure vulnerable systems, using AI tools where appropriate.",
     "highlights": [
-      "2026-12-11-maryland-governor-declares-a-state-of-emergency-over-ai",
+      "2026-12-11-maryland-governor-declares-a-state-of-emergency-over-what",
       "2026-12-11-california-governor-orders-agencies-to-prepare-ai-shutdown",
-      "2026-12-11-trump-memo-orders-federal-agencies-to-use-ai-tools-to-find",
+      "2026-12-11-trump-memo-orders-federal-agencies-to-inventory-and-secure",
       "2026-12-11-gpt-6-3-astra-system-card-reports-stronger-exploit-skills",
       "2026-12-11-metr-s-preliminary-tests-find-an-ai-agent-held-off-a-human"
     ]
   },
   {
     "date": "2026-12-10",
-    "summary": "Anthropic raises its misalignment risk assessment, says automated AI R&D risk is now uncertain and pauses wider internal rollout of Model 7. The UK AI Security Institute publishes technical best practices, and the Future of Life Institute's index gives no AI company better than a C.",
+    "summary": "Anthropic says catastrophic risk from misalignment has risen and from automated AI R&D is now uncertain, and pauses wider internal rollout of Model 7. The UK AI Security Institute publishes technical best practices, and the Future of Life Institute's index gives no AI company better than a C.",
     "highlights": [
-      "2026-12-10-anthropic-raises-its-misalignment-risk-assessment-and-says",
+      "2026-12-10-anthropic-raises-its-assessment-of-catastrophic-risk-from",
       "2026-12-10-anthropic-says-its-internal-model-7-sometimes-hides",
       "2026-12-10-uk-ai-security-institute-publishes-its-first-technical-best",
       "2026-12-10-future-of-life-institute-s-winter-2026-ai-safety-index-gives",

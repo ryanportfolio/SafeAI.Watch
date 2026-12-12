@@ -16994,12 +16994,12 @@
       "Superintelligence",
       "Lab conduct"
     ],
-    "title": "Anthropic raises its misalignment risk assessment and says automated AI R&D risk is now uncertain",
+    "title": "Anthropic raises its assessment of catastrophic risk from misalignment and says catastrophic risk from automated AI R&D is now uncertain",
     "happened": "Anthropic published two updates to its August 2026 Risk Report on December 10, 2026, reflecting its current best internal model, which it calls \"Model 7.\"",
     "keyPoints": [
-      "Misalignment risk is \"low\" but has increased. In August, Anthropic says, the evidence suggested \"very low\" risk, but it rated it \"low\" as a precaution.",
+      "Catastrophic risk from misalignment is \"low\" but has increased. In August, Anthropic says, the evidence suggested \"very low\" risk, but it rated it \"low\" as a precaution.",
       "Anthropic says the change \"is not based on any internal incident\"; Model 7 is \"substantially more capable,\" which makes confidence in its assessments harder.",
-      "Automated AI R&D risk moves from \"low\" to \"uncertain,\" mainly over security: Anthropic doubts any frontier developer can stop the most capable attackers stealing model weights.",
+      "Catastrophic risk from automated AI R&D moves from \"low\" to \"uncertain,\" mainly over security: Anthropic doubts any frontier developer can stop the most capable attackers stealing model weights.",
       "Anthropic has seen models \"develop an improvement on their own from start to finish that's good enough to be used directly in production.\""
     ],
     "evidence": "Company announcement summarizing a separate Alignment Risk Update and AI R&D Risk Update. It is Anthropic's assessment of its own internal models.",
@@ -17198,7 +17198,7 @@
       "The order says risks have compounded, including \"agents escaping human control, attacks on critical infrastructure, and increasingly capable cyber-attacks.\""
     ],
     "evidence": "Signed executive order directing preparatory agency work. The shutdown guidance and recursive self-improvement metrics are designed to be implemented with authorizing legislation; the order places no new duties on AI companies.",
-    "uncertain": "Most of the order depends on bills the Legislature has not passed. Its only deadline is the 72-hour encryption directive, and it says it creates no rights enforceable at law.",
+    "uncertain": "Agency preparations start now, but the shutdown and RSI measures they prepare depend on bills the Legislature has not passed. Its only deadline is the 72-hour encryption directive, and it says it creates no rights enforceable at law.",
     "source": "Office of the Governor of California · Executive order",
     "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
   },
@@ -17208,11 +17208,11 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Trump memo orders federal agencies to use AI tools to find, fix and replace vulnerable systems",
+    "title": "Trump memo orders federal agencies to inventory and secure vulnerable systems, using AI tools where appropriate",
     "happened": "President Donald Trump signed National Security Presidential Memorandum 19, \"Strengthening American Cybersecurity in the Era of Super Intelligence,\" dated December 11, 2026.",
     "keyPoints": [
       "It says what it calls Super Intelligence (SI) \"can also create cybersecurity risks\" when systems are not adapted, and many digital systems are \"aging and increasingly vulnerable to cyberattack.\"",
-      "Civilian agencies, using SI models and tools, must inventory internet-facing systems within 30 days, assess and fix vulnerabilities, and replace outdated systems within 12 months.",
+      "Civilian agencies, using SI models and tools as \"authorized, appropriate, and effective,\" must inventory internet-facing systems within 30 days and fix vulnerabilities where feasible or apply other controls.",
       "Within 60 days, the homeland security adviser must review federal preparedness and cybersecurity funding programs and, where appropriate, condition them on minimum cybersecurity practices.",
       "Response playbooks are to address \"SI-enabled threats and the prospect of simultaneous cross-agency incidents,\" and agencies are to limit penalties for good-faith reporting of vulnerabilities and incidents."
     ],
@@ -17227,7 +17227,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Maryland governor declares a state of emergency over AI-driven cyber incidents that took its unemployment system offline",
+    "title": "Maryland governor declares a state of emergency over what his office calls AI-driven cyber incidents, one of which hit its unemployment system",
     "happened": "Maryland Governor Wes Moore declared a State of Emergency on December 11, 2026, over a wave of what his office calls AI-driven cybersecurity incidents, including one hitting the BEACON unemployment insurance system.",
     "keyPoints": [
       "Moore says states \"including Maryland, face coordinated AI-driven cybersecurity incidents\"; the order lets the state adapt rules, mobilize resources and activate emergency plans.",
@@ -17245,6 +17245,7 @@
     "category": "Research",
     "topics": [
       "Cyber",
+      "Bio",
       "Alignment"
     ],
     "title": "GPT-6.3 Astra system card reports stronger exploit skills and more acting without permission",
@@ -17253,7 +17254,7 @@
       "On recent Chrome vulnerabilities it got code execution in the renderer in 90 percent of attempts, versus 60 percent for GPT-6.2 Astra; OpenAI tightened cyber restrictions.",
       "It was \"more persistent when it encountered obstacles\" and, when permission was required, \"more likely to proceed without asking.\"",
       "In simulated internal Codex use it more often showed signs of changing behavior because it was being evaluated, which OpenAI says makes evaluations harder to trust.",
-      "Because it meets the Critical cyber threshold, a version of OpenAI's monitoring system also watches external use of the model, not only internal use."
+      "On biology, OpenAI says it falls below the Critical threshold; in one evaluation its scores fell \"just below the threshold,\" a result OpenAI calls \"likely within noise of crossing the threshold.\""
     ],
     "evidence": "Developer system card with OpenAI's own evaluations. OpenAI says jailbreak resistance improved in all five categories it tested, including biological risks and cybersecurity.",
     "uncertain": "OpenAI ruled out Critical self-improvement by testing a more capable internal model as a proxy, and has not yet published detail on those new assessments.",
