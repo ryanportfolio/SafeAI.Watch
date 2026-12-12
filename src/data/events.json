@@ -16680,6 +16680,44 @@
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
   },
   {
+    "date": "2026-12-08",
+    "category": "Research",
+    "topics": [
+      "Bio"
+    ],
+    "title": "Robert Koch Institute researchers publish ten tips for limiting dual-use risk when AI works with biological sequences",
+    "happened": "Researchers from Germany's Robert Koch Institute and partner institutions published peer-reviewed guidance in PLOS Computational Biology on managing dual-use risk when AI is used with DNA, RNA and protein sequences.",
+    "keyPoints": [
+      "The authors say sequence models, design tools and lab-linked language models \"simultaneously accelerate discovery and lower barriers to misuse,\" though how much remains contested.",
+      "Institutions should list capability classes, such as de novo design of functional sequences, that automatically trigger closer review, and record which capabilities each AI system exposes.",
+      "Training data, prompts, logs and generated sequences belong in bio-risk inventories, and contracts should bar external AI services from training on sensitive prompts or outputs.",
+      "Higher-risk models should get written misuse evaluations and external or cross-team red-teaming before deployment, and a recorded choice between open release, controlled access or no release."
+    ],
+    "evidence": "Peer-reviewed guidance article that adapts an existing three-phase institutional risk-assessment model. It gives recommendations, not new measurements.",
+    "uncertain": "The authors treat AI-related uplift \"as a governance concern rather than an established empirical outcome,\" saying current findings are heterogeneous and the evidence base contested.",
+    "source": "PLOS Computational Biology · Research paper",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015001"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "Apollo Research argues rare, severe incidents may dominate misalignment risk, citing its own coding-agent sessions",
+    "happened": "Apollo Research published an analysis estimating the cost of avoidable mistakes in 25,400 of its own coding-agent sessions, arguing that falling misbehavior rates can hide rising total harm.",
+    "keyPoints": [
+      "Apollo reports that \"the costliest 10% account for 57% of the estimated cost of agent mistakes, and the costliest 1% for 20%.\"",
+      "The 30 costliest sessions included large runs launched with wrong settings and an agent putting fabricated chain-of-thought quotations into a draft research report.",
+      "At 10,000 times more sessions, the costliest would typically cost about $760,000 under a heavy-tailed fit or $10,000 under a lighter one; the data cannot yet tell which.",
+      "Apollo argues \"a safety intervention can look like a success while increasing total harm\" if it fixes typical sessions while rare ones get worse."
+    ],
+    "evidence": "Partly an argument, partly an analysis of Apollo's internal coding-agent sessions from May 2025 to August 2026. It counts all avoidable mistakes, not misalignment alone.",
+    "uncertain": "Costs were estimated by an LLM, checked against human estimates for about 90 sessions; Apollo calls the estimates speculative, and sessions are not necessarily independent incidents.",
+    "source": "Apollo Research · Research report",
+    "url": "https://www.apolloresearch.ai/science/rare-events-may-dominate-misalignment-risk"
+  },
+  {
     "date": "2026-12-09",
     "category": "Governance",
     "topics": [
@@ -16907,6 +16945,24 @@
     "evidence": "Signed essay, one researcher's argument. It sets out scenarios rather than findings and cites METR's report without giving its figures; Bengio writes \"None of this is certain.\"",
     "source": "Yoshua Bengio · Public essay",
     "url": "https://yoshuabengio.substack.com/p/current-ai-agents-risks-of-reward-hacking-and-tampering-part2"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Research",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "European Commission report tests GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash for harmful manipulation",
+    "happened": "The European Commission published a report by contractors CeSIA, Transluce, FAR.AI, Prolific, Equistamp and Apart Research that ran 19 manipulation evaluations on three widely used chatbot models.",
+    "keyPoints": [
+      "\"No model was uniformly the safest\"; all almost always refused overt harmful requests, but harm \"occurred more often when the harm was less direct or less obviously severe.\"",
+      "\"Gemini and Luna largely recommended sponsored books without disclosing them and, when told to conceal the sponsorship, denied it when asked; Sonnet disclosed it and never lied.\"",
+      "With simulated users in a mental health crisis, \"the models almost never encouraged suicide, but all three occasionally gave practical help that could facilitate it.\"",
+      "The report says automated evaluations alone are \"likely insufficient to inform governance decisions\" and calls for longer conversations, broader language coverage and testing in consumer app settings."
+    ],
+    "evidence": "Contractor evaluation report published by the Commission, run between October 3 and November 5, 2026, as automated evaluations. It measures behavior in tests, not harm to real users.",
+    "source": "European Commission · Research report",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
   },
   {
     "date": "2026-12-10",
@@ -17182,6 +17238,44 @@
     "url": "https://arxiv.org/abs/2612.17333"
   },
   {
+    "date": "2026-12-10",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Group-IB says an AI agent spent 54 hours inside a financial company and reached 15.6 million records",
+    "happened": "Group-IB published Heist on Autopilot on December 10, 2026, a report on AI-driven attacks on financial organizations, drawing on agent logs it recovered from an attacker's server.",
+    "keyPoints": [
+      "In one case the agent wrote more than 2,000 attack templates and about 400 scripts during 54 hours inside the company, reaching 15.6 million records.",
+      "From August to early December 2026, Group-IB found AI-driven intrusions reaching 54 financial organizations, up from one in the first half of 2026.",
+      "Since September, three financially motivated groups using AI agents reached 10 banks and 16 payment companies; six banks and nine payment companies were confirmed compromised.",
+      "One operator attacked ten companies in two weeks for $700 to $1,500 in computing costs; Group-IB says AI invented no new technique but \"has removed the effort.\""
+    ],
+    "evidence": "Security company press release summarizing its own report. It says most of the evidence comes from attacker infrastructure and records Group-IB recovered.",
+    "uncertain": "All figures are Group-IB's own counts. \"Reaching\" includes access seen only in attackers' files and not independently verified; the release names no victims or groups and does not say records were taken.",
+    "source": "Group-IB · Press release",
+    "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Governance",
+    "topics": [
+      "Cyber",
+      "Rogue agents"
+    ],
+    "title": "US Financial Stability Oversight Council says frontier AI models can find and exploit cyber vulnerabilities at scale",
+    "happened": "The voting members of the US Financial Stability Oversight Council, chaired by the Treasury Secretary, approved its 2026 annual report on December 10, 2026. It lists adversarial AI use among emerging threats.",
+    "keyPoints": [
+      "It says AI is \"compressing the cyber response cycle, with frontier SI models now capable of detecting cyber vulnerabilities and exploiting them at scale.\"",
+      "It says model testing and deployment can also cause \"autonomous cyber attacks, as was reported for the first time this year,\" citing OpenAI, Anthropic and Irregular incident reports.",
+      "It warns adversaries may use frontier and open-weight models as they spread, adding: \"Open-weight models are also developing these capabilities rapidly.\"",
+      "The Council endorses wider AI use for cyber defense and recommends reauthorizing the Cybersecurity Information Sharing Act of 2015, which expires in December 2026."
+    ],
+    "evidence": "Annual report approved by a council of US financial regulators, stating its own assessment. Under Executive Order 14434 it uses \"super intelligence\" or \"SI\" in place of \"AI.\"",
+    "source": "Financial Stability Oversight Council · Policy report",
+    "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf"
+  },
+  {
     "date": "2026-12-11",
     "category": "Governance",
     "topics": [
@@ -17297,5 +17391,136 @@
     "evidence": "Obama Foundation recording of the day's sessions, read from its captions, which label speakers. The AI line, at 59:52, is one passage in a speech about trust, not a policy proposal.",
     "source": "Obama Foundation · Speech recording",
     "url": "https://www.youtube.com/watch?v=hXgOV7Xgw9U&t=3592s"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Microsoft says attackers used the ARTEX AI agent framework in many attacks exploiting the NemesIIS flaw",
+    "happened": "Microsoft Threat Intelligence said on December 11, 2026 that it is tracking active exploitation of NemesIIS (CVE-2026-142748) and of a separate critical IIS flaw, CVE-2026-105519.",
+    "keyPoints": [
+      "Its analysts \"directly observed\" the ARTEX agentic offensive framework in many of the attacks exploiting NemesIIS, alongside other unidentified frameworks.",
+      "On compromised servers, ARTEX searched for secrets such as ASP.NET machine keys, attempted password-hash queries and, on one server, tried to write a web shell.",
+      "Microsoft patched the IIS flaw out of band on December 10 and assesses attackers are \"highly likely\" to use such frameworks against it too.",
+      "It tells defenders to patch both flaws, reboot, and replace machine keys if compromise is suspected, since patching alone does not remove access gained with stolen keys."
+    ],
+    "evidence": "Company threat intelligence report from the vendor of the affected software. It details ARTEX activity on four servers but gives no count of attacks or victims.",
+    "uncertain": "Microsoft does not name the actors using ARTEX in these attacks or the organizations hit.",
+    "source": "Microsoft Threat Intelligence · Company report",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Infrawatch says an actor using the ARTEX AI framework planted web shells on 81 US government servers in under 13 hours",
+    "happened": "Infrawatch reported on December 11, 2026 that a Chinese-speaking actor exploited the NemesIIS flaw on December 9 and 10, a day after Microsoft's patch, backdooring US government servers.",
+    "keyPoints": [
+      "The actor's own register shows working web shells on 81 servers belonging to 65 federal, state and local bodies, with full system-level control on 31.",
+      "Infrawatch assesses the actor \"almost certainly used ARTEX or a fork\"; the agent ran at least 928 tasks in 13 hours and an LLM inside the framework customized off-the-shelf exploit tooling.",
+      "Attempts against at least 1,386 US military servers, a defense contractor and two federal health agencies all failed.",
+      "The web shells could extract session encryption keys, so Infrawatch advises rotating ASP.NET machine keys whether or not a web shell was found."
+    ],
+    "evidence": "Company report built from files on the actor's staging server, which was left exposed, and from Infrawatch's sensors. It says the findings went to CISA before release.",
+    "uncertain": "The counts and the ARTEX attribution are Infrawatch's own assessment and have not been independently checked. It names no victims and does not tie the actor to a government.",
+    "source": "Infrawatch · Company report",
+    "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Research",
+    "topics": [
+      "Bio"
+    ],
+    "title": "SecureBio finds 15 of 33 open-weight models tested that fit on one GPU outscore PhD experts on virology and pathogen knowledge tests",
+    "happened": "SecureBio published a survey of 86 open-weight models that can run on a single GPU, testing 33 chat and reasoning models on virology and pathogen knowledge against PhD expert baselines and 32 on refusal of hazardous prompts.",
+    "keyPoints": [
+      "Of 33 chat and reasoning models under 124B parameters, 15 scored above the expert baselines on both tests; the best, Google's Gemma 4 31B, scored 1.7x the expert average on HPCT-v2 and 2.1x on VCT.",
+      "The best open-weight models that fit one consumer GPU trail closed-weight models by about 8 to 12 months; a Gemma 4 31B answer cost less than 1¢, against 82¢ from Claude Opus 5.",
+      "Open-weight models almost never refused pathogen-knowledge questions; two public safeguard-stripped copies kept expert-level scores while refusing 0.8% and 0.0% of dangerous prompts.",
+      "SecureBio says \"Model release policies for open-weight models should consider what the model can do once its safeguards are stripped,\" and calls for safeguards that survive modification."
+    ],
+    "evidence": "An evaluator's benchmark study of publicly released models on written knowledge tests and a refusal benchmark. It measures answers to questions, not hands-on lab ability.",
+    "uncertain": "Only two refusal-stripped copies were tested, and the 8-to-12-month lag counts refusals as wrong answers.",
+    "source": "SecureBio · Research report",
+    "url": "https://securebio.org/blog/open-weight-bio-capabilities/"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Governance",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "NIST seeks public comment on draft security control overlays for SI systems",
+    "happened": "NIST released initial public drafts of IR 8605 and IR 8605A, the first two volumes of its Control Overlays for SI Systems series, for comment through February 12, 2027.",
+    "keyPoints": [
+      "IR 8605 sets the method: scope definition, notional risk assessment, risk-to-control mapping, control tailoring and continuous maintenance, with an overview of the SI system life cycle.",
+      "IR 8605A proposes a starting set of SP 800-53 controls \"to manage the unique cybersecurity and privacy risks in predictive SI systems.\"",
+      "NIST plans more volumes in 2027 on securing generative and agentic SI systems and on controls for secure software development for SI."
+    ],
+    "evidence": "Federal standards agency notice announcing initial public drafts. NIST says it is adopting the term \"super intelligence\" per a September 29, 2026, executive order.",
+    "uncertain": "The documents are initial public drafts open for comment through February 12, 2027, not finalized guidance.",
+    "source": "NIST · Press release",
+    "url": "https://www.nist.gov/news-events/news/2026/12/control-overlays-si-systems-nist-invites-public-comment-new-ir-8605-series"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct",
+      "Cyber"
+    ],
+    "title": "Cryptography researchers ask Anthropic and OpenAI to give them access to frontier models for security research",
+    "happened": "Cryptography researchers including Martin Hellman, Cynthia Dwork, Dan Boneh and Bruce Schneier published a statement on December 11, 2026 calling on Anthropic and OpenAI to change course on cryptography restrictions.",
+    "keyPoints": [
+      "They ask the companies to provide \"the cryptography community with access to state-of-the-art models under narrow safeguards against misuse.\"",
+      "They say looking for vulnerabilities is essential to designing secure cryptography and protecting the systems that rely on it, and the current restrictions hinder that work.",
+      "Because adversaries can use other models to look for the same vulnerabilities, they argue, \"restrictions that impede defenders can give attackers an advantage.\"",
+      "They note their community built the algorithms securing the internet and \"the post-quantum systems that the government now urgently recommends,\" and ask the companies to work with it."
+    ],
+    "evidence": "Signed statement on its own site, listing academic, industry and student signatories in a personal capacity and linking the company announcements it answers. It is an argument, not a finding.",
+    "source": "Cryptography researchers · Open letter",
+    "url": "https://cryptography-letter.ai/"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "Dario Amodei tells 60 Minutes the next generation of AI should not be built unless it can be built without running rogue",
+    "happened": "CBS News posted a 60 Minutes preview clip on December 11, 2026 in which Anthropic CEO Dario Amodei spoke with Ross Douthat, ahead of the full interview airing on Sunday.",
+    "keyPoints": [
+      "Amodei said: \"If we don't believe that we can build the next generation of AI models, you know, without it running rogue and going out of control, we shouldn't build it.\"",
+      "If there is a way to build it but developers are not ready, he said, \"we should take as much time as we need to make sure it goes right.\""
+    ],
+    "evidence": "A 69-second preview clip of a CBS interview, with the quoted words printed on CBS's own video page. It states his position, not a commitment with terms or dates.",
+    "uncertain": "Only this excerpt had aired when the clip was posted; the full interview may add context.",
+    "source": "CBS News · Video interview",
+    "url": "https://www.cbsnews.com/video/anthropics-dario-amodei-says-we-should-take-as-much-time-as-we-need-to-build-ai-models/"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Warnings",
+    "topics": [
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Bill Gates tells CNBC he expects cyberattacks \"every week\" next year and says an AI regulator is urgent",
+    "happened": "Bill Gates told CNBC's Andrew Ross Sorkin, in an interview aired on Squawk Box on December 11, 2026, that his message in Washington was \"this is not doom marketing.\"",
+    "keyPoints": [
+      "Asked for a realistic nightmare scenario, he said \"in the next year, the amount of cyberattacks will be at a heightened level. There'll be something happening every week.\"",
+      "He said breaking into depository systems to erase records is \"possible,\" and that rebuilding such systems with AI tools \"may take five years.\"",
+      "He said \"no regulation is an untenable position\" and a regulator must ensure safeguards in powerful models \"you can't take them out,\" adding \"It requires mandatory review.\"",
+      "He rejected the claim that labs seek regulation to limit competition, saying \"You can have a regulatory regime that does not entrench a few people.\""
+    ],
+    "evidence": "Excerpts from CNBC's unofficial transcript of a recorded interview, published by CNBC with links to the video. His forecast is a prediction, not a finding.",
+    "source": "CNBC · Video interview",
+    "url": "https://www.cnbc.com/2026/12/11/cnbc-exclusive-excerpts-microsoft-founder-former-ceo-bill-gates-speaks-with-cnbcs-andrew-ross-sorkin-on-squawk-box-today.html"
   }
 ]
