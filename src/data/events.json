@@ -16856,7 +16856,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Swiss software maker Abacus Research says an AI-assisted cyberattack took some customer services offline",
+    "title": "Swiss software maker Abacus Research says it faces an AI-assisted cyberattack and isolated a server, cutting some customer services",
     "happened": "Abacus Research AG, a Swiss maker of ERP business software, posted on December 9, 2026 that it was under an AI-assisted cyberattack and defending itself with outside specialists.",
     "keyPoints": [
       "It says \"an AI-assisted cyberattack on Abacus Research AG is currently under way\" (translated) and that it informed Swiss federal cybersecurity and data protection authorities.",
@@ -17214,7 +17214,7 @@
       "It says what it calls Super Intelligence (SI) \"can also create cybersecurity risks\" when systems are not adapted, and many digital systems are \"aging and increasingly vulnerable to cyberattack.\"",
       "Civilian agencies, using SI models and tools as \"authorized, appropriate, and effective,\" must inventory internet-facing systems within 30 days and fix vulnerabilities where feasible or apply other controls.",
       "Within 60 days, the homeland security adviser must review federal preparedness and cybersecurity funding programs and, where appropriate, condition them on minimum cybersecurity practices.",
-      "Response playbooks are to address \"SI-enabled threats and the prospect of simultaneous cross-agency incidents,\" and agencies are to limit penalties for good-faith reporting of vulnerabilities and incidents."
+      "Response playbooks are to address \"SI-enabled threats and the prospect of simultaneous cross-agency incidents,\" and agencies are to limit penalties for good-faith reporting of vulnerabilities and incidents where lawful and practicable."
     ],
     "evidence": "Presidential memorandum published by the White House, setting agency deadlines and building on Executive Order 14409. It names no specific incident or attacker.",
     "uncertain": "Replacing outdated systems is subject to appropriations, and funding conditions apply only as appropriate and consistent with applicable law. The memo says it creates no enforceable rights.",
