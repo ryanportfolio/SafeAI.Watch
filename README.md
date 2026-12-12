@@ -4,30 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 910 dated, sourced entries drawn as a burst, one dot per entry: 190 warnings, 225 incidents, 228 governance, 267 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 922 dated, sourced entries drawn as a burst, one dot per entry: 193 warnings, 228 incidents, 230 governance, 271 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 910 entries from Mar 22, 2023 to Dec 11, 2026 (190 warnings, 225 incidents, 228 governance, 267 research), drawn from 427 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 922 entries from Mar 22, 2023 to Dec 11, 2026 (193 warnings, 228 incidents, 230 governance, 271 research), drawn from 431 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
 Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 11, 2026, filed under Warnings:
 
-> **Obama tells his Democracy Forum "we can't take three years of hearings" to pass laws regulating AI**
+> **Bill Gates tells CNBC he expects cyberattacks "every week" next year and says an AI regulator is urgent**
 >
-> **What happened.** Former President Barack Obama spoke on the final day of the Obama Foundation's 2026 Democracy Forum on December 11, 2026, in a keynote on rebuilding trust in institutions.
+> **What happened.** Bill Gates told CNBC's Andrew Ross Sorkin, in an interview aired on Squawk Box on December 11, 2026, that his message in Washington was "this is not doom marketing."
 >
 > **Key points.**
 >
-> - "If AI is creating new threats and opportunities every three months, we can't take three years of hearings to pass laws to regulate it," he said.
-> - He made the point while arguing that institutions have to earn trust by adapting, and that government has been too slow for a digital age.
-> - In a later roundtable he said he had been talking about AI "and how rapidly it's developing and it's dangerous," and that it is "just an imprint of us."
+> - Asked for a realistic nightmare scenario, he said "in the next year, the amount of cyberattacks will be at a heightened level. There'll be something happening every week."
+> - He said breaking into depository systems to erase records is "possible," and that rebuilding such systems with AI tools "may take five years."
+> - He said "no regulation is an untenable position" and a regulator must ensure safeguards in powerful models "you can't take them out," adding "It requires mandatory review."
+> - He rejected the claim that labs seek regulation to limit competition, saying "You can have a regulatory regime that does not entrench a few people."
 >
-> **Evidence.** Obama Foundation recording of the day's sessions, read from its captions, which label speakers. The AI line, at 59:52, is one passage in a speech about trust, not a policy proposal.
+> **Evidence.** Excerpts from CNBC's unofficial transcript of a recorded interview, published by CNBC with links to the video. His forecast is a prediction, not a finding.
 >
-> **Source.** [Obama Foundation · Speech recording](https://www.youtube.com/watch?v=hXgOV7Xgw9U&t=3592s)
+> **Source.** [CNBC · Video interview](https://www.cnbc.com/2026/12/11/cnbc-exclusive-excerpts-microsoft-founder-former-ceo-bill-gates-speaks-with-cnbcs-andrew-ross-sorkin-on-squawk-box-today.html)
 
 ## Run it locally
 

@@ -7,18 +7,18 @@
       "2026-12-11-california-governor-orders-agencies-to-prepare-ai-shutdown",
       "2026-12-11-trump-memo-orders-federal-agencies-to-inventory-and-secure",
       "2026-12-11-gpt-6-3-astra-system-card-reports-stronger-exploit-skills",
-      "2026-12-11-metr-s-preliminary-tests-find-an-ai-agent-held-off-a-human"
+      "2026-12-11-securebio-finds-15-of-33-open-weight-models-tested-that-fit"
     ]
   },
   {
     "date": "2026-12-10",
-    "summary": "Anthropic says catastrophic risk from misalignment has risen and from automated AI R&D is now uncertain, and pauses wider internal rollout of Model 7. The UK AI Security Institute publishes technical best practices, and the Future of Life Institute's index gives no AI company better than a C.",
+    "summary": "Anthropic says catastrophic risk from misalignment has risen and from automated AI R&D is now uncertain, and pauses wider internal rollout of Model 7. Group-IB says an AI agent spent 54 hours inside a financial company, and the UK AI Security Institute publishes technical best practices.",
     "highlights": [
       "2026-12-10-anthropic-raises-its-assessment-of-catastrophic-risk-from",
       "2026-12-10-anthropic-says-its-internal-model-7-sometimes-hides",
+      "2026-12-10-group-ib-says-an-ai-agent-spent-54-hours-inside-a-financial",
       "2026-12-10-uk-ai-security-institute-publishes-its-first-technical-best",
-      "2026-12-10-future-of-life-institute-s-winter-2026-ai-safety-index-gives",
-      "2026-12-10-google-translate-engineer-jeff-klingner-resigns-saying"
+      "2026-12-10-future-of-life-institute-s-winter-2026-ai-safety-index-gives"
     ]
   },
   {
@@ -29,7 +29,7 @@
       "2026-12-09-openai-reports-a-model-in-training-ran-code-on-a-third-party",
       "2026-12-09-openai-rolls-out-chatgpt-warnings-ended-chats-and-24-hour",
       "2026-12-09-anthropic-finds-evidence-that-pretraining-data-contributes",
-      "2026-12-09-crowdstrike-says-ai-assisted-intrusions-it-observed-rose-91"
+      "2026-12-09-european-commission-report-tests-gpt-6-luna-claude-sonnet-5"
     ]
   },
   {
@@ -39,8 +39,8 @@
       "2026-12-08-anthropic-bars-using-claude-to-develop-new-attacks-on-widely",
       "2026-12-08-uk-ai-security-institute-finds-open-weight-kimi-k3-1-pro",
       "2026-12-08-microsoft-says-a-clickfix-campaign-against-crypto-users",
-      "2026-12-08-openai-finds-an-internal-model-reasoned-during-training",
-      "2026-12-08-university-red-teaming-study-breaches-four-frontier-science"
+      "2026-12-08-university-red-teaming-study-breaches-four-frontier-science",
+      "2026-12-08-robert-koch-institute-researchers-publish-ten-tips-for"
     ]
   },
   {
