@@ -4,33 +4,30 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 890 dated, sourced entries drawn as a burst, one dot per entry: 186 warnings, 222 incidents, 225 governance, 257 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 910 dated, sourced entries drawn as a burst, one dot per entry: 190 warnings, 225 incidents, 228 governance, 267 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 890 entries from Mar 22, 2023 to Dec 10, 2026 (186 warnings, 222 incidents, 225 governance, 257 research), drawn from 421 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 910 entries from Mar 22, 2023 to Dec 11, 2026 (190 warnings, 225 incidents, 228 governance, 267 research), drawn from 427 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 10, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 11, 2026, filed under Warnings:
 
-> **TIME names Dario Amodei Person of the Year and reports some Anthropic alignment researchers doubt his confidence**
+> **Obama tells his Democracy Forum "we can't take three years of hearings" to pass laws regulating AI**
 >
-> **What happened.** TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year on December 10, 2026, in a profile by Billy Perrigo based on interviews with Amodei and people around him.
+> **What happened.** Former President Barack Obama spoke on the final day of the Obama Foundation's 2026 Democracy Forum on December 11, 2026, in a keynote on rebuilding trust in institutions.
 >
 > **Key points.**
 >
-> - Amodei tells TIME: "I don't know what's going to happen, but I feel I need to warn people about what some of the possibilities are."
-> - TIME, citing one person with knowledge, reports that a growing number of alignment researchers felt Amodei and chief scientist Jared Kaplan had "unwarranted confidence" in scaling safely.
-> - The same person says top alignment researchers are "significantly more concerned about alignment progress than Dario," and that he focuses more on bio than on catastrophic misalignment.
-> - TIME toured Anthropic's wet lab, where life sciences head Eric Kauderer-Abrams says Claude has improved at proposing hypotheses and advising on experimental design.
+> - "If AI is creating new threats and opportunities every three months, we can't take three years of hearings to pass laws to regulate it," he said.
+> - He made the point while arguing that institutions have to earn trust by adapting, and that government has been too slow for a digital age.
+> - In a later roundtable he said he had been talking about AI "and how rapidly it's developing and it's dangerous," and that it is "just an imprint of us."
 >
-> **Evidence.** Magazine profile and interview. Amodei's warning is in his own words; the account of internal dissent rests on one unnamed person cited by TIME.
+> **Evidence.** Obama Foundation recording of the day's sessions, read from its captions, which label speakers. The AI line, at 59:52, is one passage in a speech about trust, not a policy proposal.
 >
-> **Uncertain.** The internal concerns rest on one unnamed person's account. The wet lab account is the company's own description of its work.
->
-> **Source.** [TIME · Reporting](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/)
+> **Source.** [Obama Foundation · Speech recording](https://www.youtube.com/watch?v=hXgOV7Xgw9U&t=3592s)
 
 ## Run it locally
 

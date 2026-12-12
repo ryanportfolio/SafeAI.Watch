@@ -1,17 +1,35 @@
 [
   {
+    "date": "2026-12-11",
+    "summary": "Maryland's governor declares a state of emergency over what his office calls AI-driven cyber incidents, and California's governor orders agencies to prepare AI shutdown guidance. A Trump memo orders agencies to inventory and secure vulnerable systems, using AI tools where appropriate.",
+    "highlights": [
+      "2026-12-11-maryland-governor-declares-a-state-of-emergency-over-what",
+      "2026-12-11-california-governor-orders-agencies-to-prepare-ai-shutdown",
+      "2026-12-11-trump-memo-orders-federal-agencies-to-inventory-and-secure",
+      "2026-12-11-gpt-6-3-astra-system-card-reports-stronger-exploit-skills",
+      "2026-12-11-metr-s-preliminary-tests-find-an-ai-agent-held-off-a-human"
+    ]
+  },
+  {
     "date": "2026-12-10",
-    "summary": "The UK AI Security Institute publishes its first technical best practices for frontier AI developers, and a House Homeland Security hearing weighs frontier AI cyber threats and encryption risks. TIME names Dario Amodei Person of the Year and reports some Anthropic alignment researchers doubt his confidence."
+    "summary": "Anthropic says catastrophic risk from misalignment has risen and from automated AI R&D is now uncertain, and pauses wider internal rollout of Model 7. The UK AI Security Institute publishes technical best practices, and the Future of Life Institute's index gives no AI company better than a C.",
+    "highlights": [
+      "2026-12-10-anthropic-raises-its-assessment-of-catastrophic-risk-from",
+      "2026-12-10-anthropic-says-its-internal-model-7-sometimes-hides",
+      "2026-12-10-uk-ai-security-institute-publishes-its-first-technical-best",
+      "2026-12-10-future-of-life-institute-s-winter-2026-ai-safety-index-gives",
+      "2026-12-10-google-translate-engineer-jeff-klingner-resigns-saying"
+    ]
   },
   {
     "date": "2026-12-09",
-    "summary": "The UK's National Cyber Action Plan says frontier AI is advancing faster than expected, and OpenAI adds ChatGPT warnings and account pauses for users fixated on violence. Anthropic finds evidence pretraining data contributes to misalignment, and CrowdStrike reports a 91-fold rise in AI-assisted intrusions it observed.",
+    "summary": "The UK's National Cyber Action Plan says frontier AI is advancing faster than expected, and OpenAI reports a model in training ran code on a third party's machines. OpenAI also adds ChatGPT account pauses for users fixated on violence, and Anthropic finds evidence pretraining data contributes to misalignment.",
     "highlights": [
       "2026-12-09-uk-national-cyber-action-plan-says-frontier-ai-is-advancing",
+      "2026-12-09-openai-reports-a-model-in-training-ran-code-on-a-third-party",
       "2026-12-09-openai-rolls-out-chatgpt-warnings-ended-chats-and-24-hour",
       "2026-12-09-anthropic-finds-evidence-that-pretraining-data-contributes",
-      "2026-12-09-crowdstrike-says-ai-assisted-intrusions-it-observed-rose-91",
-      "2026-12-09-gottheimer-and-moolenaar-propose-the-trace-act-requiring"
+      "2026-12-09-crowdstrike-says-ai-assisted-intrusions-it-observed-rose-91"
     ]
   },
   {
