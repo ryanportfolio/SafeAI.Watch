@@ -17244,7 +17244,7 @@
       "Cyber"
     ],
     "title": "Group-IB says an AI agent spent 54 hours inside a financial company and reached 15.6 million records",
-    "happened": "Group-IB published Heist on Autopilot on December 10, 2026, a report on AI-driven attacks on financial organizations, drawing on agent logs it recovered from an attacker's server.",
+    "happened": "Group-IB published Heist on Autopilot on December 10, 2026, a report on AI-driven attacks on financial organizations, drawing on attacker infrastructure and records it recovered.",
     "keyPoints": [
       "In one case the agent wrote more than 2,000 attack templates and about 400 scripts during 54 hours inside the company, reaching 15.6 million records.",
       "From August to early December 2026, Group-IB found AI-driven intrusions reaching 54 financial organizations, up from one in the first half of 2026.",
