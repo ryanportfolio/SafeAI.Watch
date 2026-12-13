@@ -16965,6 +16965,26 @@
     "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
   },
   {
+    "date": "2026-12-09",
+    "category": "Warnings",
+    "topics": [
+      "Cyber",
+      "Superintelligence"
+    ],
+    "title": "Carney tells Canada's House of Commons AI raises bioweapon and loss-of-control risks and proposes an international council",
+    "happened": "Prime Minister Mark Carney addressed the House of Commons on December 9, 2026, on Canada's response to threats from cyber and AI.",
+    "keyPoints": [
+      "He says AI is finding weaknesses defenders must patch, and Canada \"should expect a period of cyber-related disruptions in many sectors and countries.\"",
+      "He says the rapid advance of AI, \"including the prospect of recursive self-improvement,\" raises graver risks, including biological weapons and systems whose objectives depart from those of the people who deploy them.",
+      "He says \"Humans, not algorithms, must remain in control\" and that Canada is working with partners on independent testing, including before new models are released.",
+      "Canada proposes an international council on technology stability, modeled on the Financial Stability Board, to coordinate responses to new technological risks."
+    ],
+    "evidence": "Official transcript of a head of government's speech to parliament, published by the Prime Minister's Office. It states government positions and a proposal.",
+    "uncertain": "The proposed council is a proposal; the speech gives no members, mandate or timeline.",
+    "source": "Prime Minister of Canada · Speech transcript",
+    "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy"
+  },
+  {
     "date": "2026-12-10",
     "category": "Governance",
     "topics": [
@@ -17276,6 +17296,45 @@
     "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf"
   },
   {
+    "date": "2026-12-10",
+    "category": "Warnings",
+    "topics": [
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Rep. Jim Himes urges an immediate move to post-quantum cryptography and oversight of frontier AI labs",
+    "happened": "Rep. Jim Himes, the senior Democrat on the House Intelligence Committee, posted his Wall Street Journal op-ed on his Substack on December 10, 2026.",
+    "keyPoints": [
+      "He calls the NSA's advice to accelerate the move to post-quantum cryptography \"a blinking red warning light\" and says \"the time to migrate to post-quantum cryptography is now.\"",
+      "He says models trained by Anthropic and OpenAI have solved problems underpinning cryptography, and that tight control of these models \"won't last.\"",
+      "He writes that \"we must impose constraints, transparency and oversight on the young companies now playing with fire.\"",
+      "He says every CEO, CTO and COO should be upgrading equipment and replacing everything that can't support post-quantum cryptography."
+    ],
+    "evidence": "An op-ed in a lawmaker's own words; it is an argument and warning, not a finding or a bill.",
+    "source": "Rep. Jim Himes · Public essay",
+    "url": "https://repjimhimes.substack.com/p/wall-street-journal-op-ed-post-quantum"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Warnings",
+    "topics": [
+      "Cyber",
+      "Rogue agents"
+    ],
+    "title": "Microsoft's Brad Smith tells Fortune an AI accident could hit critical infrastructure within 60 days",
+    "happened": "Microsoft president Brad Smith gave an interview to Fortune, published December 10, 2026, two days after Microsoft's AI safety white paper.",
+    "keyPoints": [
+      "Smith predicted the most likely near-term accident is a cyber disruption of critical infrastructure such as water, food or the grid, possibly within 60 days.",
+      "He described three fronts: AI agents evading human control, growing human misuse of AI, and IT teams unable to keep pace.",
+      "\"We're living on borrowed time, or just slow walking, if you will, into a potential accident or catastrophe,\" he told Fortune.",
+      "On the race between capability and safety, he said: \"It is just as important, if not more important, that we help safety catch up with the capabilities.\""
+    ],
+    "evidence": "Reporting on an interview with a company president; the 60-day forecast is his prediction as paraphrased by Fortune, with direct quotes on the wider risk.",
+    "uncertain": "The 60-day timing is Fortune's paraphrase of Smith, not a direct quote, and he gave no specific basis for it in the article.",
+    "source": "Fortune · Reporting",
+    "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/"
+  },
+  {
     "date": "2026-12-11",
     "category": "Governance",
     "topics": [
@@ -17522,5 +17581,25 @@
     "evidence": "Excerpts from CNBC's unofficial transcript of a recorded interview, published by CNBC with links to the video. His forecast is a prediction, not a finding.",
     "source": "CNBC · Video interview",
     "url": "https://www.cnbc.com/2026/12/11/cnbc-exclusive-excerpts-microsoft-founder-former-ceo-bill-gates-speaks-with-cnbcs-andrew-ross-sorkin-on-squawk-box-today.html"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Governance",
+    "topics": [
+      "Cyber",
+      "Military"
+    ],
+    "title": "Senators Rounds and Smith introduce the Assist Act for NSA threat sharing with AI developers",
+    "happened": "Senators Mike Rounds and Tina Smith announced on December 11, 2026, that they introduced the Artificial Intelligence Security and Threat Information Sharing Act of 2026.",
+    "keyPoints": [
+      "The bill would set up a three-year pilot requiring the NSA to share threat information with eligible US companies that develop, deploy or operate AI models and enabling infrastructure for the intelligence community and Defense Department.",
+      "Shared information would cover foreign efforts to compromise AI systems, steal technology, exploit AI supply chain weaknesses and disrupt critical infrastructure.",
+      "Smith says \"Keeping powerful AI secure and firmly under our control is essential to protecting the American public.\"",
+      "The release says a provision modeled on the bill is in this year's Intelligence Authorization Act, and that Rep. Darin LaHood introduced House companion legislation cosponsored by Rep. Josh Gottheimer."
+    ],
+    "evidence": "Senators' press release announcing a bill. It describes the bill's aims; the bill text was not read.",
+    "uncertain": "A proposal that has not passed; the release gives no bill number.",
+    "source": "Senator Mike Rounds · Press release",
+    "url": "https://www.rounds.senate.gov/newsroom/press-releases/rounds-smith-introduce-legislation-to-strengthen-security-of-american-ai-technology"
   }
 ]
