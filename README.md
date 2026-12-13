@@ -23,7 +23,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > - Asked for a realistic nightmare scenario, he said "in the next year, the amount of cyberattacks will be at a heightened level. There'll be something happening every week."
 > - He said breaking into depository systems to erase records is "possible," and that rebuilding such systems with AI tools "may take five years."
-> - He said "no regulation is an untenable position" and a regulator must ensure safeguards in powerful models "you can't take them out," adding "It requires mandatory review."
+> - He said a request like "make me smallpox virus" should be refused and recorded, safeguards should be such that "you can't take them out," and "It requires mandatory review."
 > - He rejected the claim that labs seek regulation to limit competition, saying "You can have a regulatory regime that does not entrench a few people."
 >
 > **Evidence.** Excerpts from CNBC's unofficial transcript of a recorded interview, published by CNBC with links to the video. His forecast is a prediction, not a finding.

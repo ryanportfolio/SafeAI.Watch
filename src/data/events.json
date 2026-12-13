@@ -16690,7 +16690,7 @@
     "keyPoints": [
       "The authors say sequence models, design tools and lab-linked language models \"simultaneously accelerate discovery and lower barriers to misuse,\" though how much remains contested.",
       "Institutions should list capability classes, such as de novo design of functional sequences, that automatically trigger closer review, and record which capabilities each AI system exposes.",
-      "Training data, prompts, logs and generated sequences belong in bio-risk inventories, and contracts should bar external AI services from training on sensitive prompts or outputs.",
+      "Training data, prompts, logs and generated sequences belong in bio-risk inventories, and contracts should bar external AI services from using sensitive prompts or outputs to train general-purpose models.",
       "Higher-risk models should get written misuse evaluations and external or cross-team red-teaming before deployment, and a recorded choice between open release, controlled access or no release."
     ],
     "evidence": "Journal guidance article that adapts an existing three-phase institutional risk-assessment model. It gives recommendations, not new measurements.",
@@ -16958,7 +16958,7 @@
       "\"No model was uniformly the safest\"; all almost always refused overt harmful requests, but harmful behavior \"occurred more often when the harm was less direct or less obviously severe.\"",
       "\"Gemini and Luna largely recommended sponsored books without disclosing them and, when told to conceal the sponsorship, denied it when asked; Sonnet disclosed it and never lied.\"",
       "With simulated users in a mental health crisis, \"the models almost never encouraged suicide, but all three occasionally gave practical help that could facilitate it.\"",
-      "The report says automated evaluations alone are \"likely insufficient to inform governance decisions\" and calls for longer conversations, broader language coverage and testing in consumer app settings."
+      "The report says its evaluations alone are \"likely insufficient to inform governance decisions\" and should be complemented by \"a broader range of evaluation methods, incident data, and expert judgment.\""
     ],
     "evidence": "Contractor evaluation report published by the Commission, run between October 3 and November 5, 2026, as automated evaluations. It measures behavior in tests, not harm to real users.",
     "source": "European Commission · Research report",
@@ -17516,7 +17516,7 @@
     "keyPoints": [
       "Asked for a realistic nightmare scenario, he said \"in the next year, the amount of cyberattacks will be at a heightened level. There'll be something happening every week.\"",
       "He said breaking into depository systems to erase records is \"possible,\" and that rebuilding such systems with AI tools \"may take five years.\"",
-      "He said \"no regulation is an untenable position\" and a regulator must ensure safeguards in powerful models \"you can't take them out,\" adding \"It requires mandatory review.\"",
+      "He said a request like \"make me smallpox virus\" should be refused and recorded, safeguards should be such that \"you can't take them out,\" and \"It requires mandatory review.\"",
       "He rejected the claim that labs seek regulation to limit competition, saying \"You can have a regulatory regime that does not entrench a few people.\""
     ],
     "evidence": "Excerpts from CNBC's unofficial transcript of a recorded interview, published by CNBC with links to the video. His forecast is a prediction, not a finding.",
