@@ -21,12 +21,12 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > **Key points.**
 >
-> - The bill would set up a three-year pilot requiring the NSA to share threat information with eligible US companies that develop, deploy or operate AI models and enabling infrastructure for the intelligence community and Defense Department.
+> - The bill would set up a three-year NSA pilot program on securely sharing threat information with eligible US companies that build or run AI models or enabling infrastructure for intelligence or defense agencies.
 > - Shared information would cover foreign efforts to compromise AI systems, steal technology, exploit AI supply chain weaknesses and disrupt critical infrastructure.
 > - Smith says "Keeping powerful AI secure and firmly under our control is essential to protecting the American public."
 > - The release says a provision modeled on the bill is in this year's Intelligence Authorization Act, and that Rep. Darin LaHood introduced House companion legislation cosponsored by Rep. Josh Gottheimer.
 >
-> **Evidence.** Senators' press release announcing a bill. It describes the bill's aims; the bill text was not read.
+> **Evidence.** Senators' press release announcing a bill. The bill text it links sets up a pilot to assess such sharing, with exchanges left to the NSA director's discretion.
 >
 > **Uncertain.** A proposal that has not passed; the release gives no bill number.
 >
