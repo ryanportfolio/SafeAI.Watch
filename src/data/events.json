@@ -17441,7 +17441,7 @@
     "keyPoints": [
       "Of 33 chat and reasoning models under 124B parameters, 15 scored above the expert baselines on both tests; the best, Google's Gemma 4 31B, scored 1.7x the expert average on HPCT-v2 and 2.1x on VCT.",
       "The best open-weight models that fit one consumer GPU trail closed-weight models by about 8 to 12 months; a Gemma 4 31B answer cost less than 1¢, against 82¢ from Claude Opus 5.",
-      "Open-weight models almost never refused pathogen-knowledge questions; two public safeguard-stripped copies kept expert-level scores while refusing 0.8% and 0.0% of dangerous prompts.",
+      "Open-weight models almost never refused pathogen-knowledge questions; two public safeguard-stripped copies kept expert-level scores while refusing 0.8% and 0.0% of BioTIER's catastrophe-avoidance prompts.",
       "SecureBio says \"Model release policies for open-weight models should consider what the model can do once its safeguards are stripped,\" and calls for safeguards that survive modification."
     ],
     "evidence": "An evaluator's benchmark study of publicly released models on written knowledge tests and a refusal benchmark. It measures answers to questions, not hands-on lab ability.",
