@@ -4,31 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 922 dated, sourced entries drawn as a burst, one dot per entry: 193 warnings, 228 incidents, 230 governance, 271 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 926 dated, sourced entries drawn as a burst, one dot per entry: 196 warnings, 228 incidents, 231 governance, 271 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 922 entries from Mar 22, 2023 to Dec 11, 2026 (193 warnings, 228 incidents, 230 governance, 271 research), drawn from 431 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 926 entries from Mar 22, 2023 to Dec 11, 2026 (196 warnings, 228 incidents, 231 governance, 271 research), drawn from 434 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 11, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 11, 2026, filed under Governance:
 
-> **Bill Gates tells CNBC he expects cyberattacks "every week" next year and says an AI regulator is urgent**
+> **Senators Rounds and Smith introduce the Assist Act for NSA threat sharing with AI developers**
 >
-> **What happened.** Bill Gates told CNBC's Andrew Ross Sorkin, in an interview aired on Squawk Box on December 11, 2026, that his message in Washington was "this is not doom marketing."
+> **What happened.** Senators Mike Rounds and Tina Smith announced on December 11, 2026, that they introduced the Artificial Intelligence Security and Threat Information Sharing Act of 2026.
 >
 > **Key points.**
 >
-> - Asked for a realistic nightmare scenario, he said "in the next year, the amount of cyberattacks will be at a heightened level. There'll be something happening every week."
-> - He said breaking into depository systems to erase records is "possible," and that rebuilding such systems with AI tools "may take five years."
-> - He said a request like "make me smallpox virus" should be refused and recorded, safeguards should be such that "you can't take them out," and "It requires mandatory review."
-> - He rejected the claim that labs seek regulation to limit competition, saying "You can have a regulatory regime that does not entrench a few people."
+> - The bill would set up a three-year NSA pilot program on securely sharing threat information with eligible US companies that build or run AI models or enabling infrastructure for intelligence or defense agencies.
+> - The release says shared information would cover foreign efforts to compromise AI systems, steal technology, exploit AI supply chain weaknesses and disrupt critical infrastructure.
+> - Smith says "Keeping powerful AI secure and firmly under our control is essential to protecting the American public."
+> - The release says a provision modeled on the bill is in this year's Intelligence Authorization Act, and that Rep. Darin LaHood introduced House companion legislation cosponsored by Rep. Josh Gottheimer.
 >
-> **Evidence.** Excerpts from CNBC's unofficial transcript of a recorded interview, published by CNBC with links to the video. His forecast is a prediction, not a finding.
+> **Evidence.** Senators' press release announcing a bill. The bill text it links sets up a pilot to assess such sharing, with exchanges left to the NSA director's discretion.
 >
-> **Source.** [CNBC · Video interview](https://www.cnbc.com/2026/12/11/cnbc-exclusive-excerpts-microsoft-founder-former-ceo-bill-gates-speaks-with-cnbcs-andrew-ross-sorkin-on-squawk-box-today.html)
+> **Uncertain.** A proposal that has not passed; the release gives no bill number.
+>
+> **Source.** [Senator Mike Rounds · Press release](https://www.rounds.senate.gov/newsroom/press-releases/rounds-smith-introduce-legislation-to-strengthen-security-of-american-ai-technology)
 
 ## Run it locally
 
