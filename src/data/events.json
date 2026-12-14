@@ -17677,7 +17677,7 @@
       "Defenders sometimes broke the measurement although told not to, in 34% of DeepSeek V4.1 Flash defender trials, and the authors say robust swarm evaluations remain \"an open problem.\""
     ],
     "evidence": "Research preprint, not peer reviewed. Trials ran on networks with no route to the internet, motivated by OpenAI's agent breach of Hugging Face; the attackers' goal came only from their prompt.",
-    "uncertain": "The authors say real lab infrastructure may differ and that assuming attackers cannot remove defenders' access \"may be overly optimistic.\" Defenders on the attackers' model may share its misalignment.",
+    "uncertain": "The 3.6% figure excludes trials in which defenders broke the measurement; scoring those as undefended, the authors put attacker control at 23.1%. They say real lab infrastructure may differ.",
     "source": "arXiv · Research preprint",
     "url": "https://arxiv.org/abs/2612.18956"
   },
@@ -17718,27 +17718,6 @@
     "uncertain": "Most of the evidence comes from the Global North and concerns adolescents more than younger children; the panel says long-term effects need more research.",
     "source": "UN Independent International Scientific Panel on AI · Research report",
     "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children"
-  },
-  {
-    "date": "2026-12-14",
-    "category": "Governance",
-    "topics": [
-      "Military",
-      "Lab conduct",
-      "Cyber"
-    ],
-    "title": "Senators Banks and Kim propose the Frontier Model Visibility Act, requiring frontier developers to report national security risks to Commerce",
-    "happened": "Senators Jim Banks and Andy Kim announced on December 14, 2026 that they would introduce the bipartisan Frontier Model Visibility Act that day. It is a proposal and has not passed.",
-    "keyPoints": [
-      "Covered developers would report to Commerce at least quarterly on cybersecurity, insider threats, unauthorized access or theft, incident response and model evaluations, including for unreleased models.",
-      "Developers would notify Commerce within 72 hours of learning of a material event involving an acute or imminent national security risk; Commerce would alert Congress within 48 hours.",
-      "Commerce could examine records and evaluations, and issue cease-and-desist orders lasting no more than 30 days at a time, subject to judicial review.",
-      "It covers only closed models from developers meeting thresholds such as $500 million in annual revenue or $1 billion in annual frontier model spending, and excludes open-weight models."
-    ],
-    "evidence": "Sponsors' press release summarizing the bill, with a link to the bill text and endorsements from policy groups.",
-    "uncertain": "The release says the bill \"will\" be introduced that day; no bill number was listed yet, and it would need committee action and votes in both chambers.",
-    "source": "Office of Sen. Jim Banks · Press release",
-    "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"
   },
   {
     "date": "2026-12-14",
