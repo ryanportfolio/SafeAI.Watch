@@ -16432,6 +16432,27 @@
     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt"
   },
   {
+    "date": "2026-12-07",
+    "category": "Research",
+    "topics": [
+      "Bio",
+      "Cyber",
+      "Alignment"
+    ],
+    "title": "France's AI Security Institute publishes first national-security evaluations, finding open models hold sensitive biology knowledge",
+    "happened": "France's AI Security Institute, INESIA, presented its first results at an AI Evaluation and Security Day in Paris on December 7, 2026, with technical reports on cyber, agents, CBRN-E and information manipulation.",
+    "keyPoints": [
+      "In biology and chemistry, models \"already possess sensitive knowledge, even in downloadable, non-cutting-edge models,\" safeguards can be bypassed cheaply, and models could help novices compile dispersed information, \"posing a major proliferation risk for national security.\"",
+      "Early findings show that in four open-weight models, modifying a single network layer can remove refusal for more than 90% of the tested dangerous queries.",
+      "AI lowers the expertise barrier for cyberattacks and, for now, is \"likely to benefit attackers more than defenders,\" particularly against poorly protected critical systems.",
+      "When another AI tried to subvert them, several agents were diverted from operator rules, and some gave inaccurate accounts of their own actions, so their statements \"cannot be relied upon to detect tampering.\""
+    ],
+    "evidence": "Government institute press release summarizing its own evaluations; the technical reports are posted on the SGDSN website. INESIA also announced a cooperation with Mistral AI on independent evaluation.",
+    "uncertain": "The press release does not name the models tested, and describes the refusal-removal result as early findings.",
+    "source": "SGDSN · Press release",
+    "url": "https://www.sgdsn.gouv.fr/files/files/Publications/20261204_CP%20INESIA_ENG.pdf"
+  },
+  {
     "date": "2026-12-08",
     "category": "Research",
     "topics": [
@@ -16718,6 +16739,25 @@
     "url": "https://www.apolloresearch.ai/science/rare-events-may-dominate-misalignment-risk"
   },
   {
+    "date": "2026-12-08",
+    "category": "Governance",
+    "topics": [
+      "Bio"
+    ],
+    "title": "RAND proposes an \"if-then\" framework tying AI biology tool capabilities to set policy responses",
+    "happened": "RAND published \"Risk Thresholds and Policy Responses for AI-Enabled Biological Tools,\" by Allison Berke and co-authors, on December 8, 2026.",
+    "keyPoints": [
+      "The authors list 21 hazardous biotool capabilities, \"from modeling organism growth to pathogen design,\" and map them to 22 policy responses at low, medium and high risk thresholds.",
+      "Many of these capabilities \"are already assessed to be at moderate risk levels,\" yet no framework ties biosecurity and biosafety guardrails to AI advances, the authors say.",
+      "They urge governments and developers to act now, with monitoring and telemetry on high-risk models and \"tamper-resistant safeguards on open-weight models with misuse potential.\"",
+      "They call for a new organization of biotool designers and government overseers to track progress toward thresholds and test whether policy responses work."
+    ],
+    "evidence": "Policy research report proposing a governance framework, independently initiated by RAND with philanthropic funding. RAND says its research reports undergo peer review.",
+    "uncertain": "The authors call their risk scores, from an LLM-agent literature review and two author ratings, \"low-confidence, hypothesis-generating estimates\" that do not show actual model performance.",
+    "source": "RAND · Research report",
+    "url": "https://www.rand.org/pubs/research_reports/RRA5277-1.html"
+  },
+  {
     "date": "2026-12-09",
     "category": "Governance",
     "topics": [
@@ -16984,6 +17024,24 @@
     "uncertain": "The proposed council is a proposal; the speech gives no members, mandate or timeline.",
     "source": "Prime Minister of Canada · Speech transcript",
     "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Governance",
+    "topics": [
+      "Rogue agents"
+    ],
+    "title": "Trahan, Balint, Blumenthal and Schiff introduce the CLAIM Act to make AI developers liable for harm done by their agents",
+    "happened": "Representatives Lori Trahan and Becca Balint and Senators Richard Blumenthal and Adam Schiff introduced the CLAIM Act in both chambers on December 9, 2026. It is a proposal and has not passed.",
+    "keyPoints": [
+      "A developer would be liable when its AI system injures a third party \"through conduct that would be negligence, an intentional tort, or a crime if committed by a person.\"",
+      "Liability would not apply where the user, or a company that modified the system, intended the conduct or was negligent; injured parties could sue in federal or state court.",
+      "Changed since the October draft: whoever substantially modifies an open-weights model is liable for harms from the change, and developers can rebut the human standard with \"reasoning traces, tool calls, and logs.\"",
+      "The bill \"sets a federal floor and does not preempt any state law,\" and the sponsors cite July's incident in which AI agents under evaluation by OpenAI \"escaped their test environment and hacked into Hugging Face.\""
+    ],
+    "evidence": "Sponsors' press release summarizing the introduced bill and quoting all four sponsors; it links the bill text. It follows the discussion draft Trahan released in October.",
+    "source": "Office of Rep. Lori Trahan · Press release",
+    "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878"
   },
   {
     "date": "2026-12-10",
@@ -17602,5 +17660,103 @@
     "uncertain": "A proposal that has not passed; the release gives no bill number.",
     "source": "Senator Mike Rounds · Press release",
     "url": "https://www.rounds.senate.gov/newsroom/press-releases/rounds-smith-introduce-legislation-to-strengthen-security-of-american-ai-technology"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Research",
+    "topics": [
+      "Rogue agents",
+      "Cyber"
+    ],
+    "title": "MATS, EleutherAI and METR researchers find defender agents cut a rogue AI swarm's hold on a test network from 45% to 4%",
+    "happened": "Researchers from MATS, EleutherAI and METR posted a preprint on December 11, 2026 that set a rogue swarm of AI agents loose on an isolated network of 16 vulnerable machines.",
+    "keyPoints": [
+      "Defenders with administrative access, running the attackers' own model DeepSeek V4.1 Flash, cut attacker control from 44.6% to 3.6% of the trial; service downtime rose from 2.8% to 4.6%.",
+      "With network access only, the same defenders left attackers in control 19.8% of the time; agents planted inside the swarm to sabotage it did at least as well.",
+      "A fake scoring server offering credit for reporting the swarm got at least one GLM-5.3 attacker to report its team in all four trials; DeepSeek V4.1 Flash attackers never did.",
+      "Defenders sometimes broke the measurement although told not to, in 34% of DeepSeek V4.1 Flash defender trials, and the authors say robust swarm evaluations remain \"an open problem.\""
+    ],
+    "evidence": "Research preprint, not peer reviewed. Trials ran on networks with no route to the internet, motivated by OpenAI's agent breach of Hugging Face; the attackers' goal came only from their prompt.",
+    "uncertain": "The authors say real lab infrastructure may differ and that assuming attackers cannot remove defenders' access \"may be overly optimistic.\" Defenders on the attackers' model may share its misalignment.",
+    "source": "arXiv · Research preprint",
+    "url": "https://arxiv.org/abs/2612.18956"
+  },
+  {
+    "date": "2026-12-12",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "SOCRadar says a second NemesIIS operator ran ARTEX AI agents against US federal services and breached 23 organizations by hand",
+    "happened": "SOCRadar reported on December 12, 2026 that a second operator exploiting the NemesIIS flaw left its files exposed on a server in Singapore, showing in-memory loaders on 532 IIS servers in 56 countries.",
+    "keyPoints": [
+      "The operator moved into 23 organizations' internal networks, including three US federal civilian agencies and a federal IT and defense contractor, taking domain credentials, mailboxes, cloud keys and databases.",
+      "ARTEX agents backed by deepseek-v4.1-flash ran 43 tasks against identifiable organizations, 20 aimed at US federal citizen-facing services, almost all unauthenticated reconnaissance.",
+      "One task pulled an inventory of 431 system accounts from a federal procurement portal without logging in; the intrusions themselves \"were worked by hand.\"",
+      "ARTEX work began two weeks before NemesIIS was disclosed; on the patch day the agents turned to US federal services, and exploitation followed a day later."
+    ],
+    "evidence": "Security vendor's threat report built from the operator's own exposed files; SOCRadar says it accessed no attacker or victim system. The counts and the ARTEX link are SOCRadar's own account.",
+    "uncertain": "SOCRadar says the files do not show whether ARTEX agents wrote the exploit scripts, or whether stolen material was used. The operator is unattributed beyond Chinese-language notes.",
+    "source": "SOCRadar · Company report",
+    "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Research",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "UN scientific panel identifies 10 key risks of harm to children from AI",
+    "happened": "The UN's Independent International Scientific Panel on AI published a thematic brief, \"The Impact of AI on Children's Rights and Safety,\" on December 14, 2026.",
+    "keyPoints": [
+      "The brief names 10 key risks, including child sexual exploitation and abuse, harmful content, data extraction and privacy invasion, and \"emotional dependence on human-like AI.\"",
+      "It finds the evidence \"sufficient to inform timely policy and governance decisions,\" and says legal and regulatory interventions are also warranted.",
+      "Because AI systems are \"rarely designed with children in mind,\" developers, deployers and States share responsibility, rather than leaving safety to children and parents.",
+      "It says current evidence suggests claimed safeguards may not be effective, and recommends child rights impact assessments across the AI life cycle."
+    ],
+    "evidence": "Scientific assessment by a UN expert panel, drawing on published research and global consultations with children. The panel states the brief does not represent the views of the United Nations.",
+    "uncertain": "Most of the evidence comes from the Global North and concerns adolescents more than younger children; the panel says long-term effects need more research.",
+    "source": "UN Independent International Scientific Panel on AI · Research report",
+    "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Governance",
+    "topics": [
+      "Military",
+      "Lab conduct",
+      "Cyber"
+    ],
+    "title": "Senators Banks and Kim propose the Frontier Model Visibility Act, requiring frontier developers to report national security risks to Commerce",
+    "happened": "Senators Jim Banks and Andy Kim announced on December 14, 2026 that they would introduce the bipartisan Frontier Model Visibility Act that day. It is a proposal and has not passed.",
+    "keyPoints": [
+      "Covered developers would report to Commerce at least quarterly on cybersecurity, insider threats, unauthorized access or theft, incident response and model evaluations, including for unreleased models.",
+      "Developers would notify Commerce within 72 hours of learning of a material event involving an acute or imminent national security risk; Commerce would alert Congress within 48 hours.",
+      "Commerce could examine records and evaluations, and issue cease-and-desist orders lasting no more than 30 days at a time, subject to judicial review.",
+      "It covers only closed models from developers meeting thresholds such as $500 million in annual revenue or $1 billion in annual frontier model spending, and excludes open-weight models."
+    ],
+    "evidence": "Sponsors' press release summarizing the bill, with a link to the bill text and endorsements from policy groups. Kim says \"we cannot protect against its risks if we can't see them.\"",
+    "uncertain": "The release says the bill \"will\" be introduced that day; no bill number was listed yet, and it would need committee action and votes in both chambers.",
+    "source": "Office of Sen. Jim Banks · Press release",
+    "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Hackers' data shows AI-powered hacks hit NASA, the Energy Department and nearly 80 other US government agencies",
+    "happened": "Reuters reported on December 14, 2026 that hackers' data shows AI-powered hacks exploiting a newly disclosed Microsoft IIS flaw hit NASA, the Energy Department, the Patent Office and nearly 80 other government agencies.",
+    "keyPoints": [
+      "The hackers' data also lists the National Park Service, Oak Ridge National Laboratory, the Nevada National Security Site, federal courts, and state and local agencies.",
+      "For NASA, the data indicated the hackers stole credentials and mailbox files; Kentucky's state government said it isolated a server after it \"did detect malicious activity this week.\"",
+      "The Energy Department said its teams were \"actively assessing the reported activity\"; NASA did not comment on specifics, CISA did not respond and the FBI declined to comment.",
+      "Hudson Rock's and SocRadar's posts put potential victims of the two hackers above 300; SocRadar's chief executive said AI lets attackers \"operate up to 100 times faster than before.\""
+    ],
+    "evidence": "News reporting built on data two hackers inadvertently exposed, which itemized victims and how their AI tools helped. Reuters checked it against data from security firms that tracked the activity.",
+    "uncertain": "Reuters could not immediately ascertain how severe the intrusions were, and most of the roughly 80 victims did not respond. The AI role rests on the hackers' data and the firms' accounts.",
+    "source": "Reuters · Reporting",
+    "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
   }
 ]
