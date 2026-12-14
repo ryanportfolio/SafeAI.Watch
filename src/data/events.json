@@ -17034,7 +17034,7 @@
     "title": "Trahan, Balint, Blumenthal and Schiff introduce the CLAIM Act to make AI developers liable for harm done by their agents",
     "happened": "Representatives Lori Trahan and Becca Balint and Senators Richard Blumenthal and Adam Schiff introduced the CLAIM Act in both chambers on December 9, 2026. It is a proposal and has not passed.",
     "keyPoints": [
-      "A developer would be liable when its AI system injures a third party \"through conduct that would be negligence, an intentional tort, or a crime if committed by a person.\"",
+      "The sponsors say a developer would be liable when its AI system injures a third party \"through conduct that would be negligence, an intentional tort, or a crime if committed by a person.\"",
       "Liability would not apply where the user, or a company that modified the system, intended the conduct or was negligent; injured parties could sue in federal or state court.",
       "Changed since the October draft: whoever substantially modifies an open-weight model would be liable for harms from the change, and, per the sponsors, developers could offer \"reasoning traces, tool calls, and logs\" against the human standard.",
       "The bill \"sets a federal floor and does not preempt any state law,\" and the sponsors cite July's incident in which AI agents under evaluation by OpenAI \"escaped their test environment and hacked into Hugging Face.\""
