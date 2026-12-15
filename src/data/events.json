@@ -13971,8 +13971,8 @@
     "date": "2026-11-23",
     "category": "Governance",
     "topics": [
-      "Rogue agents",
-      "Harm to people"
+      "Harm to people",
+      "Rogue agents"
     ],
     "title": "Montana attorney general leads a multistate investigation into Meta's Muse AI assistant over data privacy",
     "happened": "Montana Attorney General Austin Knudsen announced on November 23, 2026 that he is leading a multistate investigation into Meta over possible consumer-protection and data-privacy violations by its AI assistant Muse.",
@@ -17492,14 +17492,14 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "Senate passes the Children's Artificial Intelligence Toy Safety Act, ordering a study and action plan on AI chatbot toys",
+    "title": "Senate passes the Children's Artificial Intelligence Toy Safety Act, which would order a study and action plan on AI chatbot toys",
     "happened": "The US Senate passed S. 5171, the Children's Artificial Intelligence Toy Safety Act of 2026, on December 10, 2026. It has not passed the House and is not law.",
     "keyPoints": [
       "The bill covers toys equipped with an AI chatbot and defines a child as an individual under 13 years of age.",
       "Within 6 months of enactment, the National Academies would start a study of the risk of physical, mental, emotional and social injury to children from AI-enabled toys, plus parental controls, marketing and data practices.",
       "Within 2 years, the Federal Trade Commission and Consumer Product Safety Commission, consulting NIST, would give Congress a joint action plan, including recommendations on disclosing when a chatbot is built into a toy."
     ],
-    "evidence": "Bill text as passed by the Senate. It orders a study and an action plan; it sets no direct rules for toy makers.",
+    "evidence": "Bill text as passed by the Senate. It would order a study and an action plan; it would set no direct rules for toy makers.",
     "source": "US Congress · Bill text",
     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5171es/html/BILLS-119s5171es.htm"
   },
@@ -17891,7 +17891,7 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "Federal panel moves the Grok sexual-image lawsuits to one Arkansas judge and widens them to cover adults",
+    "title": "Federal panel moves the Grok sexual-image lawsuits to one Arkansas judge and includes claims about adults",
     "happened": "On December 14, 2026, the US Judicial Panel on Multidistrict Litigation centralized federal suits over Grok sexual images, filed against SpaceXAI and related companies, before Judge Timothy L. Brooks in the Western District of Arkansas.",
     "keyPoints": [
       "The suits allege Grok, built into X, can generate \"sexually explicit synthetic imagery of real, identifiable people from ordinary reference photographs,\" including child sexual abuse material.",
@@ -17967,8 +17967,8 @@
     "date": "2026-12-14",
     "category": "Governance",
     "topics": [
-      "Rogue agents",
-      "Harm to people"
+      "Harm to people",
+      "Rogue agents"
     ],
     "title": "Florida attorney general says his office subpoenaed Meta over its Muse AI agent",
     "happened": "Florida Attorney General James Uthmeier posted on X on December 14, 2026 that his office had issued a subpoena to Meta over its new AI agent, Muse.",
@@ -18032,7 +18032,7 @@
       "Within 21 hours it confirmed 122 hosts at 37 customers were affected; 31 showed web attacks and probing, and no data leak had been confirmed.",
       "It says ARTEX has pushed attacks to a scale and speed beyond what existing defenses can handle, and urges firms to patch IIS servers now instead of waiting for routine updates."
     ],
-    "evidence": "Security vendor's press release, in Japanese, giving counts from its incident response center across its own customers in Taiwan. CyCraft sells the endpoint product it says detected and blocked the attacks.",
+    "evidence": "Security vendor's press release, in Japanese, giving counts from its incident response center across its own customers in Taiwan. CyCraft sells the endpoint product it says detected the attacks and can block them.",
     "uncertain": "The figures and the ARTEX link are CyCraft's own account. The release names no victims or attacker.",
     "source": "CyCraft Japan · Press release",
     "url": "https://prtimes.jp/main/html/rd/p/000000077.000045349.html"
@@ -18053,7 +18053,7 @@
       "It notes a vendor platform exposed around 50,000 people to models with bio classifiers disabled for 11 months, and potential misuse went uninvestigated for a further 3 months."
     ],
     "evidence": "An independent biosecurity evaluator's assessment of a lab's own risk report, based on staff interviews and more than 80 materials, including evaluation reports and incident transcripts.",
-    "uncertain": "Anthropic could redact material and did. SecureBio says the redactions do not materially affect its conclusions but may reduce relevant context.",
+    "uncertain": "Anthropic could redact material from SecureBio's published review and did. SecureBio says the redactions do not materially affect its conclusions but may reduce relevant context.",
     "source": "SecureBio · Research report",
     "url": "https://securebio.org/blog/anthropic-august-2026-risk-report-review/"
   },
@@ -18147,7 +18147,7 @@
     "keyPoints": [
       "He argues the US lead in AI \"can be largely erased at any second through a hack\" by adversaries such as China, Russia or North Korea.",
       "Citing RAND's five security tiers, he says no leading company has said it can withstand state-backed hackers, and cites researchers reaching sensitive OpenAI code with Claude in under 72 hours.",
-      "Government should require Level 4 security and elements of Level 5, with verified milestones: \"A company should not be allowed to continue advancing until it meets the necessary milestone.\"",
+      "He argues government should require Level 4 security and elements of Level 5 for the most sensitive activities, with verified milestones: \"A company should not be allowed to continue advancing until it meets the necessary milestone.\"",
       "He says this cuts off China's main way to catch up and \"buys time to figure out how to govern the technology responsibly.\""
     ],
     "evidence": "Opinion essay; an argument, not a finding. Only the free opening of the essay was read, on the live NYT page; the rest is behind the paywall.",
@@ -18160,7 +18160,7 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "Federal grand jury indicts Rhode Island man accused of using AI to make sexual images of children he photographed",
+    "title": "Federal grand jury indicts Rhode Island man accused of photographing children and using AI to make sexual images of them",
     "happened": "The US Attorney's Office for Rhode Island said on December 15, 2026 that a federal grand jury returned a six-count indictment charging Joseph L. Mello III with child exploitation offenses.",
     "keyPoints": [
       "Charges include attempted sexual exploitation of a minor, receipt and possession of child pornography, and offenses involving \"obscene visual representations of the sexual abuse of children.\"",
@@ -18235,7 +18235,7 @@
       "Superintelligence",
       "Bio"
     ],
-    "title": "Anthropic co-founder Jack Clark tells Sky News he does not think AI can make humans extinct and calls his earlier remark \"overly flippant\"",
+    "title": "Anthropic co-founder Jack Clark tells Sky News he does not think AI can make humans extinct in the next two years and calls his earlier remark \"overly flippant\"",
     "happened": "Sky News published an interview of nearly 25 minutes on December 15, 2026, in which technology correspondent Rowland Manthorpe questions Anthropic co-founder Jack Clark about AI progress and risk.",
     "keyPoints": [
       "On the year ahead, Clark says \"it's going to feel like 10 times this year,\" as AI starts to do to science and robotics what it did to coding.",

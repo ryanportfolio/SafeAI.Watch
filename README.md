@@ -15,7 +15,7 @@ The record holds 960 entries from Mar 22, 2023 to Dec 15, 2026 (202 warnings, 23
 
 Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 15, 2026, filed under Warnings:
 
-> **Anthropic co-founder Jack Clark tells Sky News he does not think AI can make humans extinct and calls his earlier remark "overly flippant"**
+> **Anthropic co-founder Jack Clark tells Sky News he does not think AI can make humans extinct in the next two years and calls his earlier remark "overly flippant"**
 >
 > **What happened.** Sky News published an interview of nearly 25 minutes on December 15, 2026, in which technology correspondent Rowland Manthorpe questions Anthropic co-founder Jack Clark about AI progress and risk.
 >
