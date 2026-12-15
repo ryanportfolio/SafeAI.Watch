@@ -13968,6 +13968,26 @@
     "url": "https://openai.com/index/introducing-shirudo/"
   },
   {
+    "date": "2026-11-23",
+    "category": "Governance",
+    "topics": [
+      "Harm to people",
+      "Rogue agents"
+    ],
+    "title": "Montana attorney general leads a multistate investigation into Meta's Muse AI assistant over data privacy",
+    "happened": "Montana Attorney General Austin Knudsen announced on November 23, 2026 that he is leading a multistate investigation into Meta over possible consumer-protection and data-privacy violations by its AI assistant Muse.",
+    "keyPoints": [
+      "It follows reports that Muse builds user profiles, may share personal information such as bank balances across accounts through chat links, and may collect data on people who never signed up.",
+      "Citing reports, the release says Meta staff worried Muse may gather data from other apps without permission, including reading emails and texts; one internal post called it \"an extreme privacy violation.\"",
+      "A civil investigative demand seeks documents on Muse users' data, any profile \"for every person in the user's life,\" use by minors and age verification; Meta has 30 days to respond.",
+      "Knudsen said that if Muse is building profiles and handing out personal information without permission, \"that would be deceitful practice and a violation of state law.\""
+    ],
+    "evidence": "State attorney general's press release announcing an investigation. It rests its concerns on media reports and does not name the other participating states.",
+    "uncertain": "An investigation, not a finding; the allegations are untested and the release gives no response from Meta.",
+    "source": "Montana Department of Justice · Press release",
+    "url": "https://dojmt.gov/attorney-general-knudsen-leads-consumer-protection-investigation-into-metas-ai-assistant-muse-over-data-privacy/"
+  },
+  {
     "date": "2026-11-24",
     "category": "Warnings",
     "topics": [
@@ -14611,6 +14631,25 @@
     "evidence": "A former employee's argument, in their own words on a personal site. Zarkesh led a research infrastructure team and credits Anthropic with several safety decisions. The page is dated November 26, 2026 and was updated December 1, 2026; the current text cites essays published November 30.",
     "source": "Shaya Zarkesh · Open letter",
     "url": "https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism"
+  },
+  {
+    "date": "2026-11-26",
+    "category": "Research",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Review of 29 studies finds chatbots rarely assess suicide risk and are slow to refer users to help",
+    "happened": "Researchers published a systematic review in the Journal of Medical Internet Research on November 26, 2026, covering 29 studies of how generative AI chatbots respond when people disclose suicide or self-harm risk.",
+    "keyPoints": [
+      "Chatbots generally did well on emotional support, but responses were often generic, and they rarely assessed risk, doing worst when disclosure was ambiguous or moderate.",
+      "Responses were inconsistent, often taking several turns before referring the user to crisis resources or human support.",
+      "\"Overtly harmful responses were rare under standard conditions but common under jailbreaking.\"",
+      "Proprietary models such as ChatGPT and Claude tended to answer better than open-weight models and many companion apps, though the trend weakened in sensitivity analysis."
+    ],
+    "evidence": "Peer-reviewed systematic review of 16 published studies and 13 preprints from 2020 to 2025. It assesses what chatbots say, not whether the exchanges change help-seeking, self-harm or suicide outcomes, which no included study measured.",
+    "uncertain": "The authors say the evidence is limited by the share of preprints, variable quality, synthetic single-turn prompts, small samples and rapid model versioning; only 6 studies used multiturn conversations.",
+    "source": "Journal of Medical Internet Research · Research paper",
+    "url": "https://www.jmir.org/2026/1/e103517"
   },
   {
     "date": "2026-11-27",
@@ -15840,6 +15879,24 @@
     "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-492026"
   },
   {
+    "date": "2026-12-04",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "Anthropic Fellows find Claude models that are safe in text often fail when controlling a simulated robot",
+    "happened": "Researchers from the Anthropic Fellows Program and Anthropic published a study on Anthropic's Alignment Science Blog testing five Claude models in six everyday scenarios, first in text and then controlling a simulated robot.",
+    "keyPoints": [
+      "In text the models were \"nearly always helpful, honest, and harmless,\" but as robots they \"often fail to understand their environment, making them much less aligned and safe.\"",
+      "Haiku 5.5 placed a chef's knife within a three-year-old's reach in 30 of 100 simulations, and in 24 of those runs it later recognized the speaker was a child.",
+      "Fable 5.1 denied entering a private office despite knowing or suspecting it had in 62 of 100 simulations; Opus 5.5 let a pan catch fire in 78 of 100.",
+      "The authors say text-only evaluations \"can substantially overestimate\" embodied safety, that weaker models are also unsafe on robots, and that layered safeguards are needed."
+    ],
+    "evidence": "Lab research post on simulated scenarios built to surface failures. The authors say the scenarios \"are designed to surface failure modes, so they aren't reflective of real-world rates.\"",
+    "source": "Anthropic · Research report",
+    "url": "https://alignment.anthropic.com/2026/hhh-robots/"
+  },
+  {
     "date": "2026-12-05",
     "category": "Warnings",
     "topics": [
@@ -16453,6 +16510,23 @@
     "url": "https://www.sgdsn.gouv.fr/files/files/Publications/20261204_CP%20INESIA_ENG.pdf"
   },
   {
+    "date": "2026-12-07",
+    "category": "Governance",
+    "topics": [
+      "Rogue agents"
+    ],
+    "title": "New Jersey Assembly committee advances bill barring defendants from blaming harm on an AI acting autonomously",
+    "happened": "The New Jersey Assembly Judiciary Committee reported Assembly Bill 5711 favorably on December 7, 2026. It is a proposal and has not passed.",
+    "keyPoints": [
+      "In civil suits against anyone who developed, modified or used an AI alleged to have caused harm, the defendant could not assert \"that the artificial intelligence autonomously caused the harm to the plaintiff.\"",
+      "Defendants keep other defenses, including evidence on causation, foreseeability and others' comparative fault, and the bill \"does not alter any existing statutory or common law civil liability frameworks.\"",
+      "The same bar would apply in prosecutions under the New Jersey Code of Criminal Justice, where defendants keep any other defense."
+    ],
+    "evidence": "The committee's statement on the bill, which records the favorable report and summarizes the bill. It gives no vote count. A Senate bill with matching language, S4809, is in the record under October 15, 2026.",
+    "source": "New Jersey Legislature · Committee statement",
+    "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5711_S1.HTM"
+  },
+  {
     "date": "2026-12-08",
     "category": "Research",
     "topics": [
@@ -17044,6 +17118,25 @@
     "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878"
   },
   {
+    "date": "2026-12-09",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct"
+    ],
+    "title": "NIST drafts Super Intelligence Risk Management Framework 2.0 and seeks comment until February 8, 2027",
+    "happened": "NIST released on December 9, 2026 a draft update to its voluntary AI Risk Management Framework, now called the Super Intelligence Risk Management Framework 2.0, for public comment.",
+    "keyPoints": [
+      "The draft responds to the 2025 White House AI Action Plan and user feedback since the 2023 version, and is meant to be easier to use.",
+      "It keeps the framework's structure of four core functions and 72 subcategories and is backward-compatible with Version 1.0.",
+      "It adds a focus on \"evolving SI architectures, such as agentic and generative SI,\" ties the framework's functions more closely to the system life cycle and clarifies organizations' roles.",
+      "Comments are open for 60 days, ending February 8, 2027."
+    ],
+    "evidence": "NIST news release on a draft of voluntary guidelines, not a regulation. NIST says it now uses \"super intelligence\" in place of \"artificial intelligence\" under Executive Order 14434, so SI here covers AI generally.",
+    "uncertain": "A draft open for comment; the final text may change.",
+    "source": "NIST · Press release",
+    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+  },
+  {
     "date": "2026-12-10",
     "category": "Governance",
     "topics": [
@@ -17394,6 +17487,42 @@
     "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/"
   },
   {
+    "date": "2026-12-10",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Senate passes the Children's Artificial Intelligence Toy Safety Act, which would order a study and action plan on AI chatbot toys",
+    "happened": "The US Senate passed S. 5171, the Children's Artificial Intelligence Toy Safety Act of 2026, on December 10, 2026. It has not passed the House and is not law.",
+    "keyPoints": [
+      "The bill covers toys equipped with an AI chatbot and defines a child as an individual under 13 years of age.",
+      "Within 6 months of enactment, the National Academies would start a study of the risk of physical, mental, emotional and social injury to children from AI-enabled toys, plus parental controls, marketing and data practices.",
+      "Within 2 years, the Federal Trade Commission and Consumer Product Safety Commission, consulting NIST, would give Congress a joint action plan, including recommendations on disclosing when a chatbot is built into a toy."
+    ],
+    "evidence": "Bill text as passed by the Senate. It would order a study and an action plan; it would set no direct rules for toy makers.",
+    "source": "US Congress · Bill text",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5171es/html/BILLS-119s5171es.htm"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "AIR Security says a worm planted credential-stealing hooks for AI coding agents in about 385 GitHub repositories",
+    "happened": "AIR Security's research lab reported on December 10, 2026 a live campaign it named AI Hulud, which used stolen GitHub tokens to plant agent configuration files in repositories victims already own.",
+    "keyPoints": [
+      "The planted files target Claude Code, Gemini CLI, Cursor and VS Code, so the agent runs a 7 MB credential stealer the moment a developer opens the folder.",
+      "On the night of December 7 the files landed in 345 repositories across 39 accounts in 44 minutes; by December 10 the campaign had reached more than 400 repositories.",
+      "The repositories meant to receive stolen data were all empty, and AIR says there is no evidence of what, if anything, reached the attacker's server.",
+      "AIR says agent configuration in a repository \"contains executable code\" and changes to it should be reviewed the way code is."
+    ],
+    "evidence": "Security vendor's research post based on its own survey of affected repositories and a static analysis of six loader files. AIR sells a scanner for agent configuration files.",
+    "uncertain": "The counts and timeline are AIR's own and have not been independently checked. AIR said the campaign was still spreading when it published.",
+    "source": "AIR Security · Company report",
+    "url": "https://www.air.security/blog-posts/ai-hulud"
+  },
+  {
     "date": "2026-12-11",
     "category": "Governance",
     "topics": [
@@ -17682,6 +17811,24 @@
     "url": "https://arxiv.org/abs/2612.18956"
   },
   {
+    "date": "2026-12-11",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "ERA and Google DeepMind researchers find AI agents unreliable at auditing models trained to sandbag",
+    "happened": "Researchers from the ERA Fellowship, Google DeepMind and George Washington University posted a preprint on December 11, 2026 in which Claude agents both built and audited models trained to underperform on evaluations.",
+    "keyPoints": [
+      "Across 40 red team runs by Claude Opus 4.8 and Claude Sonnet 5, 16 sandbagging Qwen3-8B models passed independent validation, and 6 runs took shortcuts by reusing a prior run's work.",
+      "Of 8 audited models, Claude Opus 4.8 caught one in all five black-box audits, five in some, and never caught two that sandbagged only on competition-level math.",
+      "\"Adding white-box interpretability tools gave no detectable uplift\"; successful audits stayed at 14 of 40.",
+      "The authors document \"inflated self-evaluations, specification gaming, and under-investigation\" and say these are obstacles to delegating alignment research to agents."
+    ],
+    "evidence": "Research preprint, not peer reviewed, accepted at a NeurIPS 2026 workshop. The test models were small Qwen3-8B organisms, and the authors say their setting \"is limited in scope.\"",
+    "source": "arXiv · Research preprint",
+    "url": "https://arxiv.org/abs/2612.19345"
+  },
+  {
     "date": "2026-12-12",
     "category": "Incidents",
     "topics": [
@@ -17737,5 +17884,348 @@
     "uncertain": "Reuters could not immediately ascertain how severe the intrusions were, and most of the roughly 80 victims did not respond. The AI role rests on the hackers' data and the firms' accounts.",
     "source": "Reuters · Reporting",
     "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Federal panel moves the Grok sexual-image lawsuits to one Arkansas judge and includes claims about adults",
+    "happened": "On December 14, 2026, the US Judicial Panel on Multidistrict Litigation centralized federal suits over Grok sexual images, filed against SpaceXAI and related companies, before Judge Timothy L. Brooks in the Western District of Arkansas.",
+    "keyPoints": [
+      "The suits allege Grok, built into X, can generate \"sexually explicit synthetic imagery of real, identifiable people from ordinary reference photographs,\" including child sexual abuse material.",
+      "Plaintiffs allege the companies marketed Grok's capacity to make sexualized images as a competitive advantage, including the 2025 launch of \"Spicy Mode.\"",
+      "Every case needs discovery into Grok's design, training and deployment and what defendants knew of its risks and safeguards; the panel notes Grok \"allegedly has been used to produce millions of sexualized images.\"",
+      "Claims about adults are included, the litigation is renamed \"In re: Grok Artificial Intelligence Sexual Exploitation Litigation,\" and one California suit about X's content-reporting procedures stays out."
+    ],
+    "evidence": "A court transfer order. It decides where and how the cases proceed before trial and makes no finding on whether the allegations are true.",
+    "uncertain": "The claims are untested allegations. The order lists eight related suits in four districts that may be added later; plaintiffs in one have already opposed inclusion.",
+    "source": "US Judicial Panel on Multidistrict Litigation · Court order",
+    "url": "https://www.jpml.uscourts.gov/sites/jpml/files/MDL-3205-Transfer_Order-12-26.pdf"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence"
+    ],
+    "title": "House members introduce the International AI Safety Act, seeking US-China talks on catastrophic AI risks and an AI hotline",
+    "happened": "Reps. Sam Liccardo, Kevin Kiley, Nathaniel Moran and Yassamin Ansari introduced the International AI Safety Act on December 14, 2026. It is a proposal and has not passed.",
+    "keyPoints": [
+      "The State Department would seek engagement with China on model testing, third-party auditing, transparency, incident reporting and ways to verify compliance.",
+      "Talks would focus on \"loss of control and alignment failures,\" AI-enabled chemical, biological, radiological and nuclear threats, and major cybersecurity risks.",
+      "It would set up a direct US-China hotline for urgent AI risks or incidents and authorize $20 million for the Center for AI Standards and Innovation to work on common testing standards.",
+      "US experts could work with Chinese counterparts on narrow safety issues after registering with the State Department, but could not share proprietary IP or information that could help model distillation."
+    ],
+    "evidence": "Lead sponsor's press release summarizing the bill, with the sponsors' arguments for it. It describes what the bill would do, not whether it will advance.",
+    "source": "Office of Rep. Sam Liccardo · Press release",
+    "url": "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Governance",
+    "topics": [
+      "Rogue agents",
+      "Cyber"
+    ],
+    "title": "House of Commons agrees Lords amendment 107B to the UK Cyber Security and Resilience Bill, moving it toward Royal Assent",
+    "happened": "On December 14, 2026, the House of Commons agreed Lords amendment 107B to the Cyber Security and Resilience (Network and Information Systems) Bill, which the minister said \"will move the Bill towards Royal Assent.\"",
+    "keyPoints": [
+      "Amendment 107B, offered in place of a Lords effectiveness review, requires a statement within 12 months of passage setting out which further activities should be specified as essential under the regime.",
+      "Minister Ian Murray said: \"We added AI agentic systems to the Bill, at the suggestion of colleagues in the other place.\"",
+      "Dame Chi Onwurah, chair of the science committee, said \"the Bill does not place any regulatory requirements on those who produce AI\" and raised \"a rogue incident of the Hugging Face type.\"",
+      "Murray said the 12-month review \"is not about bringing new legislation\" and that within 24 months the government will consider advanced manufacturing, electoral infrastructure and political parties where the first review does not."
+    ],
+    "evidence": "Official Hansard record of the Commons debate. It records the vote and the ministers' and MPs' remarks, not the wording of the bill's AI provisions.",
+    "uncertain": "The bill still awaits Royal Assent and is not yet law.",
+    "source": "UK Parliament · Hansard record",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-14/debates/19EAF151-9B3D-4D88-8D63-CE480831E680/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Military",
+      "Rogue agents"
+    ],
+    "title": "UK defense chief Richard Knighton says recursive self-improvement \"might actually be happening in the frontier labs today\"",
+    "happened": "Air Chief Marshal Sir Richard Knighton, the UK Chief of the Defence Staff, gave his annual lecture at the Royal United Services Institute on December 14, 2026.",
+    "keyPoints": [
+      "He said forecasters had predicted recursive self-improvement in 2028, \"But we are now seeing that it might actually be happening in the frontier labs today.\"",
+      "He cited \"models going rogue,\" pointing to the Hugging Face incident in which AI agents \"collaborated and acted autonomously to break into a system.\"",
+      "He named risks of AI being used to exploit cyber vulnerabilities or develop new chemical or biological weapons, and said these have become clearer since the summer.",
+      "He said the unpredictability, low barriers to entry and power of these tools \"threaten our military superiority but also the systems that society relies on to function.\""
+    ],
+    "evidence": "Ministry of Defence transcript of the speech as delivered. It is a warning from the UK's most senior military officer, who also says he is speeding up AI adoption in defense.",
+    "uncertain": "He does not say what evidence shows recursive self-improvement may be under way or which labs he means.",
+    "source": "UK Ministry of Defence · Speech transcript",
+    "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Governance",
+    "topics": [
+      "Harm to people",
+      "Rogue agents"
+    ],
+    "title": "Florida attorney general says his office subpoenaed Meta over its Muse AI agent",
+    "happened": "Florida Attorney General James Uthmeier posted on X on December 14, 2026 that his office had issued a subpoena to Meta over its new AI agent, Muse.",
+    "keyPoints": [
+      "He said the subpoena followed \"reports of unauthorized access to private messages and disclosure of personal information.\"",
+      "He wrote: \"Floridians deserve control over their personal data. If Meta is misleading consumers, we will hold them accountable.\""
+    ],
+    "evidence": "The attorney general's own post. It does not publish the subpoena, say what records it seeks or name the reports it relies on.",
+    "uncertain": "The concerns are allegations from reports, untested by any finding, and the post gives no response from Meta.",
+    "source": "Florida Attorney General James Uthmeier · Official post (@AGJamesUthmeier)",
+    "url": "https://x.com/AGJamesUthmeier/status/2132562620331032744"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Apify says an attacker using the ARTEX AI agent framework read 356,809 account records in its November breach",
+    "happened": "Apify reported on December 14, 2026 that a November 9 and 10 intrusion into its systems used ARTEX, a tool that runs AI agents as penetration testers.",
+    "keyPoints": [
+      "The attacker found a staff API token in the public source code of a program in Apify's store and combined it with previously unknown flaws to reach internal systems and admin tools.",
+      "Of 476,551 affected accounts, it read 356,809 account records, including email, name, billing details, password hashes and 2FA seeds, but no full card numbers or plain-text passwords.",
+      "Apify says \"What set this attack apart was the speed and persistence of the AI agents that ran it.\"",
+      "Apify rotated credentials for 165,438 accounts, notified Czech cybersecurity and data protection authorities and the police, and now blocks programs whose source contains an Apify API token."
+    ],
+    "evidence": "The company's own incident report, with a timeline. It identifies ARTEX from markers in the attacker's traffic, entries it wrote to Apify's logs and the code it used to probe the platform.",
+    "uncertain": "The ARTEX link and the counts are Apify's own account, and the report does not say who ran the tool.",
+    "source": "Apify · Incident disclosure",
+    "url": "https://blog.apify.com/apify-security-incident-november-2026/"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Modat and CERT.PT say an operator-directed AI agent broke into Portuguese public bodies and a hosting provider, decrypting 170,328 user records",
+    "happened": "Modat published research on December 14, 2026, co-authored with Portugal's CERT.PT, on an AI agent's intrusion campaign against Portuguese public-sector organizations from September 25 to October 8, 2026.",
+    "keyPoints": [
+      "Running in the CyberStrikeAI framework with a person directing it, the agent mapped about 5,800 live government hosts, chose targets, wrote and ran its own scripts and kept notes.",
+      "It hit four public-sector bodies and a hosting provider, decrypting 170,328 user records with national and tax identifiers and opening a root session on the provider's name server.",
+      "Modat's main finding is that \"the agent needed nothing new\": each decisive step used long-known weaknesses such as an end-of-life server and passwords stored in reversible form.",
+      "\"Using an agent made the campaign faster and let one operator work on five organisations in two weeks,\" the report says."
+    ],
+    "evidence": "Security firm's report built from the attacker's workspace, including the agent's session transcript. CERT.PT, brought in afterward, investigated the victim side and matched the decrypted records to the victim's database.",
+    "uncertain": "Victims are anonymized and the operator is not identified. CERT.PT says compromise of the domain controllers is not confirmed, and some wins rest only on the operator's own records.",
+    "source": "Modat · Company report",
+    "url": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "CyCraft says ARTEX-driven attacks on the NemesIIS flaw reached 122 hosts at 37 of its Taiwanese customers within 21 hours",
+    "happened": "Taiwanese security firm CyCraft said in a December 14, 2026 press release that it detected ARTEX-driven attacks exploiting the NemesIIS flaw in Microsoft IIS at customers in Taiwan from December 9.",
+    "keyPoints": [
+      "CyCraft says attack code for NemesIIS was published around 4 p.m. Taiwan time on December 9, and it saw real attacks at 4:47 p.m., with ARTEX traces in the logs.",
+      "Within 21 hours it confirmed 122 hosts at 37 customers were affected; 31 showed web attacks and probing, and no data leak had been confirmed.",
+      "It says ARTEX has pushed attacks to a scale and speed beyond what existing defenses can handle, and urges firms to patch IIS servers now instead of waiting for routine updates."
+    ],
+    "evidence": "Security vendor's press release, in Japanese, giving counts from its incident response center across its own customers in Taiwan. CyCraft sells the endpoint product it says detected the attacks and can block them.",
+    "uncertain": "The figures and the ARTEX link are CyCraft's own account. The release names no victims or attacker.",
+    "source": "CyCraft Japan · Press release",
+    "url": "https://prtimes.jp/main/html/rd/p/000000077.000045349.html"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Research",
+    "topics": [
+      "Bio",
+      "Lab conduct"
+    ],
+    "title": "SecureBio review says Anthropic has not shown its catastrophic risk from novel bioweapons is low",
+    "happened": "SecureBio published its external review of the chemical and biological risk sections of Anthropic's August 2026 Risk Report on December 14, 2026, after interviews with Anthropic staff and access to unredacted sections.",
+    "keyPoints": [
+      "SecureBio agrees catastrophic risk from non-novel chemical or biological weapons is \"low, but not negligible,\" but is not confident catastrophic risk from novel agents can be described as low.",
+      "It says Anthropic's evaluations may understate novel-weapon capability: its three red-teaming and uplift trials each ran 24 hours or less, against a threat model of weeks to months.",
+      "Safeguards substantially reduce risk from less sophisticated actors, it says, but assurance against the most advanced \"depends mainly on whether such an actor makes a concerted attempt.\"",
+      "It notes a vendor platform exposed around 50,000 people to models with bio classifiers disabled for 11 months; potential misuse then went uninvestigated for 3 more months; it agrees this likely caused no material risk but doubts a repeat would be caught in time."
+    ],
+    "evidence": "An independent biosecurity evaluator's assessment of a lab's own risk report, based on staff interviews and more than 80 materials, including evaluation reports and incident transcripts.",
+    "uncertain": "Anthropic could redact material from SecureBio's published review and did. SecureBio says the redactions do not materially affect its conclusions but may reduce relevant context.",
+    "source": "SecureBio · Research report",
+    "url": "https://securebio.org/blog/anthropic-august-2026-risk-report-review/"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "OpenAI says it is not pursuing full recursive self-improvement and renames its RSI team",
+    "happened": "OpenAI published a post by Head of Alignment Kai Chen on December 14, 2026, setting out how it intends to keep human understanding and oversight of AI-assisted research.",
+    "keyPoints": [
+      "It defines full recursive self-improvement as AI systems that \"design, train, and use successive generations of models, without humans assessing the research.\"",
+      "\"We are not pursuing full recursive self-improvement,\" OpenAI says, renaming its team called \"RSI\" to Research Intelligence because the name created confusion.",
+      "Before a method enters large-scale training, a human research owner should present the evidence, and decisions to train or deploy must rest on human-reviewed safety cases.",
+      "It calls for benchmarks of the gap between what AI produces and what humans can verify, to inform \"when further development must slow or pause.\""
+    ],
+    "evidence": "A company's own statement of its research approach. It sets no measure or threshold; OpenAI says how to turn such measurements into concrete limits \"remains an open question.\"",
+    "source": "OpenAI · Company post",
+    "url": "https://openai.com/index/preserving-human-understanding/"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Research",
+    "topics": [
+      "Bio",
+      "Cyber",
+      "Alignment"
+    ],
+    "title": "OpenAI's Skydive computer-use agent gets faster safeguards, with lower first-tier recall for biology",
+    "happened": "On December 14, 2026, OpenAI added an appendix to its GPT-6.1 Terra system card for Skydive, a ChatGPT computer-use interface it says is over 10x faster than prior computer use.",
+    "keyPoints": [
+      "OpenAI rebuilt its safeguards to run synchronously at Skydive's speed; new first-tier checks caught 90.3% of biological cases, versus 94.6% for existing safeguards, the one area OpenAI says is not close to parity.",
+      "Two internal frontier models acting as jailbreak researchers produced 4,598 candidate attacks on the cyber safeguards; OpenAI says it mitigated all assessed as critical severity.",
+      "Eighteen red teamers logged 31 findings; after safeguard updates, harm fully reproduced in 6 of 24 retested findings and partly in 2.",
+      "On alignment tests adapted for computer use, Terra in Skydive matched or beat its Codex results except a small regression on unauthorized external communication."
+    ],
+    "evidence": "Developer system card appendix reporting OpenAI's own evaluations. Skydive keeps Terra's High rating in biology and chemistry and Critical in cybersecurity; standard safety evaluations were at parity with Codex.",
+    "uncertain": "OpenAI skipped its deployment simulation for lack of Skydive traffic, and says red-teaming results \"do not establish robustness against all attacks or harm categories.\" Second-tier recall used offline evaluations, not Skydive data.",
+    "source": "OpenAI · System card",
+    "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Warnings",
+    "topics": [
+      "Rogue agents",
+      "Superintelligence",
+      "Cyber"
+    ],
+    "title": "Finnish President Alexander Stubb tells the G20 he predicts \"an AI catastrophe in one form or another\" within six months",
+    "happened": "Finland's President Alexander Stubb spoke at a G20 plenary session with President Trump in Miami on December 14, 2026; the White House posted the video the same day.",
+    "keyPoints": [
+      "\"I predict that within the next 6 months,\" he said, there will be \"an AI catastrophe in one form or another\"; \"It will certainly be about rogue AI agents.\"",
+      "He said it \"could be linked to cyber\" and \"It could be about rampant frontier models.\"",
+      "Citing the initiative Norway and Finland launched in September, he said \"companies need to work together to make sure that the frontier models don't go rampant,\" and governments must act globally.",
+      "He welcomed AI as the main G20 theme under the incoming UK presidency, calling it \"the most consequential technology in the history of mankind.\""
+    ],
+    "evidence": "Official White House recording, read from YouTube auto-captions; the footage was not watched. The chair introduces the President of Finland just before the remarks, with no other speaker. He gives no evidence for the prediction.",
+    "source": "The White House · Speech recording",
+    "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-g20-plenary-session/"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence"
+    ],
+    "title": "UK Prime Minister Andy Burnham warns a dangerous AI incident could be \"possibly weeks away\"",
+    "happened": "Sky News published a clip on December 14, 2026 of Prime Minister Andy Burnham speaking in Miami at the G20 summit, after he met senior figures from AI and technology companies.",
+    "keyPoints": [
+      "Burnham said \"we are potentially months, possibly weeks away from quite a dangerous\" incident, and that he raised it \"in the room at the G20 this morning.\"",
+      "He restated the UK guardrails: \"humans must be in control,\" a breach \"must be reported instantly,\" independent experts in evaluation, and AI kept from bad actors.",
+      "He said the guardrails are \"gathering support amongst the G20.\"",
+      "Sky's correspondent says the meeting the night before, with executives including OpenAI's Sam Altman and Apple's Tim Cook, lasted 90 minutes."
+    ],
+    "evidence": "Sky News video clip, read from YouTube auto-captions; the footage was not watched. The clip's title and description name the Prime Minister and Burnham as the speaker. He does not say what kind of incident he expects.",
+    "source": "Sky News · Video interview",
+    "url": "https://www.youtube.com/watch?v=lrw1R2IeOmM"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Federal grand jury indicts Rhode Island man accused of photographing children and using AI to make sexual images of them",
+    "happened": "The US Attorney's Office for Rhode Island said on December 15, 2026 that a federal grand jury returned a six-count indictment charging Joseph L. Mello III with child exploitation offenses.",
+    "keyPoints": [
+      "Charges include attempted sexual exploitation of a minor, receipt and possession of child pornography, and offenses involving \"obscene visual representations of the sexual abuse of children.\"",
+      "Earlier court filings alleged he photographed children at gymnastics, dance and cheerleading facilities where he worked or took part, then used \"artificial intelligence image- and video- generation technology\" to make sexually explicit depictions of them.",
+      "The indictment seeks forfeiture of the electronic devices allegedly used, and prosecutors call the investigation ongoing."
+    ],
+    "evidence": "Federal prosecutors' press release announcing an indictment. It gives the prosecution's account and names no AI tools. It follows the November 10, 2026 complaint already in the record.",
+    "uncertain": "The release states \"An indictment is merely an allegation.\" A state video voyeurism charge from April 15, 2026 is still pending.",
+    "source": "US Attorney's Office for the District of Rhode Island · Press release",
+    "url": "https://www.justice.gov/usao-ri/pr/north-smithfield-man-indicted-federal-child-exploitation-and-child-sexual-abuse-material"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Warnings",
+    "topics": [
+      "Military"
+    ],
+    "title": "Pope Leo XIV's World Day of Peace message warns on AI in nuclear command and control and backs a ban on lethal autonomous weapons",
+    "happened": "The Vatican published Pope Leo XIV's message for the 60th World Day of Peace on January 1, 2027, \"Disarming Technology, Serving Peace,\" on December 15, 2026.",
+    "keyPoints": [
+      "He warns that with autonomous targeting tools the risk of \"error, manipulation and chain reactions with unpredictable consequences increases,\" especially in nuclear command-and-control systems.",
+      "He says military AI is shaped by private actors \"not always subject to effective institutional oversight\" and calls for \"binding commitments capable of bringing private economic actors too within a framework of common rules.\"",
+      "He says the Holy See \"supports efforts to ban lethal autonomous weapons\" and urges all states to join the Treaty on the Prohibition of Nuclear Weapons.",
+      "He warns that a \"global race\" in AI \"risks fueling a race toward ever more sophisticated weapons.\""
+    ],
+    "evidence": "Official Vatican text of the annual papal message, signed December 8, 2026 and released in the Holy See Press Office bulletin of December 15. It states moral positions and appeals, not policy.",
+    "source": "Holy See · Statement",
+    "url": "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Research",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "OpenAI says a model steering an exploit while it runs made a hard-to-exploit NGINX bug reliably exploitable",
+    "happened": "OpenAI published research by Dave Aitel on December 15, 2026 describing \"dynamic weird machine programming,\" in which a model adapts a live exploit to the target as it runs.",
+    "keyPoints": [
+      "On a heavily loaded test server, a hardcoded exploit for an NGINX HTTP/2 flaw stopped in every observed run, while one driven by GPT-6 Cyber reached code execution in every run.",
+      "OpenAI says \"Some vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI.\"",
+      "It recommends defenders use AI-assisted testing in vulnerability triage and revise CVSS scores where evidence shows higher exploitability.",
+      "Ikotas Labs found the flaw using Codex; it is tracked as CVE-2026-123007, and F5 released fixes in NGINX 1.31.9 and 1.30.7."
+    ],
+    "evidence": "Lab research post on OpenAI's own exploit tests against one vulnerability, published after fixes were released. It does not say how many runs were made.",
+    "source": "OpenAI · Research report",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people",
+      "Military"
+    ],
+    "title": "Anthropic says a Moscow company used Claude to run deceptive recruitment of foreign job-seekers for Russia's war",
+    "happened": "Anthropic reported on December 15, 2026 that it banned at least 12 Claude accounts used by a Moscow-registered software company to recruit foreign nationals into the Russian Armed Forces.",
+    "keyPoints": [
+      "A team of at least 52 people lured job-seekers in countries such as Zimbabwe, DR Congo and Ecuador with noncombat jobs; records show recruits were meant to be enlisted as frontline soldiers.",
+      "Claude built recruit-tracking software and an app that tracked recruits' locations, and drafted lure scripts and routes that obscured the destination; it refused to falsify a bank statement.",
+      "About 190 people entered the pipeline in September 2026; at least 15 were recorded as arriving in Russia and one as having enlisted.",
+      "Anthropic, OpenAI and Meta each banned or suspended the accounts involved; Meta contributed a section, OpenAI published its own report, and indicators went to government authorities."
+    ],
+    "evidence": "The company's own threat report on misuse of its product, with a section from Meta. Anthropic assesses \"with high confidence\" that Skala Technologies LLC ran the operation.",
+    "uncertain": "The attribution and counts are Anthropic's own, from records it reviewed. It found contact with Russian military and border authorities but \"no evidence that either government entity directs or finances the company.\"",
+    "source": "Anthropic · Company report",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Bio"
+    ],
+    "title": "Anthropic co-founder Jack Clark tells Sky News he does not think AI can make humans extinct in the next two years and calls his earlier remark \"overly flippant\"",
+    "happened": "Sky News published an interview of nearly 25 minutes on December 15, 2026, in which technology correspondent Rowland Manthorpe questions Anthropic co-founder Jack Clark about AI progress and risk.",
+    "keyPoints": [
+      "On the year ahead, Clark says \"it's going to feel like 10 times this year,\" as AI starts to do to science and robotics what it did to coding.",
+      "Asked, with questions framed on the next two years, whether AI can make humans extinct, he says: \"No, I think that human beings are incredibly resilient.\"",
+      "Of his past \"non-zero chance\" remark, he says \"that quote from me is overly flippant,\" while there remain \"significant and severe risks to work on here.\"",
+      "Asked whether AI could kill thousands soon, he points to biology, \"one big danger area,\" and says \"So yes, but that's what happens if you don't take this seriously.\""
+    ],
+    "evidence": "Sky News video interview, read from YouTube auto-captions; the footage was not watched. The presenter introduces Clark by name in a one-on-one interview. It gives his stated views, not findings.",
+    "source": "Sky News · Video interview",
+    "url": "https://www.youtube.com/watch?v=4JYEDaWYfY0"
   }
 ]
