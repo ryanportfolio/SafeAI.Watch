@@ -18050,7 +18050,7 @@
       "SecureBio agrees catastrophic risk from non-novel chemical or biological weapons is \"low, but not negligible,\" but is not confident catastrophic risk from novel agents can be described as low.",
       "It says Anthropic's evaluations may understate novel-weapon capability: its three red-teaming and uplift trials each ran 24 hours or less, against a threat model of weeks to months.",
       "Safeguards substantially reduce risk from less sophisticated actors, it says, but assurance against the most advanced \"depends mainly on whether such an actor makes a concerted attempt.\"",
-      "It notes a vendor platform exposed around 50,000 people to models with bio classifiers disabled for 11 months; misuse then went uninvestigated for 3 more months; it agrees this likely caused no material risk but doubts a repeat would be caught in time."
+      "It notes a vendor platform exposed around 50,000 people to models with bio classifiers disabled for 11 months; potential misuse then went uninvestigated for 3 more months; it agrees this likely caused no material risk but doubts a repeat would be caught in time."
     ],
     "evidence": "An independent biosecurity evaluator's assessment of a lab's own risk report, based on staff interviews and more than 80 materials, including evaluation reports and incident transcripts.",
     "uncertain": "Anthropic could redact material from SecureBio's published review and did. SecureBio says the redactions do not materially affect its conclusions but may reduce relevant context.",
