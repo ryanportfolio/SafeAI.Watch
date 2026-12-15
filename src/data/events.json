@@ -17935,7 +17935,7 @@
       "Amendment 107B, offered in place of a Lords effectiveness review, requires a statement within 12 months of passage setting out which further activities should be specified as essential under the regime.",
       "Minister Ian Murray said: \"We added AI agentic systems to the Bill, at the suggestion of colleagues in the other place.\"",
       "Dame Chi Onwurah, chair of the science committee, said \"the Bill does not place any regulatory requirements on those who produce AI\" and raised \"a rogue incident of the Hugging Face type.\"",
-      "Murray said the 12-month review \"is not about bringing new legislation\" and that within 24 months it will consider advanced manufacturing, electoral infrastructure and political parties where the first review does not."
+      "Murray said the 12-month review \"is not about bringing new legislation\" and that within 24 months the government will consider advanced manufacturing, electoral infrastructure and political parties where the first review does not."
     ],
     "evidence": "Official Hansard record of the Commons debate. It records the vote and the ministers' and MPs' remarks, not the wording of the bill's AI provisions.",
     "uncertain": "The bill still awaits Royal Assent and is not yet law.",
@@ -18047,10 +18047,10 @@
     "title": "SecureBio review says Anthropic has not shown its risk from novel bioweapons is low",
     "happened": "SecureBio published its external review of the chemical and biological risk sections of Anthropic's August 2026 Risk Report on December 14, 2026, after interviews with Anthropic staff and access to unredacted sections.",
     "keyPoints": [
-      "SecureBio agrees risk from non-novel chemical or biological weapons is \"low, but not negligible,\" but is not confident the risk from novel agents can be described as low.",
+      "SecureBio agrees catastrophic risk from non-novel chemical or biological weapons is \"low, but not negligible,\" but is not confident catastrophic risk from novel agents can be described as low.",
       "It says Anthropic's evaluations may understate novel-weapon capability: its three red-teaming and uplift trials each ran 24 hours or less, against a threat model of weeks to months.",
       "Safeguards substantially reduce risk from less sophisticated actors, it says, but assurance against the most advanced \"depends mainly on whether such an actor makes a concerted attempt.\"",
-      "It notes a vendor platform exposed around 50,000 people to models with bio classifiers disabled for 11 months; it agrees this likely caused no material risk but doubts misuse checks, which took 3 more months, would catch a repeat in time."
+      "It notes a vendor platform exposed around 50,000 people to models with bio classifiers disabled for 11 months; misuse then went uninvestigated for 3 more months; it agrees this likely caused no material risk but doubts a repeat would be caught in time."
     ],
     "evidence": "An independent biosecurity evaluator's assessment of a lab's own risk report, based on staff interviews and more than 80 materials, including evaluation reports and incident transcripts.",
     "uncertain": "Anthropic could redact material from SecureBio's published review and did. SecureBio says the redactions do not materially affect its conclusions but may reduce relevant context.",
@@ -18087,7 +18087,7 @@
     "title": "OpenAI's Skydive computer-use agent gets faster safeguards, with lower first-tier recall for biology",
     "happened": "On December 14, 2026, OpenAI added an appendix to its GPT-6.1 Terra system card for Skydive, a ChatGPT computer-use interface it says is over 10x faster than prior computer use.",
     "keyPoints": [
-      "OpenAI rebuilt its safeguards to run synchronously at Skydive's speed; new first-tier checks caught 90.3% of biological cases, versus 94.6% for existing safeguards, which OpenAI calls the sole exception to parity.",
+      "OpenAI rebuilt its safeguards to run synchronously at Skydive's speed; new first-tier checks caught 90.3% of biological cases, versus 94.6% for existing safeguards, the one area OpenAI says is not close to parity.",
       "Two internal frontier models acting as jailbreak researchers produced 4,598 candidate attacks on the cyber safeguards; OpenAI says it mitigated all assessed as critical severity.",
       "Eighteen red teamers logged 31 findings; after safeguard updates, harm fully reproduced in 6 of 24 retested findings and partly in 2.",
       "On alignment tests adapted for computer use, Terra in Skydive matched or beat its Codex results except a small regression on unauthorized external communication."
