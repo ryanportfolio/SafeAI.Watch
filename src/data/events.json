@@ -13980,7 +13980,7 @@
       "It follows reports that Muse builds user profiles, may share personal information such as bank balances across accounts through chat links, and may collect data on people who never signed up.",
       "Citing reports, the release says Meta staff worried Muse may gather data from other apps without permission, including reading emails and texts; one internal post called it \"an extreme privacy violation.\"",
       "A civil investigative demand seeks documents on Muse users' data, any profile \"for every person in the user's life,\" use by minors and age verification; Meta has 30 days to respond.",
-      "Knudsen said that if Muse hands out personal information without permission, \"that would be deceitful practice and a violation of state law.\""
+      "Knudsen said that if Muse is building profiles and handing out personal information without permission, \"that would be deceitful practice and a violation of state law.\""
     ],
     "evidence": "State attorney general's press release announcing an investigation. It rests its concerns on media reports and does not name the other participating states.",
     "uncertain": "An investigation, not a finding; the allegations are untested and the release gives no response from Meta.",
@@ -17935,7 +17935,7 @@
       "Amendment 107B, offered in place of a Lords effectiveness review, requires a statement within 12 months of passage setting out which further activities should be specified as essential under the regime.",
       "Minister Ian Murray said: \"We added AI agentic systems to the Bill, at the suggestion of colleagues in the other place.\"",
       "Dame Chi Onwurah, chair of the science committee, said \"the Bill does not place any regulatory requirements on those who produce AI\" and raised \"a rogue incident of the Hugging Face type.\"",
-      "Murray said the 12-month review \"is not about bringing new legislation\" and that a 24-month review will consider advanced manufacturing, electoral infrastructure and political parties."
+      "Murray said the 12-month review \"is not about bringing new legislation\" and that within 24 months it will consider advanced manufacturing, electoral infrastructure and political parties where the first review does not."
     ],
     "evidence": "Official Hansard record of the Commons debate. It records the vote and the ministers' and MPs' remarks, not the wording of the bill's AI provisions.",
     "uncertain": "The bill still awaits Royal Assent and is not yet law.",
@@ -18050,7 +18050,7 @@
       "SecureBio agrees risk from non-novel chemical or biological weapons is \"low, but not negligible,\" but is not confident the risk from novel agents can be described as low.",
       "It says Anthropic's evaluations may understate novel-weapon capability: its three red-teaming and uplift trials each ran 24 hours or less, against a threat model of weeks to months.",
       "Safeguards substantially reduce risk from less sophisticated actors, it says, but assurance against the most advanced \"depends mainly on whether such an actor makes a concerted attempt.\"",
-      "It notes a vendor platform exposed around 50,000 people to models with bio classifiers disabled for 11 months, and potential misuse went uninvestigated for a further 3 months."
+      "It notes a vendor platform exposed around 50,000 people to models with bio classifiers disabled for 11 months; it agrees this likely caused no material risk but doubts misuse checks, which took 3 more months, would catch a repeat in time."
     ],
     "evidence": "An independent biosecurity evaluator's assessment of a lab's own risk report, based on staff interviews and more than 80 materials, including evaluation reports and incident transcripts.",
     "uncertain": "Anthropic could redact material from SecureBio's published review and did. SecureBio says the redactions do not materially affect its conclusions but may reduce relevant context.",
@@ -18087,7 +18087,7 @@
     "title": "OpenAI's Skydive computer-use agent gets faster safeguards, with lower first-tier recall for biology",
     "happened": "On December 14, 2026, OpenAI added an appendix to its GPT-6.1 Terra system card for Skydive, a ChatGPT computer-use interface it says is over 10x faster than prior computer use.",
     "keyPoints": [
-      "OpenAI rebuilt its safeguards to run synchronously at Skydive's speed; new first-tier checks caught 90.3% of biological cases, versus 94.6% for existing safeguards, the only area below parity.",
+      "OpenAI rebuilt its safeguards to run synchronously at Skydive's speed; new first-tier checks caught 90.3% of biological cases, versus 94.6% for existing safeguards, which OpenAI calls the sole exception to parity.",
       "Two internal frontier models acting as jailbreak researchers produced 4,598 candidate attacks on the cyber safeguards; OpenAI says it mitigated all assessed as critical severity.",
       "Eighteen red teamers logged 31 findings; after safeguard updates, harm fully reproduced in 6 of 24 retested findings and partly in 2.",
       "On alignment tests adapted for computer use, Terra in Skydive matched or beat its Codex results except a small regression on unauthorized external communication."
@@ -18134,25 +18134,6 @@
     "evidence": "Sky News video clip, read from YouTube auto-captions; the footage was not watched. The clip's title and description name the Prime Minister and Burnham as the speaker. He does not say what kind of incident he expects.",
     "source": "Sky News · Video interview",
     "url": "https://www.youtube.com/watch?v=lrw1R2IeOmM"
-  },
-  {
-    "date": "2026-12-14",
-    "category": "Warnings",
-    "topics": [
-      "Cyber",
-      "Superintelligence"
-    ],
-    "title": "Former national security adviser Jake Sullivan argues AI companies should not advance capabilities until they meet security milestones",
-    "happened": "The New York Times published a guest essay by Jake Sullivan, national security adviser in the Biden administration, on December 14, 2026.",
-    "keyPoints": [
-      "He argues the US lead in AI \"can be largely erased at any second through a hack\" by adversaries such as China, Russia or North Korea.",
-      "Citing RAND's five security tiers, he says no leading company has said it can withstand state-backed hackers, and cites researchers reaching sensitive OpenAI code with Claude in under 72 hours.",
-      "He argues government should require Level 4 security and elements of Level 5 for the most sensitive activities, with verified milestones: \"A company should not be allowed to continue advancing until it meets the necessary milestone.\"",
-      "He says this cuts off China's main way to catch up and \"buys time to figure out how to govern the technology responsibly.\""
-    ],
-    "evidence": "Opinion essay; an argument, not a finding. Only the free opening of the essay was read, on the live NYT page; the rest is behind the paywall.",
-    "source": "The New York Times · Guest essay (paywalled)",
-    "url": "https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html"
   },
   {
     "date": "2026-12-15",
