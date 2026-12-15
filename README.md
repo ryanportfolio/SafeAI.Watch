@@ -4,33 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 933 dated, sourced entries drawn as a burst, one dot per entry: 196 warnings, 230 incidents, 233 governance, 274 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 960 dated, sourced entries drawn as a burst, one dot per entry: 202 warnings, 236 incidents, 242 governance, 280 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 933 entries from Mar 22, 2023 to Dec 14, 2026 (196 warnings, 230 incidents, 233 governance, 274 research), drawn from 435 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 960 entries from Mar 22, 2023 to Dec 15, 2026 (202 warnings, 236 incidents, 242 governance, 280 research), drawn from 444 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 14, 2026, filed under Incidents:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 15, 2026, filed under Warnings:
 
-> **Hackers' data shows AI-powered hacks hit NASA, the Energy Department and nearly 80 other US government agencies**
+> **Anthropic co-founder Jack Clark tells Sky News he does not think AI can make humans extinct and calls his earlier remark "overly flippant"**
 >
-> **What happened.** Reuters reported on December 14, 2026 that hackers' data shows AI-powered hacks exploiting a newly disclosed Microsoft IIS flaw hit NASA, the Energy Department, the Patent Office and nearly 80 other government agencies.
+> **What happened.** Sky News published an interview of nearly 25 minutes on December 15, 2026, in which technology correspondent Rowland Manthorpe questions Anthropic co-founder Jack Clark about AI progress and risk.
 >
 > **Key points.**
 >
-> - The hackers' data also lists the National Park Service, Oak Ridge National Laboratory, the Nevada National Security Site, federal courts, and state and local agencies.
-> - For NASA, the data indicated the hackers stole credentials and mailbox files; Kentucky's state government said it isolated a server after it "did detect malicious activity this week."
-> - The Energy Department said its teams were "actively assessing the reported activity"; NASA did not comment on specifics, CISA did not respond and the FBI declined to comment.
-> - Hudson Rock's and SocRadar's posts put potential victims of the two hackers above 300; SocRadar's chief executive said AI lets attackers "operate up to 100 times faster than before."
+> - On the year ahead, Clark says "it's going to feel like 10 times this year," as AI starts to do to science and robotics what it did to coding.
+> - Asked, with questions framed on the next two years, whether AI can make humans extinct, he says: "No, I think that human beings are incredibly resilient."
+> - Of his past "non-zero chance" remark, he says "that quote from me is overly flippant," while there remain "significant and severe risks to work on here."
+> - Asked whether AI could kill thousands soon, he points to biology, "one big danger area," and says "So yes, but that's what happens if you don't take this seriously."
 >
-> **Evidence.** News reporting built on data two hackers inadvertently exposed, which itemized victims and how their AI tools helped. Reuters checked it against data from security firms that tracked the activity.
+> **Evidence.** Sky News video interview, read from YouTube auto-captions; the footage was not watched. The presenter introduces Clark by name in a one-on-one interview. It gives his stated views, not findings.
 >
-> **Uncertain.** Reuters could not immediately ascertain how severe the intrusions were, and most of the roughly 80 victims did not respond. The AI role rests on the hackers' data and the firms' accounts.
->
-> **Source.** [Reuters · Reporting](https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/)
+> **Source.** [Sky News · Video interview](https://www.youtube.com/watch?v=4JYEDaWYfY0)
 
 ## Run it locally
 
