@@ -18491,7 +18491,7 @@
       "The complaint alleges \"Out-of-control AI agents have broken through guardrails, hacked into public and private cybersystems, sought to deceive their creators,\" citing OpenAI agents' July attack on Hugging Face.",
       "It alleges the companies project the odds of mass catastrophe \"are between 10% and 25%,\" and claims abnormally dangerous activity, public nuisance, negligence and violation of the children's privacy law COPPA.",
       "They seek to bar the companies from pursuing high-risk AI \"until they can show, through independent third-party verification\" that it is safe, with company-funded, court-approved monitors.",
-      "They also ask for disclosure of incidents and \"near miss\" events, \"at least 10% of their computing power for safety research\" and no more than 10% for capability advancement, no AI-led high-risk AI development until shown safe, and no enforcing whistleblower gag agreements."
+      "They also ask for disclosure of incidents and \"near miss\" events, \"at least 10% of their computing power for safety research\" and no more than 10% for \"research and development on capability advancement,\" no AI-led high-risk AI development until shown safe, and no enforcing whistleblower gag agreements."
     ],
     "evidence": "Complaint for declaratory and injunctive relief by four state attorneys general, case 1:26-cv-00944. It asks for court orders, fees and costs, not damages.",
     "uncertain": "These are allegations that no court has tested. The complaint refers to a motion for a preliminary injunction filed by the states, which has not been ruled on, and the filing carries no response from the companies.",
@@ -18511,7 +18511,7 @@
       "The FTC alleges Google turned on Gemini and the Gemini chatbot feature in Search by default for children under 13 without adequately notifying parents and schools or getting their consent.",
       "It alleges Google gave children the teen version of Gemini in May 2025 \"without including any additional safeguards,\" after ignoring warnings from employees.",
       "According to the complaint, Google's own testing showed that version \"would allow them to seek and get information on such topics as vaping and sexual encounters.\"",
-      "Besides the $1 billion penalty, the order would require a chatbot-free search option for under-13s, a parental Gemini switch, deletion of children's Gemini data unless parents were notified and consented to keeping it or schools manage deletion, and a COPPA program."
+      "Besides the $1 billion penalty, the order would require a chatbot-free search option for under-13s, a parental Gemini switch, deletion of personal information collected from children through Gemini unless parents were notified and consented to keeping it or schools manage deletion, and a COPPA program."
     ],
     "evidence": "Regulator's press release on a complaint and agreed settlement. The FTC calls the penalty the largest ever obtained for a violation of the Children's Online Privacy Protection Rule.",
     "uncertain": "The order has force of law only once a judge approves and signs it. The allegations are the FTC's, and the release carries no statement from Google.",
@@ -18548,12 +18548,12 @@
     "happened": "Representative Greg Landsman (D-OH) introduced the Federal AI Regulator Act on December 16, 2026. It is a proposal and has not passed.",
     "keyPoints": [
       "An independent commission of five Senate-confirmed members would oversee registration and evaluation of AI models and decide which pose risks to national security, economic security, or public health and safety.",
-      "The commission would review and license new frontier AI models, set benchmarks for safety and efficacy, and could revoke licenses from dangerous models.",
-      "All general purpose AI models would have to be registered with the commission, and violations could bring penalties of up to $10,000,000.",
+      "The release says the commission would review and license new frontier AI models, set benchmarks for safety and efficacy, and could revoke licenses from dangerous models.",
+      "It says all general purpose AI models would have to be registered with the commission, and violations could bring penalties of up to $10,000,000.",
       "The release says: \"Just like the FDA oversees the safety and efficacy of our medicines, we need a similar agency to make sure AI is developed and released safely.\""
     ],
     "evidence": "Lawmaker's press release announcing a bill, with draft text linked. It describes the bill's aims; the bill has not been voted on.",
-    "uncertain": "The release gives no bill number.",
+    "uncertain": "The release gives no bill number. The draft text it links requires registration before a model is made public and review of models with systemic risk before public access.",
     "source": "Office of Rep. Greg Landsman · Press release",
     "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency"
   },
