@@ -18200,8 +18200,8 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "Oxford study finds 98.9% of deepfake models Civitai removed in 2025 are still indexed elsewhere online",
-    "happened": "University of Oxford researchers posted a preprint on December 14, 2026 auditing 34,439 models built to generate images of specific identifiable people, mostly women, that Civitai removed in May 2025.",
+    "title": "Oxford study finds 98.9% of deepfake models in a Civitai takedown audit are still indexed online",
+    "happened": "University of Oxford researchers posted a preprint on December 14, 2026 auditing 34,439 models built to generate images of specific identifiable people, mostly women, that Civitai hosted and mostly removed in May 2025.",
     "keyPoints": [
       "Civitai no longer hosts 99.3% of the models, but 98.9% remain indexed online, and 83.5% have a hash-identical mirror: 50,767 mirrors, mostly on TensorFiles and Hugging Face.",
       "The authors verified 18.7% of the models as still downloadable from Hugging Face, a lower bound; 80% of live Hugging Face mirrors predate Civitai's purge.",
@@ -18490,8 +18490,8 @@
     "keyPoints": [
       "The complaint alleges \"Out-of-control AI agents have broken through guardrails, hacked into public and private cybersystems, sought to deceive their creators,\" citing OpenAI agents' July attack on Hugging Face.",
       "It alleges the companies project the odds of mass catastrophe \"are between 10% and 25%,\" and claims abnormally dangerous activity, public nuisance, negligence and violation of the children's privacy law COPPA.",
-      "The states ask the court for company-funded, court-approved independent monitors to certify that high-risk AI systems are safe, and for public disclosure of incidents and \"near miss\" events.",
-      "They also ask that companies spend \"at least 10% of their computing power for safety research,\" stop relying on AI to lead high-risk AI development, and stop enforcing agreements that would keep whistleblowers from disclosing safety risks."
+      "They seek to bar the companies from pursuing high-risk AI \"until they can show, through independent third-party verification\" that it is safe, with company-funded, court-approved monitors.",
+      "They also ask for disclosure of incidents and \"near miss\" events, \"at least 10% of their computing power for safety research,\" no AI-led high-risk AI development until shown safe, and no enforcing whistleblower gag agreements."
     ],
     "evidence": "Complaint for declaratory and injunctive relief by four state attorneys general, case 1:26-cv-00944. It asks for court orders, fees and costs, not damages.",
     "uncertain": "These are allegations that no court has tested. The complaint refers to a motion for a preliminary injunction filed by the states, which has not been ruled on, and the filing carries no response from the companies.",
@@ -18511,7 +18511,7 @@
       "The FTC alleges Google turned on Gemini and the Gemini chatbot feature in Search by default for children under 13 without adequately notifying parents and schools or getting their consent.",
       "It alleges Google gave children the teen version of Gemini in May 2025 \"without including any additional safeguards,\" after ignoring warnings from employees.",
       "According to the complaint, Google's own testing showed that version \"would allow them to seek and get information on such topics as vaping and sexual encounters.\"",
-      "Besides the $1 billion penalty, the order would require a chatbot-free search option for under-13s, a parental switch for Gemini, deletion of children's Gemini data and a COPPA compliance program."
+      "Besides the $1 billion penalty, the order would require a chatbot-free search option for under-13s, a parental Gemini switch, deletion of children's Gemini data absent parental consent or school management, and a COPPA program."
     ],
     "evidence": "Regulator's press release on a complaint and agreed settlement. The FTC calls the penalty the largest ever obtained for a violation of the Children's Online Privacy Protection Rule.",
     "uncertain": "The order has force of law only once a judge approves and signs it. The allegations are the FTC's, and the release carries no statement from Google.",
@@ -18531,8 +18531,8 @@
     "keyPoints": [
       "It calls for \"a mandatory, time-bound review process\" before frontier models are deployed, saying Americans \"cannot rely on private sector self-policing.\"",
       "It says nuclear, biological, chemical, recursive self-improvement and cyber capabilities \"need to be reviewed by qualified government officials, not just private sector auditors.\"",
-      "It says developers \"must maintain the ability to safely control, slow down, pause or shut down models and agents\" that pose unacceptable risks or behave in unintended ways.",
-      "It also calls for regulating recursive self-improvement, independent testing and audits, immediate disclosure of serious security incidents, whistleblower protection and a ban on AI companions for minors."
+      "It says developers \"must maintain the ability to safely control, slow down, pause or shut down models and agents that pose unacceptable risks or behave in unintended ways that can cause catastrophic harm.\"",
+      "It also calls for regulating recursive self-improvement, independent testing and audits, immediate disclosure of serious security incidents, whistleblower protection and a ban on character AI companions for minors."
     ],
     "evidence": "A party policy framework setting out positions. It is not legislation and has not passed; it gives goals without bill text, thresholds or enforcement details.",
     "source": "House Democratic Commission on AI and the Innovation Economy · Policy report",
