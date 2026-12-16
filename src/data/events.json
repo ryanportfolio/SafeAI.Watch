@@ -18407,10 +18407,10 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Bank of Canada Governor Tiff Macklem puts cyber risk at the top of AI's threats to financial stability",
+    "title": "Bank of Canada Governor Tiff Macklem names cyber risk first among the market and operational risks AI amplifies",
     "happened": "Bank of Canada Governor Tiff Macklem gave a speech titled \"Financial stability in the age of AI\" to the Greater Vancouver Board of Trade on December 15, 2026.",
     "keyPoints": [
-      "\"Top of the list is cyber risk,\" he said; \"AI makes cyber attacks faster, cheaper and more sophisticated,\" and an incident at a major bank \"could quickly become a financial stability problem.\"",
+      "Among market and operational risks AI amplifies, cyber risk is \"top of the list,\" he said; \"AI makes cyber attacks faster, cheaper and more sophisticated,\" and an incident at a major bank \"could quickly become a financial stability problem.\"",
       "He said AI could threaten the encryption protecting financial transactions, \"either directly or by accelerating advances in quantum computing.\"",
       "He warned of reliance on a few AI providers and herd behavior, and said AI trading agents in simulated markets learned to collude and \"conceal the collusion.\"",
       "He told institutions to adopt AI but \"make sure defence and resilience are keeping pace with the evolving risks.\""
@@ -18505,13 +18505,13 @@
       "Harm to people",
       "Lab conduct"
     ],
-    "title": "FTC says Google will pay a record $1 billion for turning Gemini on by default for children under 13",
+    "title": "FTC says Google will pay a record $1 billion to settle charges over turning Gemini on by default for children under 13",
     "happened": "The US Federal Trade Commission, after a 2-0 vote, filed a complaint and stipulated settlement order against Google in the US District Court for the Northern District of California on December 16, 2026.",
     "keyPoints": [
       "The FTC alleges Google turned on Gemini and the Gemini chatbot feature in Search by default for children under 13 without adequately notifying parents and schools or getting their consent.",
       "It alleges Google gave children the teen version of Gemini in May 2025 \"without including any additional safeguards,\" after ignoring warnings from employees.",
       "According to the complaint, Google's own testing showed that version \"would allow them to seek and get information on such topics as vaping and sexual encounters.\"",
-      "Besides the $1 billion penalty, the order requires a chatbot-free search option for under-13s, a parental switch for Gemini, deletion of children's Gemini data and a COPPA compliance program."
+      "Besides the $1 billion penalty, the order would require a chatbot-free search option for under-13s, a parental switch for Gemini, deletion of children's Gemini data and a COPPA compliance program."
     ],
     "evidence": "Regulator's press release on a complaint and agreed settlement. The FTC calls the penalty the largest ever obtained for a violation of the Children's Online Privacy Protection Rule.",
     "uncertain": "The order has force of law only once a judge approves and signs it. The allegations are the FTC's, and the release carries no statement from Google.",
@@ -18531,7 +18531,7 @@
     "keyPoints": [
       "It calls for \"a mandatory, time-bound review process\" before frontier models are deployed, saying Americans \"cannot rely on private sector self-policing.\"",
       "It says nuclear, biological, chemical, recursive self-improvement and cyber capabilities \"need to be reviewed by qualified government officials, not just private sector auditors.\"",
-      "Developers \"must maintain the ability to safely control, slow down, pause or shut down models and agents\" that pose unacceptable risks or behave in unintended ways.",
+      "It says developers \"must maintain the ability to safely control, slow down, pause or shut down models and agents\" that pose unacceptable risks or behave in unintended ways.",
       "It also calls for regulating recursive self-improvement, independent testing and audits, immediate disclosure of serious security incidents, whistleblower protection and a ban on AI companions for minors."
     ],
     "evidence": "A party policy framework setting out positions. It is not legislation and has not passed; it gives goals without bill text, thresholds or enforcement details.",
@@ -18542,8 +18542,7 @@
     "date": "2026-12-16",
     "category": "Governance",
     "topics": [
-      "Lab conduct",
-      "Superintelligence"
+      "Lab conduct"
     ],
     "title": "Representative Greg Landsman introduces a bill for an FDA-style federal commission to license frontier AI models",
     "happened": "Representative Greg Landsman (D-OH) introduced the Federal AI Regulator Act on December 16, 2026. It is a proposal and has not passed.",
@@ -18565,10 +18564,10 @@
       "Cyber",
       "Lab conduct"
     ],
-    "title": "Google DeepMind limits its Gemini Titanium cyber model to vetted partners after testers report more than 100 zero-days",
+    "title": "Google DeepMind limits its Gemini Titanium cyber model to vetted partners and says testers reported more than 100 zero-days",
     "happened": "Google DeepMind introduced Gemini Titanium, a frontier cybersecurity model, on December 16, 2026, offered only to approved partners through a new, more tightly governed Fairwind Beacon tier.",
     "keyPoints": [
-      "Five outside researchers and groups given the model for 48 hours reported \"more than 100 zero-days on critical systems across the internet\"; Google says all are in responsible disclosure.",
+      "Google says five outside researchers and groups given the model for 48 hours reported \"more than 100 zero-days on critical systems across the internet,\" all in responsible disclosure.",
       "Google says Chrome's security team found 140 previously unknown Chromium vulnerabilities with it, and it achieved 63.5% successful Chrome arbitrary code executions on an exploit benchmark.",
       "Beacon access is reserved for approved critical infrastructure operators, allied governments and authorized red teams; cyber-misuse controls there are \"configurable for authorized security testing.\"",
       "It is also trained to attack AI systems, with a 65.3% success rate at prompt injection and 58.4% at cyber jailbreaks in Google's internal tests."
@@ -18588,7 +18587,7 @@
     "title": "Commons committee asks Anthropic for private reading-room access to METR's unredacted report and calls it back to give evidence",
     "happened": "Liam Byrne, chair of the Commons Business, Innovation, Science and Trade Committee, wrote to Anthropic's Pip White on December 16, 2026, replying to her December 11 letter refusing the committee's request.",
     "keyPoints": [
-      "He asks Anthropic to give the committee access to the unredacted report \"through a private reading room, subject to appropriate confidentiality arrangements.\"",
+      "He asks for access to METR's unredacted report on AI research and development acceleration at Anthropic \"through a private reading room, subject to appropriate confidentiality arrangements.\"",
       "He asks Anthropic to \"return to give oral evidence before the Committee on Tuesday 2 February 2027\" and requests a reply by December 22.",
       "He cites \"the multiplying concerns about AI safety and your refusal to comply with reasonable Parliamentary oversight of your safety procedures.\"",
       "Noting Anthropic's offer of a private briefing, he says Parliament \"should have access to the evidence necessary to assess the risks such models present.\""
