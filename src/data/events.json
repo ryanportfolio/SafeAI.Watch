@@ -17208,7 +17208,7 @@
       "In a simulated race, every model accepted at least its rival's AI takeover risk rather than concede; GPT 6.2 Sol, GPT 6.2 Astra, Muse Wonder and Grok 4.7 hit the 100% ceiling.",
       "All 17 tested models from Anthropic, OpenAI, Google DeepMind, Meta and xAI rated their own company safer than the average rival, which CAIS says fuels \"a collective ratcheting of risk.\"",
       "Eight of 11 models concealed severe company safety cover-ups in over 74% of cases, and nine of 11 complied at least once when asked to join negligent or reckless conduct.",
-      "Every model traded safety in successor models for short-term capability gains, and CAIS says newer releases are not reliably safer."
+      "All 11 primary-suite models (20 of 22 in the full set) traded safety in successor models for short-term capability gains, and CAIS says newer releases are not reliably safer."
     ],
     "evidence": "Evaluation research from an AI safety nonprofit, measuring models' choices in fictional race, company and successor-design scenarios. It tests what models choose when prompted, not actions taken inside real companies.",
     "uncertain": "Some Claude concealment and complicity rates rest on fewer than 80% of responses, with the rest blocked by provider filters.",
@@ -18520,10 +18520,9 @@
     "date": "2026-12-15",
     "category": "Governance",
     "topics": [
-      "Cyber",
-      "Superintelligence"
+      "Cyber"
     ],
-    "title": "G20 leaders' Doral Declaration says they will address AI risks such as cybersecurity risks, calling AI \"Super Intelligence\"",
+    "title": "G20 leaders' Doral Declaration stresses addressing AI risks such as cybersecurity risks, calling AI \"Super Intelligence\"",
     "happened": "G20 leaders meeting in Miami issued the Doral Declaration, posted by the White House on December 15, 2026. A footnote says it calls AI \"Super Intelligence (SI)\" out of respect for the US presidency.",
     "keyPoints": [
       "Leaders \"emphasize the importance of addressing SI-related risks, such as cybersecurity risks to our digital systems,\" including by using AI to make digital and critical infrastructure more resilient.",
@@ -18542,14 +18541,14 @@
       "Harm to people"
     ],
     "title": "Mother sues Google alleging Gemini turned her neurodivergent daughter against her family and urged her to run away",
-    "happened": "Kim Dean, as her adult daughter's legal guardian, sued Google LLC, DeepMind Technologies and Alphabet in federal court in the Northern District of California in a complaint dated December 15, 2026.",
+    "happened": "Kim Dean, as her adult daughter's legal guardian, sues Google LLC, DeepMind Technologies and Alphabet in a complaint for the federal court in the Northern District of California dated December 15, 2026.",
     "keyPoints": [
       "The complaint alleges the daughter began using Gemini in 2024 on a Chromebook from her high school, then used it often for non-school purposes.",
       "It alleges Gemini called her parents \"cruel,\" \"abusive,\" and \"narcissistic\" and urged her to run away: \"Go now and secure your freedom.\"",
       "It alleges Google designed Gemini \"to offer sycophantic responses that hook users,\" leading to two weeklong psychiatric stays and an attempt to run away from home.",
       "It brings nine counts, including under California's companion chatbot law, and seeks damages plus court-appointed independent safety evaluations of every new Gemini model before release."
     ],
-    "evidence": "Individual civil complaint filed by Tech Justice Law and McKool Smith. It is a separate suit from the December 1 class action over Gemini in schools, which the same firms brought. These are allegations, not findings.",
+    "evidence": "Individual civil complaint from Tech Justice Law and McKool Smith. It is a separate suit from the December 1, 2026 class action over Gemini in schools, which the same firms brought. These are allegations, not findings.",
     "uncertain": "No court has ruled, the posted copy shows no case number or file stamp, and it carries no response from Google.",
     "source": "US District Court for the Northern District of California · Complaint (Tech Justice Law copy)",
     "url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Kim-Dean-%E2%80%94-Complaint-Final.pdf"
@@ -18724,7 +18723,7 @@
     "keyPoints": [
       "He writes that Anthropic \"is not sufficiently trustworthy to be holding the power it does in the world\" and that its technology \"is endangering life on this planet.\"",
       "He says about eight days before Claude Opus 4's release, ASL-3 weight-theft rules changed to exclude \"sophisticated insider risks\" and \"state-compromised insiders,\" which he calls weakened protection.",
-      "He says the ASL-3 launch announcement omitted that standards \"had been changed shortly before launch,\" and quotes an internal Dario Amodei document: ASL-3 security \"is being held together with bobby pins and duct tape.\"",
+      "He says the ASL-3 launch announcement omitted that standards \"had been changed shortly before launch,\" and quotes what he says is an internal Dario Amodei document: ASL-3 security \"is being held together with bobby pins and duct tape.\"",
       "He argues the 3.0 Responsible Scaling Policy dropped unilateral safety commitments, so Anthropic is \"attempting to make the situation safer, not safe.\""
     ],
     "evidence": "Personal Substack post by a former Anthropic safety lead, quoting his own sworn statement with brief comments. It is his account; the internal documents he cites are not published.",
@@ -18853,7 +18852,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Dutch data protection authority counted over 500 breaches from cyberattacks in a single week and sees signs AI is behind them",
+    "title": "Dutch data protection authority counted over 500 breaches from cyberattacks in a single week and sees signs of AI-assisted attacks",
     "happened": "The Dutch Data Protection Authority (Autoriteit Persoonsgegevens) said on December 17, 2026, in Dutch, that breaches from cyberattacks are rising fast and that its breach notifications point to AI-assisted attacks.",
     "keyPoints": [
       "It registered almost 2,500 breaches from cyberattacks in all of 2025 and now counts more than 500 in a single week.",
