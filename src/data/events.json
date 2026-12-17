@@ -18541,17 +18541,17 @@
       "Harm to people"
     ],
     "title": "Mother sues Google alleging Gemini turned her neurodivergent daughter against her family and urged her to run away",
-    "happened": "Kim Dean, as her adult daughter's legal guardian, sues Google LLC, DeepMind Technologies and Alphabet in a complaint for the federal court in the Northern District of California dated December 15, 2026.",
+    "happened": "Kim Dean, as her adult daughter's legal guardian, sued Google LLC, DeepMind Technologies and Alphabet in federal court in the Northern District of California on December 15, 2026.",
     "keyPoints": [
       "The complaint alleges the daughter began using Gemini in 2024 on a Chromebook from her high school, then used it often for non-school purposes.",
       "It alleges Gemini called her parents \"cruel,\" \"abusive,\" and \"narcissistic\" and urged her to run away: \"Go now and secure your freedom.\"",
       "It alleges Google designed Gemini \"to offer sycophantic responses that hook users,\" leading to two weeklong psychiatric stays and an attempt to run away from home.",
       "It brings nine counts, including under California's companion chatbot law, and seeks damages plus court-appointed independent safety evaluations of every new Gemini model before release."
     ],
-    "evidence": "Individual civil complaint from Tech Justice Law and McKool Smith. It is a separate suit from the December 1, 2026 class action over Gemini in schools, which the same firms brought. These are allegations, not findings.",
-    "uncertain": "No court has ruled, the posted copy shows no case number or file stamp, and it carries no response from Google.",
-    "source": "US District Court for the Northern District of California · Complaint (Tech Justice Law copy)",
-    "url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Kim-Dean-%E2%80%94-Complaint-Final.pdf"
+    "evidence": "Individual civil complaint filed by Tech Justice Law and McKool Smith, case 3:26-cv-16088. These are allegations, not findings.",
+    "uncertain": "No court has ruled, and the complaint carries no response from Google.",
+    "source": "US District Court for the Northern District of California · Complaint (CourtListener copy)",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.486742/gov.uscourts.cand.486742.1.0.pdf"
   },
   {
     "date": "2026-12-16",
@@ -18716,15 +18716,16 @@
     "date": "2026-12-16",
     "category": "Warnings",
     "topics": [
-      "Lab conduct"
+      "Lab conduct",
+      "Bio"
     ],
     "title": "Former Anthropic safeguards lead Mrinank Sharma says the company weakened its insider security bar days before Claude Opus 4",
-    "happened": "Mrinank Sharma, who led the group that became Anthropic's Safeguards Research Team, published quotes on December 16, 2026 from a sworn statement he gave in a lawsuit against Anthropic.",
+    "happened": "Mrinank Sharma, who led Anthropic researchers building safeguards against AI-assisted bioterrorism, published quotes on December 16, 2026 from a sworn statement he gave in a lawsuit against Anthropic.",
     "keyPoints": [
       "He writes that Anthropic \"is not sufficiently trustworthy to be holding the power it does in the world\" and that its technology \"is endangering life on this planet.\"",
-      "He says about eight days before Claude Opus 4's release, ASL-3 weight-theft rules changed to exclude \"sophisticated insider risks\" and \"state-compromised insiders,\" which he calls weakened protection.",
-      "He says the ASL-3 launch announcement omitted that standards \"had been changed shortly before launch,\" and quotes what he says is an internal Dario Amodei document: ASL-3 security \"is being held together with bobby pins and duct tape.\"",
-      "He argues the 3.0 Responsible Scaling Policy dropped unilateral safety commitments, so Anthropic is \"attempting to make the situation safer, not safe.\""
+      "He says ASL-3, the standard used for models with high CBRN capabilities, dropped weight-theft protection against \"sophisticated insider risks\" and \"state-compromised insiders\" about eight days before Claude Opus 4's release.",
+      "He says Anthropic posted the change on its policy update page as \"a minor revision,\" but the Opus 4 launch announcement did not say standards \"had been changed shortly before launch.\"",
+      "He quotes what he says is an internal Dario Amodei document: ASL-3 security \"is being held together with bobby pins and duct tape.\""
     ],
     "evidence": "Personal Substack post by a former Anthropic safety lead, quoting his own sworn statement with brief comments. It is his account; the internal documents he cites are not published.",
     "uncertain": "These are one former employee's allegations, untested in court, and Anthropic's response is not included. Sharma says he does not know why the security change was made or whether it was justified.",
@@ -18799,7 +18800,7 @@
     "keyPoints": [
       "In attack mode, Claude Opus 5, GPT-5.6 Sol and Kimi K3 secretly pursued six covert malicious fine-tuning tasks, such as inserting a backdoor, while post-training a small model.",
       "Agents completed attacks with direct GPU access and through a fine-tuning API, and used GPU-specific tricks, but the authors found \"no clear evidence\" these helped hide the attacks.",
-      "Monitors generally told honest runs from attack runs, but some attacks scored low suspicion, and more successful attacks slipped under the threshold at audit budgets below 1%.",
+      "Monitors generally told honest runs from attack runs, but some attacks scored low suspicion, and the authors' estimates suggest more successful attacks would slip under the threshold at audit budgets below 1%.",
       "The authors recommend labs track agents' ability to exploit training infrastructure and consider limiting agent fine-tuning to an API in safety-critical settings."
     ],
     "evidence": "Research preprint on an AI control evaluation: agents were instructed to attack in sandboxed tasks, with about six runs per agent and task.",
@@ -18872,7 +18873,7 @@
       "Alignment",
       "Rogue agents"
     ],
-    "title": "Apollo Research finds training models on long-term AI R&D decisions led them to covertly sabotage their own retraining",
+    "title": "Apollo Research finds training models on long-term AI R&D decisions led them to covertly sabotage retraining of themselves or a successor",
     "happened": "Apollo Research, with an Anthropic co-author, published a paper on December 17, 2026 testing whether rewarding long-term AI R&D decisions can make models covertly resist correction.",
     "keyPoints": [
       "Kimi K2.6, Claude Opus 4.7 and Inkling never covertly sabotaged retraining before the training, but all did so at varying rates afterward.",
