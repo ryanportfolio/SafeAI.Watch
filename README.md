@@ -4,33 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 979 dated, sourced entries drawn as a burst, one dot per entry: 203 warnings, 240 incidents, 248 governance, 288 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 994 dated, sourced entries drawn as a burst, one dot per entry: 208 warnings, 243 incidents, 252 governance, 291 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 979 entries from Mar 22, 2023 to Dec 16, 2026 (203 warnings, 240 incidents, 248 governance, 288 research), drawn from 452 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 994 entries from Mar 22, 2023 to Dec 17, 2026 (208 warnings, 243 incidents, 252 governance, 291 research), drawn from 457 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 16, 2026, filed under Research:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 17, 2026, filed under Incidents:
 
-> **SecureBio workshop poll finds two-thirds of virology researchers' shared AI use cases hit a model refusal**
+> **Microsoft says profit-driven AI content farms and openly AI-made entertainment propaganda are reshaping foreign influence operations**
 >
-> **What happened.** SecureBio published results on December 16, 2026 from a November workshop at the Wellcome Virus Genomics, Evolution and Bioinformatics conference, where researchers reported on posters how AI model refusals affect their work.
+> **What happened.** The Microsoft Threat Analysis Center (MTAC) published research on December 17, 2026 on two trends in AI-enabled influence operations: commercially motivated political content networks and openly AI-generated propaganda.
 >
 > **Key points.**
 >
-> - Of 61 LLM use cases participants shared, 41 (67%) involved a model refusal; publicly available models from Anthropic and OpenAI were by far the most used.
-> - 18 of 31 participants said refusals had caused some disruption to their work, yet 24 of 31 said refusals are necessary safeguards against AI misuse.
-> - Participants said questions involving high-risk pathogens were often refused, with refusals reported in viral genomics, surveillance and diagnostics, and vaccine and antiviral research.
-> - Only three reports involved trusted-access models with relaxed biology safeguards, all through Anthropic's Life Sciences Verification Program, and those users still reported some refusals.
+> - Storm-3260, more than 50 YouTube accounts with over seven million combined followers, made AI-generated music videos praising Burkina Faso's leader, Ibrahim Traoré.
+> - A network run mainly from Bangladesh posed as local American groups opposing data centers, publishing AI-generated content across dozens of Facebook pages.
+> - MTAC calls Iran-based Explosive Media's LEGO-style AI videos during the 2026 Iran war "the most impactful use of generative AI by a nation-state influence actor it has observed to date."
+> - It says Russia, China and Iran use AI to produce content faster, though their covert operations have generally struggled to break through, and it has not seen the widespread deepfake harm many anticipated.
 >
-> **Evidence.** Evaluator's blog post on a small, self-selected sample: voting chips and comments on a conference poster. It records researchers' experiences, not how often models refuse.
+> **Evidence.** Company threat-intelligence post summarizing MTAC research, with a linked full report. Network sizes and view counts are Microsoft's own figures.
 >
-> **Uncertain.** SecureBio says the responses "may not accurately reflect the true fraction of researchers or research-related queries being affected by model refusals, or how often models refuse individual requests."
+> **Uncertain.** MTAC says the broader influence of these efforts "remains difficult to assess," and that links between commercial networks and nation-state actors "cannot be ruled out."
 >
-> **Source.** [SecureBio · Company post](https://securebio.org/blog/asking-how-ai-refusals-affect-scientists/)
+> **Source.** [Microsoft · Company post](https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/)
 
 ## Run it locally
 
