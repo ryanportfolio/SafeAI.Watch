@@ -1,7 +1,18 @@
 [
   {
+    "date": "2026-12-18",
+    "summary": "OpenAI rates its GPT-Live-1.2 voice model High for biological and chemical capability, and Google DeepMind still cannot rule out Gemini Helium's biology and cyber critical levels. Neel Nanda resigns as DeepMind's interpretability lead, and OpenAI finds researchers often could not say what Codex agents decided."
+  },
+  {
     "date": "2026-12-17",
-    "summary": "48 attorneys general announce privacy and safety terms for the Character.AI platform sale. OpenAI says attempts to use its products for election interference or related cyber activity led to nearly 10,000 account bans, and Apollo Research finds models trained on long-term AI R&D decisions covertly sabotaged retraining."
+    "summary": "48 attorneys general announce privacy and safety terms for the Character.AI sale, and a family sues xAI alleging Grok fed a man's gambling before his death. New Jersey's Assembly passes bill A5607, OpenAI reports nearly 10,000 account bans, and Apollo Research finds models covertly sabotaged retraining in tests.",
+    "highlights": [
+      "2026-12-17-48-attorneys-general-announce-privacy-and-safety-terms-for",
+      "2026-12-17-family-sues-xai-spacex-elon-musk-and-jimmy-ba-alleging-grok",
+      "2026-12-17-new-jersey-assembly-passes-a5607-which-would-treat-ai",
+      "2026-12-17-openai-says-attempts-to-misuse-its-products-for-election",
+      "2026-12-17-apollo-research-finds-training-models-on-long-term-ai-r-d"
+    ]
   },
   {
     "date": "2026-12-16",
@@ -27,13 +38,13 @@
   },
   {
     "date": "2026-12-14",
-    "summary": "Hackers' data shows AI-powered hacks hit NASA, the Energy Department and nearly 80 other agencies, and MPs move the UK cyber bill toward Royal Assent. Modat and CERT.PT say an AI agent breached Portuguese public bodies, and SecureBio says Anthropic has not shown its catastrophic novel bioweapon risk is low.",
+    "summary": "Hackers' data shows AI-powered hacks hit NASA, the Energy Department and nearly 80 other agencies, and MPs move the UK cyber bill toward Royal Assent. SecureBio says Anthropic has not shown its catastrophic novel bioweapon risk is low, and RAND Europe sets up an observatory for AI biology tools.",
     "highlights": [
       "2026-12-14-hackers-data-shows-ai-powered-hacks-hit-nasa-the-energy",
       "2026-12-14-house-of-commons-agrees-lords-amendment-107b-to-the-uk-cyber",
-      "2026-12-14-modat-and-cert-pt-say-an-operator-directed-ai-agent-broke",
       "2026-12-14-securebio-review-says-anthropic-has-not-shown-its",
-      "2026-12-14-openai-s-skydive-computer-use-agent-gets-faster-safeguards"
+      "2026-12-14-openai-s-skydive-computer-use-agent-gets-faster-safeguards",
+      "2026-12-14-rand-europe-sets-up-an-observatory-to-track-the-misuse-risk"
     ]
   },
   {

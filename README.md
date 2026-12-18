@@ -4,33 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 994 dated, sourced entries drawn as a burst, one dot per entry: 208 warnings, 243 incidents, 252 governance, 291 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1012 dated, sourced entries drawn as a burst, one dot per entry: 209 warnings, 248 incidents, 256 governance, 299 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 994 entries from Mar 22, 2023 to Dec 17, 2026 (208 warnings, 243 incidents, 252 governance, 291 research), drawn from 457 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1012 entries from Mar 22, 2023 to Dec 18, 2026 (209 warnings, 248 incidents, 256 governance, 299 research), drawn from 464 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 17, 2026, filed under Incidents:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 18, 2026, filed under Warnings:
 
-> **Microsoft says profit-driven AI content farms and openly AI-made entertainment propaganda are reshaping foreign influence operations**
+> **Neel Nanda resigns as Google DeepMind's interpretability lead and says AI development must slow now**
 >
-> **What happened.** The Microsoft Threat Analysis Center (MTAC) published research on December 17, 2026 on two trends in AI-enabled influence operations: commercially motivated political content networks and openly AI-generated propaganda.
+> **What happened.** Neel Nanda, who led Google DeepMind's interpretability team, announced his resignation in a Guardian opinion essay on December 18, 2026, and said he is joining the evaluator METR.
 >
 > **Key points.**
 >
-> - Storm-3260, more than 50 YouTube accounts with over seven million combined followers, made AI-generated music videos praising Burkina Faso's leader, Ibrahim Traoré.
-> - A network run mainly from Bangladesh posed as local American groups opposing data centers, publishing AI-generated content across dozens of Facebook pages.
-> - MTAC calls Iran-based Explosive Media's LEGO-style AI videos during the 2026 Iran war "the most impactful use of generative AI by a nation-state influence actor it has observed to date."
-> - It says Russia, China and Iran use AI to produce content faster, though their covert operations have generally struggled to break through, and it has not seen the widespread deepfake harm many anticipated.
+> - He writes that "AI development is going too fast" and he does not expect interpretability to be ready in time, so he is "shifting my focus to buying the world time."
+> - He estimates "six to 12 months until chain of thought stops being a reliable source of safety," as smarter models need not reveal intent aloud.
+> - He says "the incentives are broken, motivated reasoning is rife, and everyone wants to win," and that the problem is "endemic to the whole industry."
+> - He writes that "Governments must step in and ensure AI proceeds at a safe pace," calling proposed California compute caps and internal deployment lag a step in the right direction.
 >
-> **Evidence.** Company threat-intelligence post summarizing MTAC research, with a linked full report. Network sizes and view counts are Microsoft's own figures.
+> **Evidence.** Signed opinion essay by a senior safety researcher leaving a frontier lab. It is an argument and his own estimate, not new published research.
 >
-> **Uncertain.** MTAC says the broader influence of these efforts "remains difficult to assess," and that links between commercial networks and nation-state actors "cannot be ruled out."
->
-> **Source.** [Microsoft · Company post](https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/)
+> **Source.** [The Guardian · Opinion essay](https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development)
 
 ## Run it locally
 
