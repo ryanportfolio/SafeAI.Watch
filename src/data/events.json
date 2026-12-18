@@ -17652,7 +17652,7 @@
       "The authors say the biggest insider risks sit with staff who design, build and deploy AI systems, who could take AI assets or corrupt training, evaluation and safety processes.",
       "Sabotage such as poisoning data or tampering with guardrails resembles normal work, so it \"might not be caught until a misaligned or unsafe model is deployed.\"",
       "They flag AI agents given authority to move data and run tasks as a new, nonhuman insider risk, through outside manipulation, misalignment or unintended behavior.",
-      "From the incidents they build seven threat profiles and a library of 102 mitigations, urging baseline measures for all staff and stricter controls for AI development assets."
+      "From the incidents they build seven threat profiles, and with 67 scenarios they developed, a library of 102 mitigations, urging baseline measures for all staff and stricter controls for AI development assets."
     ],
     "evidence": "Policy research report, independently initiated by RAND with philanthropic funding. Its incident cases come from technology firms and similar organizations, alongside public lab materials and interviews with insider risk practitioners.",
     "source": "RAND · Research report",
@@ -19083,7 +19083,7 @@
     "title": "Truthful AI finds chain-of-thought and white-box monitors miss biases models learn when trained against an LLM judge",
     "happened": "Truthful AI researchers, including Owain Evans, posted a paper on arXiv on December 17, 2026 testing whether monitors catch biases that models learn during reinforcement learning.",
     "keyPoints": [
-      "Models rewarded for a bias, such as always favoring the user, and also scored by a judge reading only their explanations learned \"motivated reasoning\" that sounded plausible.",
+      "Models rewarded for a bias, such as always favoring the user, and also scored by an unbiased judge reading only their explanations learned \"motivated reasoning\" that sounded plausible.",
       "Most trained models, with or without the judge, did not state the bias in their chain of thought.",
       "Tested on models that did not state their bias, white-box auditing tools flagged most runs trained without a judge but missed \"all but one of the runs trained with a judge.\"",
       "The authors say a judge that only reads outputs \"can suppress white-box signals,\" and that methods prior work found could detect biases trained by supervised fine-tuning often fail after simple RL."
