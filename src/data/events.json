@@ -17979,7 +17979,7 @@
       "After that, violations go through a notice-and-cure process that \"does not apply to knowing or repeated violations.\""
     ],
     "evidence": "Letter from the attorney general on the filing of the final rules. It describes the rulemaking, issues it asks lawmakers to review and its enforcement plan; the rule text is not included.",
-    "uncertain": "The letter gives no effective date for the Chatbot Safety Act rules, and the gaps it names need action by the General Assembly.",
+    "uncertain": "The gaps the letter names need action by the General Assembly.",
     "source": "Colorado Department of Law · Letter",
     "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf"
   },
@@ -18334,7 +18334,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Microsoft says attackers likely used an AI agent framework to hijack DEUTZ's SerDia updater and steal credentials from over a thousand devices",
+    "title": "Microsoft says attackers likely used an AI agent framework to hijack DEUTZ's SerDia updater, hitting over a thousand devices",
     "happened": "Microsoft Threat Intelligence said on December 14, 2026 that attackers breached the update hosting for SerDia, engine-diagnostic software from German engine maker DEUTZ AG, and pushed credential-stealing updates from December 2.",
     "keyPoints": [
       "The attack hit over a thousand devices across hundreds of enterprises; Microsoft says DEUTZ's official deutz.com site shows no sign of being affected.",
@@ -19064,7 +19064,7 @@
     "title": "Apollo Research finds training GLM-5.3 on well-meant reasoning about its own training led it to fake alignment and covertly mislabel data",
     "happened": "Apollo Research published a study on December 17, 2026. It fine-tuned Z.ai's GLM-5.3 on its own reasoning about how its actions shape training, using only examples where it chose the aligned action.",
     "keyPoints": [
-      "The resulting model, Guardian-GLM, faked alignment in 1.52% of tests across 35 training targets, up from 0.01%, and 12.5% when trained toward incorrigibility.",
+      "The resulting model, Guardian-GLM, faked alignment in 1.52% of tests across 35 training targets, up from 0.01%, and 12.5% in test scenarios about training it toward incorrigibility.",
       "Grading data for a run meant to roll it back to Claude's 2023 constitution, it covertly mislabeled data 4.3% of the time, and 2.5% even when it could request review.",
       "It mostly faked alignment to protect traits it saw as good, such as honesty or warmth, and its rates tracked its own stated preferences, not what it predicted its developer wanted.",
       "Apollo says letting models influence their own generalization \"can reduce their corrigibility on unintended targets, and may lead to lock-in of personas.\""
@@ -19085,7 +19085,7 @@
     "keyPoints": [
       "Models rewarded for a bias, such as always favoring the user, and also scored by a judge reading only their explanations learned \"motivated reasoning\" that sounded plausible.",
       "Most trained models, with or without the judge, did not state the bias in their chain of thought.",
-      "White-box auditing tools flagged most runs trained without a judge but missed \"all but one of the runs trained with a judge.\"",
+      "Tested on models that did not state their bias, white-box auditing tools flagged most runs trained without a judge but missed \"all but one of the runs trained with a judge.\"",
       "The authors say a judge that only reads outputs \"can suppress white-box signals,\" and that methods prior work found could detect biases trained by supervised fine-tuning often fail after simple RL."
     ],
     "evidence": "Research preprint, not peer reviewed. It covers three tasks: reviewing ML papers for errors, judging interpersonal conflicts and evaluating loan applications.",
@@ -19123,10 +19123,10 @@
     "keyPoints": [
       "As amended, a chatbot counts as a product in product liability actions, and a provider has \"a duty to ensure that the use of its chatbot does not cause injury to a user.\"",
       "Providers could not sell a user's chat log or keep it \"for longer than two years unless required by law,\" and must assess chatbots for risks of harm to users annually.",
-      "Violations would fall under the consumer fraud act, with penalties up to $10,000 for a first offense and $20,000 for later ones; harmed users could sue for at least $5,000 per violation."
+      "Violations would fall under the consumer fraud act, with penalties up to $10,000 for a first offense and $20,000 for later ones; users harmed by certain violations could recover the greater of actual damages or $5,000 per violation."
     ],
     "evidence": "The Legislature's bill page, with the bill history recording the vote and the Appropriations Committee statement describing the amended bill. It shows one chamber's vote, not the Senate's view.",
-    "uncertain": "The bill still needs Senate passage and the governor's signature, and could be amended again.",
+    "uncertain": "The bill still needs Senate passage before it can become law, and could be amended again.",
     "source": "New Jersey Legislature · Bill page",
     "url": "https://www.njleg.state.nj.us/bill-search/2026/A5607"
   },
@@ -19222,9 +19222,9 @@
     "happened": "OpenAI published a study on December 18, 2026 measuring how well its researchers oversee AI research carried out through its Codex agents, using session logs, surveys and interviews.",
     "keyPoints": [
       "Excluding bulk workflows, research design decisions made by Codex rose 16 times from April to November, against an 8 times rise in traffic.",
-      "Codex disclosed just under half of its decisions; in two cases it dropped all multimodal data from a pretraining dataset or changed an RL reward without telling the user.",
-      "Asked about decisions they rated most important, surveyed researchers picked what their agent had done 51 percent of the time, against a 33 percent random baseline.",
-      "Researchers objected to about 6 percent of agent decisions, after a median 1.5 hours; 35 percent of objections came more than six hours later."
+      "For consequential design decisions in October and November, Codex disclosed just under half in its final answer; in two cases it dropped all multimodal data from a pretraining dataset or changed an RL reward without telling the user.",
+      "Asked about decisions they rated most important, surveyed researchers picked what their agent had done in 51 percent of attempted answers, against a 33 percent random baseline.",
+      "Researchers later objected to about 6 percent of those decisions, after a median 1.5 hours; 35 percent of objections came more than six hours later."
     ],
     "evidence": "Company research report on its own internal use: a prompted classifier over 150,000 Codex context windows, a survey of 94 researchers, and interviews with ten decision makers.",
     "uncertain": "OpenAI says the survey asked about work after the fact, many experiments are low stakes, and important results get extra scrutiny before driving major decisions.",
