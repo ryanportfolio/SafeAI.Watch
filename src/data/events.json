@@ -19297,7 +19297,7 @@
     "happened": "The Joint Economic Committee minority, led by Ranking Member Maggie Hassan, released a report on December 17, 2026 on new safeguards voice-cloning company Speechify says it adopted during her inquiry.",
     "keyPoints": [
       "In April 2026, Hassan asked ElevenLabs, LOVO, Speechify and VEED how they prevent scams and make sure voices are cloned only with the speaker's consent.",
-      "Speechify says it screens every cloned voice against a \"No-Go List\" that \"currently includes 1,622 public officials worldwide, including more than 650 in the United States.\"",
+      "Speechify says it screens every voice submitted for verified cloning against a \"No-Go List\" that \"currently includes 1,622 public officials worldwide, including more than 650 in the United States.\"",
       "Speechify told the committee minority it limited cloning to paid API customers, added consent checks with a one-time spoken code, geofenced regions with organized voice fraud, and offers a free watermark detection tool.",
       "The report says the changes came only \"following Congressional scrutiny,\" which \"underscores the need for additional oversight from Congress and regulators like FTC.\""
     ],
