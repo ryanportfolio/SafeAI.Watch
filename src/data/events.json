@@ -19028,7 +19028,7 @@
       "NIST and the Energy Department would build a common framework for assessing dangerous AI capabilities, with hazard levels and stronger safeguards for more dangerous models.",
       "Federal examiners embedded at developers of the most advanced models could pause training or internal use of a model posing an urgent national security threat.",
       "A pause needs the Commerce Secretary's sign-off within 72 hours and a court's approval past 14 days; developers must report national security incidents within 24 hours.",
-      "The Defense Department would have to approve an evidence-based safety case before using AI in defense missions; contractors that knowingly hide or misrepresent risks face penalties."
+      "The Defense Department would have to approve an evidence-based safety case before using AI in high-risk defense missions; contractors that knowingly hide or misrepresent risks face penalties."
     ],
     "evidence": "Senator's press release summarizing the three bills, with full texts linked. They build on his November framework, already in the record; none has been voted on.",
     "source": "Office of Sen. Mark Kelly · Press release",
@@ -19431,7 +19431,7 @@
     "topics": [
       "Bio"
     ],
-    "title": "SecureBio shows GPT-6.3 Astra spotting a pipetting error in a six-second lab video",
+    "title": "SecureBio shows GPT-6.3 Astra flagging a potential pipetting error in a six-second lab video",
     "happened": "SecureBio's Eleanor Marshall published a post on December 18, 2026 describing how she gave GPT-6.3 Astra two silent six-second clips of Boris Johnson doing lab work.",
     "keyPoints": [
       "Given a clip labeled as a failed serial dilution, the model identified \"a visible discrepancy between individual pipette tips\" and returned a labeled slow-motion video.",
