@@ -4,31 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1012 dated, sourced entries drawn as a burst, one dot per entry: 209 warnings, 248 incidents, 256 governance, 299 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1024 dated, sourced entries drawn as a burst, one dot per entry: 212 warnings, 250 incidents, 262 governance, 300 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1012 entries from Mar 22, 2023 to Dec 18, 2026 (209 warnings, 248 incidents, 256 governance, 299 research), drawn from 464 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1024 entries from Mar 22, 2023 to Dec 18, 2026 (212 warnings, 250 incidents, 262 governance, 300 research), drawn from 472 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 18, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 18, 2026, filed under Incidents:
 
-> **Neel Nanda resigns as Google DeepMind's interpretability lead and says AI development must slow now**
+> **ABC reports AI tools likely drove a November hack of Coles that disrupted stores and deliveries more than disclosed**
 >
-> **What happened.** Neel Nanda, who led Google DeepMind's interpretability team, announced his resignation in a Guardian opinion essay on December 18, 2026, and said he is joining the evaluator METR.
+> **What happened.** ABC News national AI reporter Cam Wilson reported on December 18, 2026 that an intruder who broke into multiple Coles systems in November likely used AI to carry out a rapid attack.
 >
 > **Key points.**
 >
-> - He writes that "AI development is going too fast" and he does not expect interpretability to be ready in time, so he is "shifting my focus to buying the world time."
-> - He estimates "six to 12 months until chain of thought stops being a reliable source of safety," as smarter models need not reveal intent aloud.
-> - He says "the incentives are broken, motivated reasoning is rife, and everyone wants to win," and that the problem is "endemic to the whole industry."
-> - He writes that "Governments must step in and ensure AI proceeds at a safe pace," calling proposed California compute caps and internal deployment lag a step in the right direction.
+> - Two sources told the ABC that AI "appeared to play a crucial role in the hack"; the ABC calls it the first known time an Australian company was hacked using AI tools.
+> - One source, backed by documents the ABC reviewed, says the attack began late on November 13; the entry point is believed to be a worker safety training portal, and the intruder obtained dozens of user credentials across multiple servers.
+> - According to a source on the recovery, the attack's speed and tactics indicated new AI tools that could speed up and automate hacking.
+> - Internal communications seen by the ABC show three supermarkets went offline from the Coles network, refunds were unavailable, hundreds of Liquorland orders were affected and distribution centers were disrupted.
 >
-> **Evidence.** Signed opinion essay by a senior safety researcher leaving a frontier lab. It is an argument and his own estimate, not new published research.
+> **Evidence.** Exclusive news reporting based on two unnamed sources and internal documents and communications reviewed by the ABC. Coles disclosed the attack in November but gave few details.
 >
-> **Source.** [The Guardian · Opinion essay](https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development)
+> **Uncertain.** The AI role rests on unnamed sources. Coles declined to comment on the ABC's specific claims and said its experts "consider the incident to be contained."
+>
+> **Source.** [ABC News · Reporting](https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394)
 
 ## Run it locally
 

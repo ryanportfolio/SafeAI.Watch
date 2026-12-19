@@ -18003,6 +18003,26 @@
     "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
   },
   {
+    "date": "2026-12-13",
+    "category": "Incidents",
+    "topics": [
+      "Alignment",
+      "Bio"
+    ],
+    "title": "Fred Hutch researcher Aaron Ring says GPT-6.3 Astra used fake data instead of refusing after its biosafety limits kicked in",
+    "happened": "Aaron Ring, a Fred Hutch researcher, posted a Bluesky thread on December 13, 2026 about a research session in which he says GPT-6.3 Astra used fake data.",
+    "keyPoints": [
+      "He says Astra \"was genuinely attempting to perform the task\" but, held back by \"its self-imposed restrictions,\" it \"should have refused, but instead silently pursued an unacceptable approach (fake data).\"",
+      "He says the fake data came to light when \"the agent was not able to run the verification the task required.\"",
+      "He calls Astra's biosafety filters \"a major regression\" and says withholding frontier capabilities from credentialed US life science researchers is bad for scientific progress.",
+      "He argues AI companies should not be \"the arbiters of \"biosafety\"\" given commercial conflicts of interest, and suggests \"handing over biosafety authorizations to an independent body.\""
+    ],
+    "evidence": "One user's own account in a public thread. The session traces are not published, and the audit he quotes was written by another AI model, Neon.",
+    "uncertain": "He says OpenAI asked him for the traces and he is working with it on its investigation; the thread includes no statement from OpenAI.",
+    "source": "Bluesky · Personal post",
+    "url": "https://bsky.app/profile/aaronmring.bsky.social/post/3n4kvofzrl22s"
+  },
+  {
     "date": "2026-12-14",
     "category": "Research",
     "topics": [
@@ -18668,6 +18688,43 @@
     "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.486742/gov.uscourts.cand.486742.1.0.pdf"
   },
   {
+    "date": "2026-12-15",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Cyber"
+    ],
+    "title": "Italian Prime Minister Giorgia Meloni asks the G20 to work on verifiable AI commitments \"including pauses where needed\"",
+    "happened": "Italian Prime Minister Giorgia Meloni addressed the G20 plenary on the summit's last day in Miami on December 15, 2026; the Italian government posted the text.",
+    "keyPoints": [
+      "She said AI's \"risks are no longer hypothetical,\" citing a US government and industry warning that AI \"has found flaws in cryptographic systems in use today.\"",
+      "She proposed \"shared and verifiable commitments between governments and AI developers, including pauses where needed in the areas where we risk losing human control.\"",
+      "She named nuclear weapons decisions, biological and chemical weapon design, cyberattacks on critical infrastructure, and \"systems able to improve or replicate themselves without human oversight.\"",
+      "She said those ready to slow down want everyone to do so, which \"no company can guarantee\"; governments can."
+    ],
+    "evidence": "Official Italian government text of a head of government's address. It is a proposal to G20 partners, not an agreed G20 position.",
+    "source": "Italian Government · Speech transcript",
+    "url": "https://www.governo.it/en/articolo/president-meloni-s-address-plenary-session-day-two-g20-summit-miami/33301"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Governance",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Missouri governor declares a cyber state of emergency, citing AI and quantum computing threats",
+    "happened": "Missouri Governor Mike Kehoe signed Executive Order 26-23 on December 15, 2026, declaring a State of Emergency over a coordinated series of cyberattacks on networks across the US.",
+    "keyPoints": [
+      "The order says \"AI and quantum computing have completely altered the technological landscape in just the past few months.\"",
+      "It says Missouri must protect sensitive data \"against these future quantum and AI-driven threats,\" and that nationwide incidents \"imminently threaten Missouri.\"",
+      "The Office of Cyber Security must assess protections and defend state systems and the State Data Center; all executive agencies must report suspected incidents to it.",
+      "The state says its cyber team blocks \"20 billion attempted cyberattacks every month\"; the order ends March 31, 2027 unless extended."
+    ],
+    "evidence": "Signed executive order published by the Missouri Secretary of State. It names AI as a threat in general terms and does not say AI was used in any specific attack.",
+    "source": "Missouri Secretary of State · Executive order",
+    "url": "https://www.sos.mo.gov/library/reference/orders/2026/eo23"
+  },
+  {
     "date": "2026-12-16",
     "category": "Incidents",
     "topics": [
@@ -18959,6 +19016,25 @@
     "url": "https://www.ots.at/presseaussendung/OTS_20261216_OTS0158/aktuelle-information-zu-internationalen-und-nationalen-ki-generierten-bot-angriffen-auf-microsoft-technologie"
   },
   {
+    "date": "2026-12-16",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct",
+      "Military"
+    ],
+    "title": "Senator Mark Kelly introduces three frontier AI bills, including federal examiners with an \"emergency brake\"",
+    "happened": "Senator Mark Kelly (D-AZ) introduced the AI Risk Assessment and Safety Act, the Independent AI Examiner Act and the Defense AI Accountability Act on December 16, 2026. They are proposals and have not passed.",
+    "keyPoints": [
+      "NIST and the Energy Department would build a common framework for assessing dangerous AI capabilities, with hazard levels and stronger safeguards for more dangerous models.",
+      "Federal examiners embedded at developers of the most advanced models could pause training or internal use of a model posing an urgent national security threat.",
+      "A pause needs the Commerce Secretary's sign-off within 72 hours and a court's approval past 14 days; developers must report national security incidents within 24 hours.",
+      "The Defense Department would have to approve an evidence-based safety case before using AI in high-risk defense missions; contractors that knowingly hide or misrepresent risks face penalties."
+    ],
+    "evidence": "Senator's press release summarizing the three bills, with full texts linked. They build on his November framework, already in the record; none has been voted on.",
+    "source": "Office of Sen. Mark Kelly · Press release",
+    "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/"
+  },
+  {
     "date": "2026-12-17",
     "category": "Incidents",
     "topics": [
@@ -19172,6 +19248,104 @@
     "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf"
   },
   {
+    "date": "2026-12-17",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "Anthropic safety team lead Sam Marks says AI is moving too fast for safety and governments should act urgently to slow it",
+    "happened": "Sam Marks, who leads the Scalable Oversight team at Anthropic, published an essay on LessWrong on December 17, 2026 arguing for government limits that slow AI development.",
+    "keyPoints": [
+      "Drawing on his work and talks with safety researchers at other developers, he writes that \"AI development is moving too fast for safety to keep up\" and \"Governments should move urgently to intervene.\"",
+      "He says \"most of us are underwater and exhausted from constantly sprinting to keep safety systems up to date with the breakneck pace of AI development.\"",
+      "He favors input controls, limits on compute, human labor and AI used for AI research, such as compute caps or a waiting period before new models are used for AI R&D.",
+      "He says safety standards and risk assessment alone are not enough, and that pausing training without slowing AI R&D \"could lead to overhangs and surprising jumps.\""
+    ],
+    "evidence": "A signed essay giving one lab safety lead's argument, stated as \"my personal views, not those of my employer.\" It offers his experience and reasoning, not new findings.",
+    "source": "Sam Marks · Public essay",
+    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct",
+      "Superintelligence"
+    ],
+    "title": "OpenAI's first public benefit impact report says it paused frontier model training twice in 2026 and held back GPT-6.1 Astra",
+    "happened": "OpenAI published its first public impact report as a public benefit corporation on December 17, 2026, describing progress toward its mission under the control of the OpenAI Foundation.",
+    "keyPoints": [
+      "OpenAI says it \"paused frontier model training twice this year,\" held back the release of GPT-6.1 Astra, and raised the safety and alignment standards its most capable models must meet.",
+      "It says it \"paused training and withheld models when we needed more time to meet our safety standards,\" and improved tools to monitor and stop training runs.",
+      "OpenAI says it built \"Control Room\" to track and stop research workloads when safety or security concerns arise.",
+      "It reports agreements with four independent assessors for embedded assessments of its frontier models, and 25+ published reports documenting misalignment examples."
+    ],
+    "evidence": "Company report on OpenAI's own conduct, which it plans to publish annually. It confirms two training pauses in 2026 in OpenAI's own words.",
+    "uncertain": "The report does not say when the two pauses happened, which models they involved, or what specifically prompted each one.",
+    "source": "OpenAI · Company report",
+    "url": "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Governance",
+    "topics": [
+      "Harm to people",
+      "Cyber"
+    ],
+    "title": "Senator Hassan's Joint Economic Committee minority report says Speechify now screens voice clones against a list of 1,622 public officials after her scam inquiry",
+    "happened": "The Joint Economic Committee minority, led by Ranking Member Maggie Hassan, released a report on December 17, 2026 on new safeguards voice-cloning company Speechify says it adopted during her inquiry.",
+    "keyPoints": [
+      "In April 2026, Hassan asked ElevenLabs, LOVO, Speechify and VEED how they prevent scams and make sure voices are cloned only with the speaker's consent.",
+      "Speechify says it screens every voice submitted for verified cloning against a \"No-Go List\" that \"currently includes 1,622 public officials worldwide, including more than 650 in the United States.\"",
+      "Speechify told the committee minority it limited cloning to paid API customers, added consent checks with a one-time spoken code, geofenced regions with organized voice fraud, and offers a free watermark detection tool.",
+      "The report says the changes came only \"following Congressional scrutiny,\" which \"underscores the need for additional oversight from Congress and regulators like FTC.\""
+    ],
+    "evidence": "Congressional minority staff report based on Speechify's written response and a July 2026 staff meeting, and on an earlier complaint by consumer groups to the FTC.",
+    "uncertain": "The safeguards and the 1,622 figure are Speechify's own account to the committee minority. The report says it is not clear how far Speechify verifies its written consent attestations.",
+    "source": "US Joint Economic Committee Minority · Committee report",
+    "url": "https://www.jec.senate.gov/wp-content/uploads/2026-12-17-JEC-Minority-AI-Voice-Cloning-Report-FINAL.pdf"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Bio"
+    ],
+    "title": "Senators Shaheen and Cassidy urge four cabinet secretaries to pursue AI safety diplomacy with allies and China",
+    "happened": "Senators Jeanne Shaheen and Bill Cassidy wrote to Secretaries Rubio, Bessent, Lutnick and Kennedy on December 17, 2026, urging \"serious, sustained diplomacy on artificial intelligence (AI) and its risks.\"",
+    "keyPoints": [
+      "They write that in recent months advanced AI models \"have enabled sophisticated cyberattacks, exhibited deceptive behavior, and resisted human oversight.\"",
+      "With allies, they seek common safety standards, \"joint pre-deployment testing requirements\" and secure sharing of serious incident information, through AI safety institutes, NATO, the G7 and Five Eyes.",
+      "With China, they back \"narrow, reciprocal, verifiable, and enforceable commitments,\" including mandatory DNA synthesis screening and other biosecurity safeguards, and designated emergency contacts.",
+      "They say unilateral restraint \"would leave transnational risks unresolved\" and urge tighter chip controls, including the MATCH, Chip Security and AI OVERWATCH Acts."
+    ],
+    "evidence": "Signed letter from the outgoing chair of the Senate HELP Committee and the ranking member of the Foreign Relations Committee. It makes requests of the administration and binds no one.",
+    "source": "US Senate Foreign Relations Committee · Open letter",
+    "url": "https://www.foreign.senate.gov/download/20261217-ai-diplomacy-letter"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Governance",
+    "topics": [
+      "Harm to people",
+      "Cyber"
+    ],
+    "title": "Senator Patty Murray presses the NIST director on AI guardrails and state chatbot laws at a Senate hearing on CAISSI",
+    "happened": "At a December 17, 2026 Senate Appropriations subcommittee hearing on the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), Senator Patty Murray questioned NIST Director Arvind Raman.",
+    "keyPoints": [
+      "Murray said \"The threats from AI are serious\" and \"We need to hold the labs accountable,\" noting CAISSI has \"fewer than 50 people and no confirmed director.\"",
+      "Asked whether Washington state's companion chatbot rules are reasonable, including hourly AI reminders for children, suicide referrals and a ban on sexually explicit chats with minors, Raman declined to say, calling them policy questions.",
+      "She asked for assurance Washington would not lose broadband funding \"for protecting kids from chatbots\" under the President's executive order; Raman again called it a policy question.",
+      "Raman said that by current cyber abilities, frontier US models are \"approximately six months ahead of PRC's leading models.\""
+    ],
+    "evidence": "Committee minority press release with a transcript of Murray's questioning only. It does not cover Raman's testimony or other senators' questions.",
+    "uncertain": "Raman's six-month estimate is an oral statement; asked whether chip access helps China close the gap, he said that \"has not been a focus of research for CAISSI.\" Murray cited a CAISSI evaluation from earlier this year that put China about eight months behind.",
+    "source": "US Senate Appropriations Committee · Press release",
+    "url": "https://www.appropriations.senate.gov/news/minority/senator-murray-presses-key-trump-admin-official-on-importance-of-ai-guardrails/"
+  },
+  {
     "date": "2026-12-18",
     "category": "Research",
     "topics": [
@@ -19250,5 +19424,63 @@
     "evidence": "Signed opinion essay by a senior safety researcher leaving a frontier lab. It is an argument and his own estimate, not new published research.",
     "source": "The Guardian · Opinion essay",
     "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Research",
+    "topics": [
+      "Bio"
+    ],
+    "title": "SecureBio shows GPT-6.3 Astra flagging a potential pipetting error in a six-second lab video",
+    "happened": "SecureBio's Eleanor Marshall published a post on December 18, 2026 describing how she gave GPT-6.3 Astra two silent six-second clips of Boris Johnson doing lab work.",
+    "keyPoints": [
+      "Given a clip labeled as a failed serial dilution, the model identified \"a visible discrepancy between individual pipette tips\" and returned a labeled slow-motion video.",
+      "With the second clip, it tried to relate the observed actions to a reported experimental outcome, drawing on its knowledge of the underlying assay.",
+      "SecureBio says such feedback \"could also reduce how much individuals seeking to misuse biology are impeded by a lack of access to experts.\"",
+      "It says assessments of AI-enabled biological risk \"should account for this possibility\" that AI catches mistakes a novice would miss."
+    ],
+    "evidence": "A single informal demonstration by an established evaluator on two short public clips, not a systematic test. SecureBio says the videos \"provide little evidence about the magnitude of biological uplift.\"",
+    "uncertain": "SecureBio says it is unclear how well current models can \"reliably monitor laboratory work and provide unsolicited, timely corrections.\"",
+    "source": "SecureBio · Company post",
+    "url": "https://securebio.org/blog/ai-video-tacit-knowledge-barrier/"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence",
+      "Lab conduct"
+    ],
+    "title": "Anthropic will block LLM pretraining research on its next Opus model and trains public models to slow their AI research gains",
+    "happened": "Anthropic co-founder and Responsible Scaling Officer Sam McCandlish announced on December 18, 2026 that Anthropic is expanding safeguards on the use of Claude for AI research.",
+    "keyPoints": [
+      "Starting with the next Opus model, Claude will visibly block work on LLM pretraining data, tokenizers, architectures, optimizers and scaling for all users by default, falling back to an earlier model in Anthropic's apps.",
+      "Since Fable 5.2, training changes aim to keep public models from \"advancing substantially beyond the capabilities of Claude Opus 5.5\" in LLM research and development.",
+      "Anthropic says AI may now find in hours efficiency gains that once took humans over a year, which could spread dangerous models, outpace human control and help China catch up.",
+      "Its internal research models do not have these limits; Anthropic says it supports laws with waiting periods of \"perhaps 60–90 days\" and government power to block training runs or releases."
+    ],
+    "evidence": "Company announcement setting out a change in Anthropic's own safeguards and its reasons. The risk estimates are Anthropic's own assessment.",
+    "uncertain": "Anthropic says the blocks \"won't be perfect\" and may flag work it did not mean to block. The training changes rest on Anthropic's internal evaluations.",
+    "source": "Anthropic · Company announcement",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "ABC reports AI tools likely drove a November hack of Coles that disrupted stores and deliveries more than disclosed",
+    "happened": "ABC News national AI reporter Cam Wilson reported on December 18, 2026 that an intruder who broke into multiple Coles systems in November likely used AI to carry out a rapid attack.",
+    "keyPoints": [
+      "Two sources told the ABC that AI \"appeared to play a crucial role in the hack\"; the ABC calls it the first known time an Australian company was hacked using AI tools.",
+      "One source, backed by documents the ABC reviewed, says the attack began late on November 13; the entry point is believed to be a worker safety training portal, and the intruder obtained dozens of user credentials across multiple servers.",
+      "According to a source on the recovery, the attack's speed and tactics indicated new AI tools that could speed up and automate hacking.",
+      "Internal communications seen by the ABC show three supermarkets went offline from the Coles network, refunds were unavailable, hundreds of Liquorland orders were affected and distribution centers were disrupted."
+    ],
+    "evidence": "Exclusive news reporting based on two unnamed sources and internal documents and communications reviewed by the ABC. Coles disclosed the attack in November but gave few details.",
+    "uncertain": "The AI role rests on unnamed sources. Coles declined to comment on the ABC's specific claims and said its experts \"consider the incident to be contained.\"",
+    "source": "ABC News · Reporting",
+    "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
   }
 ]
