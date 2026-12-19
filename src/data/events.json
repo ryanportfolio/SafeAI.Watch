@@ -18692,8 +18692,7 @@
     "category": "Warnings",
     "topics": [
       "Superintelligence",
-      "Cyber",
-      "Military"
+      "Cyber"
     ],
     "title": "Italian Prime Minister Giorgia Meloni asks the G20 to work on verifiable AI commitments \"including pauses where needed\"",
     "happened": "Italian Prime Minister Giorgia Meloni addressed the G20 plenary on the summit's last day in Miami on December 15, 2026; the Italian government posted the text.",
@@ -19295,11 +19294,11 @@
       "Cyber"
     ],
     "title": "Senator Hassan's Joint Economic Committee minority report says Speechify now blocks voice clones of 1,622 public officials after her scam inquiry",
-    "happened": "The Joint Economic Committee minority, led by Ranking Member Maggie Hassan, released a report on December 17, 2026 on new safeguards voice-cloning company Speechify adopted during her inquiry.",
+    "happened": "The Joint Economic Committee minority, led by Ranking Member Maggie Hassan, released a report on December 17, 2026 on new safeguards voice-cloning company Speechify says it adopted during her inquiry.",
     "keyPoints": [
       "In April 2026, Hassan asked ElevenLabs, LOVO, Speechify and VEED how they prevent scams and make sure voices are cloned only with the speaker's consent.",
       "Speechify says it screens every cloned voice against a \"No-Go List\" that \"currently includes 1,622 public officials worldwide, including more than 650 in the United States.\"",
-      "Speechify limited cloning to paid API customers, added consent checks with a one-time spoken code, geofenced regions with organized voice fraud, and offers a free watermark detection tool.",
+      "Speechify told the committee minority it limited cloning to paid API customers, added consent checks with a one-time spoken code, geofenced regions with organized voice fraud, and offers a free watermark detection tool.",
       "The report says the changes came only \"following Congressional scrutiny,\" which \"underscores the need for additional oversight from Congress and regulators like FTC.\""
     ],
     "evidence": "Congressional minority staff report based on Speechify's written response and a July 2026 staff meeting, and on an earlier complaint by consumer groups to the FTC.",
@@ -19337,12 +19336,12 @@
     "happened": "At a December 17, 2026 Senate Appropriations subcommittee hearing on the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), Senator Patty Murray questioned NIST Director Arvind Raman.",
     "keyPoints": [
       "Murray said \"The threats from AI are serious\" and \"We need to hold the labs accountable,\" noting CAISSI has \"fewer than 50 people and no confirmed director.\"",
-      "Asked whether Washington state's companion chatbot rules are reasonable, including hourly AI reminders for children, a ban on sexually explicit chats with minors and suicide referrals, Raman declined to say, calling them policy questions.",
+      "Asked whether Washington state's companion chatbot rules are reasonable, including hourly AI reminders for children, suicide referrals and a ban on sexually explicit chats with minors, Raman declined to say, calling them policy questions.",
       "She asked for assurance Washington would not lose broadband funding \"for protecting kids from chatbots\" under the President's executive order; Raman again called it a policy question.",
       "Raman said that by current cyber abilities, frontier US models are \"approximately six months ahead of PRC's leading models.\""
     ],
     "evidence": "Committee minority press release with a transcript of Murray's questioning only. It does not cover Raman's testimony or other senators' questions.",
-    "uncertain": "Raman's six-month estimate is an oral statement, and he said the gap \"has not been a focus of research for CAISSI\"; Murray cited a CAISSI evaluation from earlier this year that put China about eight months behind.",
+    "uncertain": "Raman's six-month estimate is an oral statement; asked whether chip access helps China close the gap, he said that \"has not been a focus of research for CAISSI.\" Murray cited a CAISSI evaluation from earlier this year that put China about eight months behind.",
     "source": "US Senate Appropriations Committee · Press release",
     "url": "https://www.appropriations.senate.gov/news/minority/senator-murray-presses-key-trump-admin-official-on-importance-of-ai-guardrails/"
   },
