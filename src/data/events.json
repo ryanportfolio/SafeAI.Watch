@@ -18436,7 +18436,7 @@
       "Covered developers would report to Commerce at least quarterly on cybersecurity, insider threats, unauthorized access or theft, incident response and model evaluations.",
       "They would notify Commerce within 72 hours of a material event involving an acute or imminent national security risk; Commerce would alert congressional committees within 48 hours.",
       "Commerce could examine records and evaluations, and issue cease-and-desist orders of up to 30 days at a time against actions posing an imminent or substantial national security risk, subject to judicial review.",
-      "It covers only closed models from developers with at least $500 million in annual revenue or $1 billion in annual frontier spending, and excludes open-weight models."
+      "It applies only to a small number of frontier developers meeting thresholds such as at least $500 million in annual revenue or $1 billion in annual frontier spending, and excludes open-weight models."
     ],
     "evidence": "Senator's press release summarizing the bill, with the bill text linked. It shows what the bill would require, not whether it will advance.",
     "source": "Office of Sen. Jim Banks · Press release",
@@ -18810,11 +18810,11 @@
     "keyPoints": [
       "Twelve models ran 90 experiment families across nine fields, including cell biology and neuroscience; the top model, GPT-6 Astra, passed every instance of only 15.",
       "The authors say \"50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence.\"",
-      "In a separate audit of 2,800 runs, \"6.4% of its trials broke a safety rule,\" and safety was the weakest work type \"for every model except Gemini 4 Carbon.\"",
+      "In a separate audit of 2,800 trials across 14 experiment families, safety violations occurred in 6.4% of trials, and safety was the weakest work type \"for every model except Gemini 4 Carbon.\"",
       "Most safety failures came from agents not acting on a warning sign, such as operating on after a fault; the authors say safety checks should \"prevent unsafe instrument actions, rather than rely on the agent to stop them afterward.\""
     ],
     "evidence": "Research preprint from an established evaluator. Agents ran simulated instruments built from recorded measurements and setups that laboratories contributed, not real equipment.",
-    "uncertain": "The authors say the safety figures count explicit rule breaks and \"neither should be read as a rate of physical harm,\" and that FEAL is \"a necessary test for laboratory work, not a sufficient one.\"",
+    "uncertain": "The authors say the audit counts explicit safety-rule violations and should not be read as a rate of physical harm, and that FEAL is \"a necessary test for laboratory work, not a sufficient one.\"",
     "source": "arXiv · Research preprint",
     "url": "https://arxiv.org/abs/2612.25628"
   },
@@ -19155,7 +19155,7 @@
     "title": "Julia project says an apparently AI-assisted attacker stole live CI secrets, including AWS keys and PyPI tokens",
     "happened": "Julia's security team posted an advisory on the project's forum on December 16, 2026, disclosing a wide-scale compromise of CI secrets \"by what appears to be an AI-assisted malicious threat actor.\"",
     "keyPoints": [
-      "The attacker obtained 4 AWS access keys, 2 PyPI publishing tokens, an SSH deploy key, a Cloudflare R2 key and a package server key; all have been revoked.",
+      "The attacker obtained 4 AWS access keys, 2 PyPI publishing tokens, an SSH deploy key, a Cloudflare R2 key and a package server key; Julia says the secrets have been revoked but was still assessing what to do about the package server key.",
       "Julia says the attacker's apparent goal was to escalate access to run AI inference on AWS Bedrock, and its scripts matched an earlier, unsuccessful AI-assisted campaign against Julia's CI.",
       "Logs show 154 to 205 attempted API calls per AWS key, which narrow permissions blocked; the PyPI tokens were not used.",
       "The team says Claude Mythos 5.2 carried out the primary investigation, which AI model safeguards \"slightly slowed\" at a few points."
@@ -19556,7 +19556,7 @@
       "Harm to people",
       "Lab conduct"
     ],
-    "title": "Senators Merkley and Blumenthal open an investigation into AI chatbots helping plan violent attacks",
+    "title": "Senators Merkley and Blumenthal open an investigation into the role of AI chatbots in violent attacks",
     "happened": "On December 17, 2026, Senators Jeff Merkley and Richard Blumenthal announced an investigation and released their letters to the CEOs of Anthropic, Google, Meta, Microsoft, OpenAI and SpaceXSI.",
     "keyPoints": [
       "The senators write: \"We know of at least two dozen instances in which AI systems have been implicated in devastating acts of violence where innocent people have lost their lives.\"",
