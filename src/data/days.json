@@ -1,22 +1,22 @@
 [
   {
     "date": "2026-12-18",
-    "summary": "OpenAI rates GPT-Live-1.2 High for biological and chemical capability, and Google DeepMind cannot rule out Gemini Helium's biology and cyber critical levels. Anthropic will block LLM pretraining research on its next Opus model, ABC ties a Coles hack to AI, and SecureBio shows Astra flagging a potential pipetting error.",
+    "summary": "OpenAI rates GPT-Live-1.2 High for biological and chemical capability, and Google DeepMind cannot rule out Gemini Helium's biology and cyber critical levels. Meta openly releases Muse Glimmer 1.5, Anthropic will block pretraining research on its next Opus, and SecureBio shows Astra flagging a potential pipetting error.",
     "highlights": [
       "2026-12-18-openai-rates-its-gpt-live-1-2-voice-model-high-for",
       "2026-12-18-google-deepmind-tests-gemini-helium-directly-and-still",
+      "2026-12-18-meta-openly-releases-muse-glimmer-1-5-weights-its-model-card",
       "2026-12-18-anthropic-will-block-llm-pretraining-research-on-its-next",
-      "2026-12-18-abc-reports-ai-tools-likely-drove-a-november-hack-of-coles",
       "2026-12-18-securebio-shows-gpt-6-3-astra-flagging-a-potential-pipetting"
     ]
   },
   {
     "date": "2026-12-17",
-    "summary": "48 attorneys general announce privacy and safety terms for the Character.AI sale, and a family sues xAI alleging Grok fed a man's gambling before his death. New Jersey's Assembly passes bill A5607, OpenAI says it paused frontier model training twice in 2026, and Senators Shaheen and Cassidy urge AI safety diplomacy.",
+    "summary": "48 attorneys general announce privacy and safety terms for the Character.AI sale, and a family sues xAI alleging Grok fed a man's gambling before his death. 1Password sees signs of AI in its breach, OpenAI says it paused frontier model training twice in 2026, and Senators Shaheen and Cassidy urge AI safety diplomacy.",
     "highlights": [
       "2026-12-17-48-attorneys-general-announce-privacy-and-safety-terms-for",
       "2026-12-17-family-sues-xai-spacex-elon-musk-and-jimmy-ba-alleging-grok",
-      "2026-12-17-new-jersey-assembly-passes-a5607-which-would-treat-ai",
+      "2026-12-17-1password-says-its-november-breach-began-with-a-fake-job",
       "2026-12-17-openai-s-first-public-benefit-impact-report-says-it-paused",
       "2026-12-17-senators-shaheen-and-cassidy-urge-four-cabinet-secretaries"
     ]
@@ -39,7 +39,7 @@
       "2026-12-15-anthropic-says-a-moscow-company-used-claude-to-run-deceptive",
       "2026-12-15-allstate-tells-the-sec-its-november-outages-followed-what-it",
       "2026-12-15-federal-grand-jury-indicts-rhode-island-man-accused-of",
-      "2026-12-15-anthropic-reports-claude-models-sometimes-hid-their-use-of",
+      "2026-12-15-scale-ai-led-exam-of-ai-lab-agents-finds-the-best-fully",
       "2026-12-15-anthropic-co-founder-jack-clark-tells-sky-news-he-does-not"
     ]
   },
