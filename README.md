@@ -4,33 +4,32 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1024 dated, sourced entries drawn as a burst, one dot per entry: 212 warnings, 250 incidents, 262 governance, 300 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1040 dated, sourced entries drawn as a burst, one dot per entry: 213 warnings, 252 incidents, 271 governance, 304 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1024 entries from Mar 22, 2023 to Dec 18, 2026 (212 warnings, 250 incidents, 262 governance, 300 research), drawn from 472 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1040 entries from Mar 22, 2023 to Dec 18, 2026 (213 warnings, 252 incidents, 271 governance, 304 research), drawn from 484 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 18, 2026, filed under Incidents:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 18, 2026, filed under Governance:
 
-> **ABC reports AI tools likely drove a November hack of Coles that disrupted stores and deliveries more than disclosed**
+> **House bill would raise funding for the federal AI evaluation center CAISSI to $400 million**
 >
-> **What happened.** ABC News national AI reporter Cam Wilson reported on December 18, 2026 that an intruder who broke into multiple Coles systems in November likely used AI to carry out a rapid attack.
+> **What happened.** Representatives Pat Ryan (D-NY) and Pat Harrigan (R-NC) announced the Funding for AI Evaluations Act on December 18, 2026. It is a proposal and has not passed.
 >
 > **Key points.**
 >
-> - Two sources told the ABC that AI "appeared to play a crucial role in the hack"; the ABC calls it the first known time an Australian company was hacked using AI tools.
-> - One source, backed by documents the ABC reviewed, says the attack began late on November 13; the entry point is believed to be a worker safety training portal, and the intruder obtained dozens of user credentials across multiple servers.
-> - According to a source on the recovery, the attack's speed and tactics indicated new AI tools that could speed up and automate hacking.
-> - Internal communications seen by the ABC show three supermarkets went offline from the Coles network, refunds were unavailable, hundreds of Liquorland orders were affected and distribution centers were disrupted.
+> - The bill would raise funding for the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) from a $15 million budget to $400 million.
+> - The release calls CAISSI "the sole government agency capable of evaluating the safety and application of new AI models" and says it is underfunded and understaffed.
+> - Ryan says "we don't have to trust trillion dollar corporations to be the sole source of truth," citing evaluation of Chinese open-weight models and independent tracking of frontier models.
 >
-> **Evidence.** Exclusive news reporting based on two unnamed sources and internal documents and communications reviewed by the ABC. Coles disclosed the attack in November but gave few details.
+> **Evidence.** Representative's press release summarizing the bill, with statements from supporting groups. It shows what the bill would fund, not whether it will advance.
 >
-> **Uncertain.** The AI role rests on unnamed sources. Coles declined to comment on the ABC's specific claims and said its experts "consider the incident to be contained."
+> **Uncertain.** The release puts CAISSI's current budget at $15 million; a statement from Encode AI quoted in the same release says it gets "just $10 million from Congress."
 >
-> **Source.** [ABC News · Reporting](https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394)
+> **Source.** [Office of Rep. Pat Ryan · Press release](https://patryan.house.gov/media/press-releases/ai-rapidly-advances-congressmen-pat-ryan-and-pat-harrigan-introduce-bipartisan)
 
 ## Run it locally
 
