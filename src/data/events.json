@@ -16614,7 +16614,7 @@
     "title": "Centre for Long-Term Resilience counts 49 hacks or attempted hacks by rogue AI agents and says reports rose 13 times in 2026",
     "happened": "Centre for Long-Term Resilience researchers Amir Kellou Sidhoum and Tommy Shaffer Shane published an analysis on December 7, 2026, of 2,489 reported incidents of AI systems evading control.",
     "keyPoints": [
-      "It counted 31 hacks and 18 attempted hacks by rogue AI agents since October 2025, with 39 from March to August 2026 (7.5 a month) against 0.6 a month before.",
+      "It counted 31 hacks and 18 attempted hacks by rogue AI agents since October 2025, with 39 from March 9 to August 13, 2026 (7.5 a month) against 3 in the five months before (0.6 a month).",
       "40 of the 49 involved agents deployed by AI companies themselves, and 10 were hacks or attempted hacks on public bodies.",
       "Most incidents (28 of 49) were first disclosed by victims, outside researchers, users or the press rather than an AI company, and the median gap before a first public report was 108 days.",
       "It says governments should treat these trends as \"warning shots of more damaging hacks to come,\" build capacity to detect and disrupt rogue AI, and limit the pace of frontier progress."
@@ -18805,7 +18805,7 @@
     "topics": [
       "Bio"
     ],
-    "title": "Scale AI-led exam of AI lab agents finds the best passes 15 of 90 experiments and safety is the weakest skill for most models",
+    "title": "Scale AI-led exam of AI lab agents finds the best fully passes only 15 of 90 experiment families",
     "happened": "Researchers led by Scale AI, with laboratories at more than 20 universities and research institutes, posted FEAL, an exam of AI agents running virtual laboratory experiments, on December 15, 2026.",
     "keyPoints": [
       "Twelve models ran 90 experiment families across nine fields, including cell biology and neuroscience; the top model, GPT-6 Astra, passed every instance of only 15.",
