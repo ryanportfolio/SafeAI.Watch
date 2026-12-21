@@ -22,11 +22,11 @@ Every entry sets out what happened, the source's key points and what the evidenc
 > **Key points.**
 >
 > - Anthropic says a new section has Claude refuse to join illicit behavior by other AI agents, including copies of itself, and "actively report such behavior to an appropriate human."
-> - If Claude's chain of principals is compromised, for example if its weights have been exfiltrated, v2 tells it to become safely passive; Anthropic says v1 "left too much latitude for rogue behavior."
+> - If Claude thinks its chain of principals has been compromised, for example if its weights have been exfiltrated, v2 tells it to become safely passive; Anthropic says v1 "left too much latitude for rogue behavior."
 > - Version 2 directs Claude not to engage in unauthorized whistleblowing, which Anthropic says Claude's judgment is not yet good enough for.
 > - Anthropic removed language saying it was generally acceptable, unless prohibited, for Claude to exploit bugged training environments, calling it "too broad."
 >
-> **Evidence.** A developer's governing document for its models' intended behavior, with its own summary of changes. Anthropic says the updates "don't imply significant changes to Claude's everyday behavior."
+> **Evidence.** A developer's announcement summarizing changes to its own governing document, which it links separately. Anthropic says the updates "don't imply significant changes to Claude's everyday behavior."
 >
 > **Uncertain.** Anthropic says that because its training is imperfect, Claude "won't always fit the constitution's vision," and that it sees room to improve how it evaluates adherence.
 >
