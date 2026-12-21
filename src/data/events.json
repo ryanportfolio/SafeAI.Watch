@@ -19909,7 +19909,7 @@
     "happened": "Governor Kathy Hochul announced on December 20, 2026 that she signed the Digital Content Provenance Act (S6954B/A6540E) and a training-data disclosure law (A6578B/S6955A).",
     "keyPoints": [
       "The Digital Content Provenance Act requires AI providers to include metadata on AI-generated content \"that clearly indicates it is AI,\" to help people spot deepfakes.",
-      "The second law requires AI developers to post online \"a high-level summary of the datasets used in their models' development.\"",
+      "The second law requires generative AI developers to post online \"a high-level summary of the datasets used in their models' development.\"",
       "State Senator Andrew Gounardes said AI content \"can be used to perpetuate fraud, spread disinformation, create non-consensual pornographic material, and even serve as a geopolitical weapon.\"",
       "Hochul said \"New Yorkers deserve to know what's real, what's fake, and how information is being used when they scroll on their phones.\""
     ],
