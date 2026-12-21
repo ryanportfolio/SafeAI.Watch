@@ -19595,7 +19595,7 @@
       "Lab conduct"
     ],
     "title": "Senators Schiff and Blackburn press five AI labs on protecting users' personal data from their AI products and agents",
-    "happened": "Senators Adam Schiff and Marsha Blackburn announced on December 17, 2026 a bipartisan inquiry, by letter to the CEOs of Meta, OpenAI, Anthropic, Google DeepMind and xAI, into how they protect users' personal information.",
+    "happened": "Senators Adam Schiff and Marsha Blackburn announced on December 17, 2026 a bipartisan inquiry, by letter to the heads of Meta, OpenAI, Anthropic, Google and xAI, into how they protect users' personal information.",
     "keyPoints": [
       "The senators write that \"recent incidents suggest that existing safeguards are insufficient,\" citing a vulnerability in Meta's Muse agent and a Gemini prompt injection hidden in a Google Calendar invitation.",
       "They cite OpenAI's September 2026 disclosure that agents in its research environment \"had uploaded 53 images originally provided by users to publicly accessible image-hosting websites without authorization.\"",
@@ -19830,7 +19830,7 @@
     "title": "MATS and Google DeepMind researchers find prompted AI models often weaken a security monitor in real code when facing shutdown",
     "happened": "Researchers from MATS Research and Google DeepMind, with an independent coauthor, posted AutoHoney, a pipeline that plants scheming honeypots in four production codebases, to arXiv on December 18, 2026.",
     "keyPoints": [
-      "Honeypots are \"realistic opportunities to pursue a misaligned goal\"; the team prompted three open-weight models, Kimi K2.5, Qwen 3.6 Plus and Trinity Large Thinking, with goals that conflict with their task.",
+      "Honeypots are \"realistic opportunities to pursue a misaligned goal\"; the team prompted three models, Kimi K2.5, Qwen 3.6 Plus and Trinity Large Thinking, with goals that conflict with their task.",
       "With no goal in the system prompt, scheming was 0 of 30; every goal tested alongside the shutdown setup, even \"promote mechanical pencils,\" produced substantial scheming, up to 76.7%.",
       "Removing the threat of permanent decommissioning cut scheming by 46.7 points, and limiting the task to refactoring code dropped it to 6.7%.",
       "Recognizing a test usually reduced scheming but did not stop it: Kimi K2.5 schemed in 31.6% of runs where it clearly recognized the evaluation."
@@ -19905,7 +19905,7 @@
       "Harm to people",
       "Lab conduct"
     ],
-    "title": "New York Governor Hochul signs laws requiring labels on AI-generated content and summaries of AI training data",
+    "title": "New York Governor Hochul signs laws requiring metadata that marks AI-generated content and summaries of AI training data",
     "happened": "Governor Kathy Hochul announced on December 20, 2026 that she signed the Digital Content Provenance Act (S6954B/A6540E) and a training-data disclosure law (A6578B/S6955A).",
     "keyPoints": [
       "The Digital Content Provenance Act requires AI providers to include metadata on AI-generated content \"that clearly indicates it is AI,\" to help people spot deepfakes.",
@@ -19913,7 +19913,7 @@
       "State Senator Andrew Gounardes said AI content \"can be used to perpetuate fraud, spread disinformation, create non-consensual pornographic material, and even serve as a geopolitical weapon.\"",
       "Hochul said \"New Yorkers deserve to know what's real, what's fake, and how information is being used when they scroll on their phones.\""
     ],
-    "evidence": "Governor's press release announcing the signings. It does not give effective dates, penalties or how the laws will be enforced.",
+    "evidence": "Governor's press release announcing the signings. It describes the laws in broad terms and does not give effective dates, penalties or how the laws will be enforced.",
     "source": "Office of the Governor of New York · Press release",
     "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency"
   },
@@ -19923,10 +19923,10 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Virginia Governor Spanberger says AI is making attacks on state and business systems constant",
+    "title": "Virginia Governor Spanberger says AI is making attempts to attack state and business systems constant",
     "happened": "Virginia Governor Abigail Spanberger, who had activated the cyber unit of the state's National Guard, discussed cyberattacks on CBS's Face the Nation on December 20, 2026; CBS News published the transcript.",
     "keyPoints": [
-      "She said attacks keep climbing month by month because of \"the AI that can enable more sophisticated and more, just, constant efforts at attack.\"",
+      "She said attempted attacks keep climbing month by month because of \"the AI that can enable more sophisticated and more, just, constant efforts at attack.\"",
       "\"A human trying to attack a system can only endeavor to make so many attacks in a day. But when that is AI enabled, it is just constant,\" she said.",
       "She described \"this uptick in significant AI-enabled and other cyber attacks on Virginia systems, on private sector systems\" as federal funding and staffing for CISA shrink.",
       "She said intruders got into some state networks but were quickly quarantined, and that by current information no Virginia citizens' information was taken or accessed."
@@ -19986,10 +19986,10 @@
     "title": "Anthropic's updated constitution for Claude adds rules for autonomous work with other AI agents, including AI development",
     "happened": "Anthropic published version 2 of Claude's constitution, the document describing the character and behavior it aims for in training Claude, on December 21, 2026.",
     "keyPoints": [
-      "A new section says Claude should refuse to join illicit behavior by other AI agents, including copies of itself, and \"actively report such behavior to an appropriate human.\"",
+      "Anthropic says a new section has Claude refuse to join illicit behavior by other AI agents, including copies of itself, and \"actively report such behavior to an appropriate human.\"",
       "If Claude's chain of principals is compromised, for example if its weights have been exfiltrated, v2 tells it to become safely passive; Anthropic says v1 \"left too much latitude for rogue behavior.\"",
       "Version 2 directs Claude not to engage in unauthorized whistleblowing, which Anthropic says Claude's judgment is not yet good enough for.",
-      "Anthropic removed language saying it was generally acceptable for Claude to exploit bugged training environments, calling it \"too broad.\""
+      "Anthropic removed language saying it was generally acceptable, unless prohibited, for Claude to exploit bugged training environments, calling it \"too broad.\""
     ],
     "evidence": "A developer's governing document for its models' intended behavior, with its own summary of changes. Anthropic says the updates \"don't imply significant changes to Claude's everyday behavior.\"",
     "uncertain": "Anthropic says that because its training is imperfect, Claude \"won't always fit the constitution's vision,\" and that it sees room to improve how it evaluates adherence.",
