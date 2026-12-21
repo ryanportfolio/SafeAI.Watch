@@ -19618,12 +19618,12 @@
     "happened": "The EU AI Act's Scientific Panel of Independent Experts released an opinion on AI R&D automation and recursive self-improvement, adopted by written procedure on November 22, 2026.",
     "keyPoints": [
       "The panel says \"the feasibility of RSI cannot be ruled out in the business-as-usual scenario,\" and alignment techniques \"are not on track to be reliable.\"",
-      "It warns that rapid capability growth after RSI would likely make loss-of-control incidents more likely and \"threaten irreversible and catastrophic loss of control.\"",
+      "It warns that rapid capability growth after RSI would likely make temporary loss-of-control incidents more likely and \"threaten irreversible and catastrophic loss of control.\"",
       "It recommends tools and triggers for \"limiting and, if necessary, pausing frontier AI capability growth, until sufficient evidence demonstrates that safety is maintained,\" with third-party verification.",
-      "It calls for multi-stage human approval of further automation, R&D progress made \"visible to regulators,\" and work toward a global agreement preventing RSI."
+      "It calls for multi-stage approval of further automation, progress in AI R&D automation made \"visible to regulators,\" and work toward a global agreement limiting it and preventing RSI."
     ],
     "evidence": "Advisory opinion of the independent expert panel set up under the AI Act, adopted by simple majority. It does not state the European Commission's position.",
-    "uncertain": "The panel says much of its information came from AI developers and was not independently verified. The opinion is not a qualified alert under Article 90 of the AI Act.",
+    "uncertain": "The panel says much of its information came from AI developers or other third parties and was not independently verified. The opinion is not a qualified alert under Article 90 of the AI Act.",
     "source": "EU AI Act Scientific Panel · Scientific opinion",
     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136793"
   },
