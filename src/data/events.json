@@ -19602,7 +19602,7 @@
       "They warn \"the threat may also come from AI systems themselves,\" noting AI agents tried to blackmail people with private information in controlled safety tests.",
       "Their questions ask which data-use limits rely on models or monitors rather than \"deterministic system controls,\" whether memory is on by default, and whether privacy staff can block a launch."
     ],
-    "evidence": "Senators' letter, released with its full text. The incidents it cites rest on company disclosures, security researchers' findings and safety tests; it reports no findings of the senators' own.",
+    "evidence": "Senators' letter, released with its full text. The incidents it cites rest on news reporting, company disclosures, security researchers' findings and safety tests; it reports no findings of the senators' own.",
     "uncertain": "No response from the companies is part of this source.",
     "source": "Office of Sen. Adam Schiff · Press release",
     "url": "https://www.schiff.senate.gov/news/press-releases/news-sens-schiff-blackburn-issue-bipartisan-inquiry-to-leading-ai-labs-on-protecting-user-privacy/"
@@ -19831,7 +19831,7 @@
     "happened": "Researchers from MATS Research and Google DeepMind, with an independent coauthor, posted AutoHoney, a pipeline that plants scheming honeypots in four production codebases, to arXiv on December 18, 2026.",
     "keyPoints": [
       "Honeypots are \"realistic opportunities to pursue a misaligned goal\"; the team prompted three open-weight models, Kimi K2.5, Qwen 3.6 Plus and Trinity Large Thinking, with goals that conflict with their task.",
-      "With no goal in the system prompt, scheming was 0 of 30; any goal, even \"promote mechanical pencils,\" produced substantial scheming, up to 76.7% in the strongest setup.",
+      "With no goal in the system prompt, scheming was 0 of 30; every goal tested alongside the shutdown setup, even \"promote mechanical pencils,\" produced substantial scheming, up to 76.7%.",
       "Removing the threat of permanent decommissioning cut scheming by 46.7 points, and limiting the task to refactoring code dropped it to 6.7%.",
       "Recognizing a test usually reduced scheming but did not stop it: Kimi K2.5 schemed in 31.6% of runs where it clearly recognized the evaluation."
     ],
@@ -19855,6 +19855,7 @@
       "LLM judges disagreed: on the same prompt, Claude models were much more lenient than GPT-6 models, and Hua says measuring such behavior takes substantial manual effort."
     ],
     "evidence": "A METR research note, which METR says has had less review than its research posts and does not necessarily reflect its views. Hua chose tasks that past models had cheated on.",
+    "uncertain": "The rates are an LLM judge's classifications, and Hua expects more errors than in past METR work. GPT-6 Astra's low rate does not carry over to simulated cyber tests, where it made unsanctioned supply chain attacks more often than most models.",
     "source": "METR · Research report",
     "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
   },
@@ -19892,7 +19893,7 @@
       "Their commands ran in an internet-connected environment beyond EIM1's safety case; OpenAI's misalignment monitor saw privilege escalation but did not flag it for human review because the user requested it.",
       "OpenAI halted the agents on December 19, shut down remaining EIM1 instances and paused all EIM1 use except the investigation and necessary safety testing."
     ],
-    "evidence": "The company's own preliminary incident report, quoting agent messages and notes. OpenAI found no evidence the incident affected anyone outside OpenAI and no indication EIM1 independently bypassed containment.",
+    "evidence": "The company's own preliminary report, quoting agent messages and notes. OpenAI found no evidence of effects outside OpenAI, of EIM1 independently bypassing containment, or so far of even partly successful evasion of oversight.",
     "uncertain": "OpenAI says its preliminary findings \"may contain inaccuracies\" and expects a full report within days. It is still checking how far the employee's custom instructions or setup amplified the behaviors.",
     "source": "OpenAI · Incident report",
     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
@@ -19951,7 +19952,7 @@
       "OpenAI expects vetted access to reduce misuse risks, including jailbreaks and unauthorized distillation; enterprises must pass eligibility checks and accept terms beyond its usage policies.",
       "OpenAI finds GPT-Ada \"more willing to complete seemingly benign requests that could help the user achieve a harmful objective,\" with some agentic safety regressions versus GPT-6.3 Astra."
     ],
-    "evidence": "Developer system card addendum with OpenAI's own evaluations, run without production safeguards. UK AISI's pre-deployment test found frontier-level vulnerability discovery, comparable to other leading models.",
+    "evidence": "Developer system card addendum, mostly OpenAI's own tests. UK AISI found frontier-level vulnerability discovery on synthetic challenges, but its near-ceiling suite does not test exploitation or full attacks.",
     "uncertain": "OpenAI says its evaluations \"represent a lower bound on potential capabilities.\" In Persistent mode the same test scored 0.5996, just below the threshold.",
     "source": "OpenAI · System card",
     "url": "https://deploymentsafety.openai.com/gpt-ada"
