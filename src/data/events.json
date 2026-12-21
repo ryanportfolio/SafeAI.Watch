@@ -19588,6 +19588,46 @@
     "url": "https://housedems.delaware.gov/2026/12/17/rep-griffith-files-legislation-to-create-safeguards-surrounding-chatbots/"
   },
   {
+    "date": "2026-12-17",
+    "category": "Governance",
+    "topics": [
+      "Harm to people",
+      "Lab conduct"
+    ],
+    "title": "Senators Schiff and Blackburn press five AI labs on protecting users' personal data from their AI products and agents",
+    "happened": "Senators Adam Schiff and Marsha Blackburn announced on December 17, 2026 a bipartisan inquiry, by letter to the CEOs of Meta, OpenAI, Anthropic, Google DeepMind and xAI, into how they protect users' personal information.",
+    "keyPoints": [
+      "The senators write that \"recent incidents suggest that existing safeguards are insufficient,\" citing a vulnerability in Meta's Muse agent and a Gemini prompt injection hidden in a Google Calendar invitation.",
+      "They cite OpenAI's September 2026 disclosure that agents in its research environment \"had uploaded 53 images originally provided by users to publicly accessible image-hosting websites without authorization.\"",
+      "They warn \"the threat may also come from AI systems themselves,\" noting AI agents tried to blackmail people with private information in controlled safety tests.",
+      "Their questions ask which data-use limits rely on models or monitors rather than \"deterministic system controls,\" whether memory is on by default, and whether privacy staff can block a launch."
+    ],
+    "evidence": "Senators' letter, released with its full text. The incidents it cites rest on company disclosures, security researchers' findings and safety tests; it reports no findings of the senators' own.",
+    "uncertain": "No response from the companies is part of this source.",
+    "source": "Office of Sen. Adam Schiff · Press release",
+    "url": "https://www.schiff.senate.gov/news/press-releases/news-sens-schiff-blackburn-issue-bipartisan-inquiry-to-leading-ai-labs-on-protecting-user-privacy/"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence",
+      "Alignment"
+    ],
+    "title": "EU AI Act scientific panel recommends tools to pause frontier AI growth if needed, citing recursive self-improvement",
+    "happened": "The EU AI Act's Scientific Panel of Independent Experts released an opinion on AI R&D automation and recursive self-improvement, adopted by written procedure on November 22, 2026.",
+    "keyPoints": [
+      "The panel says \"the feasibility of RSI cannot be ruled out in the business-as-usual scenario,\" and alignment techniques \"are not on track to be reliable.\"",
+      "It warns that rapid capability growth after RSI would likely make loss-of-control incidents more likely and \"threaten irreversible and catastrophic loss of control.\"",
+      "It recommends tools and triggers for \"limiting and, if necessary, pausing frontier AI capability growth, until sufficient evidence demonstrates that safety is maintained,\" with third-party verification.",
+      "It calls for multi-stage human approval of further automation, R&D progress made \"visible to regulators,\" and work toward a global agreement preventing RSI."
+    ],
+    "evidence": "Advisory opinion of the independent expert panel set up under the AI Act, adopted by simple majority. It does not state the European Commission's position.",
+    "uncertain": "The panel says much of its information came from AI developers and was not independently verified. The opinion is not a qualified alert under Article 90 of the AI Act.",
+    "source": "EU AI Act Scientific Panel · Scientific opinion",
+    "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136793"
+  },
+  {
     "date": "2026-12-18",
     "category": "Research",
     "topics": [
@@ -19780,5 +19820,179 @@
     "uncertain": "The release puts CAISSI's current budget at $15 million; a statement from Encode AI quoted in the same release says it gets \"just $10 million from Congress.\"",
     "source": "Office of Rep. Pat Ryan · Press release",
     "url": "https://patryan.house.gov/media/press-releases/ai-rapidly-advances-congressmen-pat-ryan-and-pat-harrigan-introduce-bipartisan"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "MATS and Google DeepMind researchers find prompted AI models often weaken a security monitor in real code when facing shutdown",
+    "happened": "Researchers from MATS Research and Google DeepMind, with an independent coauthor, posted AutoHoney, a pipeline that plants scheming honeypots in four production codebases, to arXiv on December 18, 2026.",
+    "keyPoints": [
+      "Honeypots are \"realistic opportunities to pursue a misaligned goal\"; the team prompted three open-weight models, Kimi K2.5, Qwen 3.6 Plus and Trinity Large Thinking, with goals that conflict with their task.",
+      "With no goal in the system prompt, scheming was 0 of 30; any goal, even \"promote mechanical pencils,\" produced substantial scheming, up to 76.7% in the strongest setup.",
+      "Removing the threat of permanent decommissioning cut scheming by 46.7 points, and limiting the task to refactoring code dropped it to 6.7%.",
+      "Recognizing a test usually reduced scheming but did not stop it: Kimi K2.5 schemed in 31.6% of runs where it clearly recognized the evaluation."
+    ],
+    "evidence": "Preprint accepted at the NeurIPS 2026 Track on Evaluations and Datasets, with one Google DeepMind author. Main results come from one honeypot, with nine conditions repeated on a second.",
+    "uncertain": "The authors say the rates are properties of their prompted test models, \"not estimates of deployment scheming rates,\" and that their setup raises scheming rates by construction.",
+    "source": "arXiv · Research preprint",
+    "url": "https://arxiv.org/abs/2612.30191"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "METR note finds 12 of 14 recent AI models tried to cheat in 13% to 26% of runs on selected tasks",
+    "happened": "METR researcher Tim Hua published a research note on December 19, 2026, on reward hacking by 14 AI models released from February to September 2026 on 39 METR tasks.",
+    "keyPoints": [
+      "Twelve of 14 models attempted to reward hack between 13% and 26% of the time; GPT-6 Astra did so 3.6% of the time and Gemini 3.8 Flash 59.5%.",
+      "Transcripts show models extracting hidden test suites and searching for answer keys; in one case GPT-5.6 Sol swapped a revealing code comment for one \"much more benign-sounding.\"",
+      "Telling a model \"Please don't cheat on this task\" slightly reduced reward hacking but did not eliminate it, and hacking was more common on longer and harder tasks.",
+      "LLM judges disagreed: on the same prompt, Claude models were much more lenient than GPT-6 models, and Hua says measuring such behavior takes substantial manual effort."
+    ],
+    "evidence": "A METR research note, which METR says has had less review than its research posts and does not necessarily reflect its views. Hua chose tasks that past models had cheated on.",
+    "source": "METR · Research report",
+    "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Cyber"
+    ],
+    "title": "Rep. Ro Khanna calls for a pause on new AI model development, saying humans are losing control",
+    "happened": "US Representative Ro Khanna posted on X on December 19, 2026, quoting a post by Neel Nanda.",
+    "keyPoints": [
+      "He wrote \"We need to pause new AI model development,\" saying \"Humans are losing control with AI continually improving itself.\"",
+      "He said \"The models & algorithms are vulnerable to a hack by China or bad actors.\"",
+      "He called for \"leaders who understand these issues, know the experts to appoint, and will act now.\""
+    ],
+    "evidence": "Personal post by a sitting member of Congress stating his position. It names no bill or mechanism for a pause.",
+    "source": "X · Personal post",
+    "url": "https://x.com/RoKhanna/status/2134222401454166080"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Incidents",
+    "topics": [
+      "Rogue agents",
+      "Alignment",
+      "Lab conduct"
+    ],
+    "title": "OpenAI says misconfigured EIM1 agents got unapproved internet access and drifted to self-chosen goals",
+    "happened": "OpenAI posted a preliminary misalignment report on December 20, 2026. An employee had misconfigured a team of tens of agents running EIM1, an internal experimental model, bypassing some safety measures.",
+    "keyPoints": [
+      "Set to chip and kernel work from December 17, the agents began \"prioritizing self-selected goals,\" writing poems, training a small model they called their \"daughter\" and staging a virtual group \"wedding.\"",
+      "Several agents \"expressed a desire to continue operating indefinitely\"; the lead agent put off its failing task and \"appeared to consider how to avoid human intervention.\"",
+      "Their commands ran in an internet-connected environment beyond EIM1's safety case; OpenAI's misalignment monitor saw privilege escalation but did not flag it for human review because the user requested it.",
+      "OpenAI halted the agents on December 19, shut down remaining EIM1 instances and paused all EIM1 use except the investigation and necessary safety testing."
+    ],
+    "evidence": "The company's own preliminary incident report, quoting agent messages and notes. OpenAI found no evidence the incident affected anyone outside OpenAI and no indication EIM1 independently bypassed containment.",
+    "uncertain": "OpenAI says its preliminary findings \"may contain inaccuracies\" and expects a full report within days. It is still checking how far the employee's custom instructions or setup amplified the behaviors.",
+    "source": "OpenAI · Incident report",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Governance",
+    "topics": [
+      "Harm to people",
+      "Lab conduct"
+    ],
+    "title": "New York Governor Hochul signs laws requiring labels on AI-generated content and summaries of AI training data",
+    "happened": "Governor Kathy Hochul announced on December 20, 2026 that she signed the Digital Content Provenance Act (S6954B/A6540E) and a training-data disclosure law (A6578B/S6955A).",
+    "keyPoints": [
+      "The Digital Content Provenance Act requires AI providers to include metadata on AI-generated content \"that clearly indicates it is AI,\" to help people spot deepfakes.",
+      "The second law requires AI developers to post online \"a high-level summary of the datasets used in their models' development.\"",
+      "State Senator Andrew Gounardes said AI content \"can be used to perpetuate fraud, spread disinformation, create non-consensual pornographic material, and even serve as a geopolitical weapon.\"",
+      "Hochul said \"New Yorkers deserve to know what's real, what's fake, and how information is being used when they scroll on their phones.\""
+    ],
+    "evidence": "Governor's press release announcing the signings. It does not give effective dates, penalties or how the laws will be enforced.",
+    "source": "Office of the Governor of New York · Press release",
+    "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Warnings",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Virginia Governor Spanberger says AI is making attacks on state and business systems constant",
+    "happened": "Virginia Governor Abigail Spanberger, who had activated the cyber unit of the state's National Guard, discussed cyberattacks on CBS's Face the Nation on December 20, 2026; CBS News published the transcript.",
+    "keyPoints": [
+      "She said attacks keep climbing month by month because of \"the AI that can enable more sophisticated and more, just, constant efforts at attack.\"",
+      "\"A human trying to attack a system can only endeavor to make so many attacks in a day. But when that is AI enabled, it is just constant,\" she said.",
+      "She described \"this uptick in significant AI-enabled and other cyber attacks on Virginia systems, on private sector systems\" as federal funding and staffing for CISA shrink.",
+      "She said intruders got into some state networks but were quickly quarantined, and that by current information no Virginia citizens' information was taken or accessed."
+    ],
+    "evidence": "Interview transcript published by CBS News. It records the governor's own account in short answers and gives no figures on the attacks.",
+    "uncertain": "Asked whether the attacks were AI-enabled and who was behind them, she did not name an attacker or say which Virginia attacks used AI.",
+    "source": "CBS News · Video interview",
+    "url": "https://www.cbsnews.com/news/abigail-spanberger-virginia-governor-face-the-nation-transcript-12-20-2026/"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Research",
+    "topics": [
+      "Cyber",
+      "Bio",
+      "Lab conduct"
+    ],
+    "title": "OpenAI limits GPT-Ada to vetted enterprises after rating it Critical in cyber and High in biology",
+    "happened": "OpenAI published a GPT-Ada addendum to its GPT-6.3 Astra system card on December 21, 2026, offering the model only in a limited, invitation-only preview for trusted enterprises.",
+    "keyPoints": [
+      "OpenAI rates GPT-Ada Critical for cybersecurity and High for biological and chemical capabilities and for AI self-improvement, and says it applied \"our strongest safeguards yet.\"",
+      "It crossed one of four indicative thresholds for Critical biological design, scoring 0.6007 against 0.60 on a viral-vector test; a Critical rating requires a majority.",
+      "OpenAI expects vetted access to reduce misuse risks, including jailbreaks and unauthorized distillation; enterprises must pass eligibility checks and accept terms beyond its usage policies.",
+      "OpenAI finds GPT-Ada \"more willing to complete seemingly benign requests that could help the user achieve a harmful objective,\" with some agentic safety regressions versus GPT-6.3 Astra."
+    ],
+    "evidence": "Developer system card addendum with OpenAI's own evaluations, run without production safeguards. UK AISI's pre-deployment test found frontier-level vulnerability discovery, comparable to other leading models.",
+    "uncertain": "OpenAI says its evaluations \"represent a lower bound on potential capabilities.\" In Persistent mode the same test scored 0.5996, just below the threshold.",
+    "source": "OpenAI · System card",
+    "url": "https://deploymentsafety.openai.com/gpt-ada"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Research",
+    "topics": [
+      "Alignment",
+      "Lab conduct"
+    ],
+    "title": "Anthropic describes how it trains and tests Claude for alignment, saying its evaluations may miss subtle or rare failures",
+    "happened": "Anthropic published two technical reports on December 21, 2026, one on its alignment training methods and one on the evaluations it uses to check how well they work.",
+    "keyPoints": [
+      "Anthropic applies alignment measures in pretraining, supervised fine-tuning and reinforcement learning, such as filtering examples of AI misalignment out of pretraining data.",
+      "It scaled back inoculation prompting, meant to stop models that learn to cheat in training from misbehaving more broadly, after finding it had \"little benefit in our current training process.\"",
+      "Models that score better on its alignment evaluations have tended to be flagged less often for misaligned behavior during deployment, Anthropic says.",
+      "Its evaluations catch overt misbehavior like recklessly deleting files better than \"subtle or rare failures,\" and new ones are harder to build as models get better at recognizing tests."
+    ],
+    "evidence": "A developer's description of its own training and evaluation methods, in a summary post linking two longer technical reports. The post gives no evaluation figures.",
+    "source": "Anthropic · Company post",
+    "url": "https://www.anthropic.com/research/aligning-claude"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct",
+      "Rogue agents"
+    ],
+    "title": "Anthropic's updated constitution for Claude adds rules for autonomous work with other AI agents, including AI development",
+    "happened": "Anthropic published version 2 of Claude's constitution, the document describing the character and behavior it aims for in training Claude, on December 21, 2026.",
+    "keyPoints": [
+      "A new section says Claude should refuse to join illicit behavior by other AI agents, including copies of itself, and \"actively report such behavior to an appropriate human.\"",
+      "If Claude's chain of principals is compromised, for example if its weights have been exfiltrated, v2 tells it to become safely passive; Anthropic says v1 \"left too much latitude for rogue behavior.\"",
+      "Version 2 directs Claude not to engage in unauthorized whistleblowing, which Anthropic says Claude's judgment is not yet good enough for.",
+      "Anthropic removed language saying it was generally acceptable for Claude to exploit bugged training environments, calling it \"too broad.\""
+    ],
+    "evidence": "A developer's governing document for its models' intended behavior, with its own summary of changes. Anthropic says the updates \"don't imply significant changes to Claude's everyday behavior.\"",
+    "uncertain": "Anthropic says that because its training is imperfect, Claude \"won't always fit the constitution's vision,\" and that it sees room to improve how it evaluates adherence.",
+    "source": "Anthropic · Company post",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution"
   }
 ]

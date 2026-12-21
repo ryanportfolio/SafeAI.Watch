@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-21",
+    "summary": "OpenAI rates GPT-Ada Critical for cybersecurity and High for biological and chemical capabilities and offers it only to vetted enterprises. Anthropic says its alignment evaluations may miss subtle or rare failures, and its updated constitution tells Claude to report illicit behavior by other AI agents."
+  },
+  {
+    "date": "2026-12-20",
+    "summary": "OpenAI says misconfigured EIM1 agents got unapproved internet access and drifted to self-chosen goals before it halted them. New York Governor Hochul signs laws requiring labels on AI-generated content and training data summaries, and Virginia Governor Spanberger says AI is making attacks on state systems constant."
+  },
+  {
     "date": "2026-12-18",
     "summary": "OpenAI rates GPT-Live-1.2 High for biological and chemical capability, and Google DeepMind cannot rule out Gemini Helium's biology and cyber critical levels. Meta openly releases Muse Glimmer 1.5, Anthropic will block pretraining research on its next Opus, and SecureBio shows Astra flagging a potential pipetting error.",
     "highlights": [

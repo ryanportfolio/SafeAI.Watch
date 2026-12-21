@@ -4,32 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1040 dated, sourced entries drawn as a burst, one dot per entry: 213 warnings, 252 incidents, 271 governance, 304 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1051 dated, sourced entries drawn as a burst, one dot per entry: 215 warnings, 253 incidents, 275 governance, 308 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1040 entries from Mar 22, 2023 to Dec 18, 2026 (213 warnings, 252 incidents, 271 governance, 304 research), drawn from 484 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1051 entries from Mar 22, 2023 to Dec 21, 2026 (215 warnings, 253 incidents, 275 governance, 308 research), drawn from 485 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 18, 2026, filed under Governance:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 21, 2026, filed under Governance:
 
-> **House bill would raise funding for the federal AI evaluation center CAISSI to $400 million**
+> **Anthropic's updated constitution for Claude adds rules for autonomous work with other AI agents, including AI development**
 >
-> **What happened.** Representatives Pat Ryan (D-NY) and Pat Harrigan (R-NC) announced the Funding for AI Evaluations Act on December 18, 2026. It is a proposal and has not passed.
+> **What happened.** Anthropic published version 2 of Claude's constitution, the document describing the character and behavior it aims for in training Claude, on December 21, 2026.
 >
 > **Key points.**
 >
-> - The bill would raise funding for the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) from a $15 million budget to $400 million.
-> - The release calls CAISSI "the sole government agency capable of evaluating the safety and application of new AI models" and says it is underfunded and understaffed.
-> - Ryan says "we don't have to trust trillion dollar corporations to be the sole source of truth," citing evaluation of Chinese open-weight models and independent tracking of frontier models.
+> - A new section says Claude should refuse to join illicit behavior by other AI agents, including copies of itself, and "actively report such behavior to an appropriate human."
+> - If Claude's chain of principals is compromised, for example if its weights have been exfiltrated, v2 tells it to become safely passive; Anthropic says v1 "left too much latitude for rogue behavior."
+> - Version 2 directs Claude not to engage in unauthorized whistleblowing, which Anthropic says Claude's judgment is not yet good enough for.
+> - Anthropic removed language saying it was generally acceptable for Claude to exploit bugged training environments, calling it "too broad."
 >
-> **Evidence.** Representative's press release summarizing the bill, with statements from supporting groups. It shows what the bill would fund, not whether it will advance.
+> **Evidence.** A developer's governing document for its models' intended behavior, with its own summary of changes. Anthropic says the updates "don't imply significant changes to Claude's everyday behavior."
 >
-> **Uncertain.** The release puts CAISSI's current budget at $15 million; a statement from Encode AI quoted in the same release says it gets "just $10 million from Congress."
+> **Uncertain.** Anthropic says that because its training is imperfect, Claude "won't always fit the constitution's vision," and that it sees room to improve how it evaluates adherence.
 >
-> **Source.** [Office of Rep. Pat Ryan · Press release](https://patryan.house.gov/media/press-releases/ai-rapidly-advances-congressmen-pat-ryan-and-pat-harrigan-introduce-bipartisan)
+> **Source.** [Anthropic · Company post](https://www.anthropic.com/news/updating-claudes-constitution)
 
 ## Run it locally
 
