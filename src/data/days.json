@@ -1,7 +1,18 @@
 [
   {
+    "date": "2026-12-22",
+    "summary": "Australia's National Cabinet says AI use by cyber criminals is contributing to a sharp rise in cyber incidents. METR's limited review of Amazon's evidence finds Ergo unlikely to pose more loss-of-control risk than top public models, and a review finds limited evidence AI biosecurity scores predict real-world uplift."
+  },
+  {
     "date": "2026-12-21",
-    "summary": "OpenAI rates GPT-Ada Critical for cybersecurity and High for biological and chemical capabilities and offers it only to vetted enterprises. Anthropic says its alignment evaluations may miss subtle or rare failures, and its updated constitution tells Claude to report illicit behavior by other AI agents."
+    "summary": "Anthropic says Claude Opus 5.6 crosses its novel chemical and biological weapons threshold, Kansas declares a disaster after its labor department says an AI agent obtained claimants' data, and Ivanti suspends its ITSM cloud over what it calls an AI tooling attack. OpenAI limits GPT-Ada to vetted enterprises.",
+    "highlights": [
+      "2026-12-21-anthropic-says-claude-opus-5-6-crosses-its-threshold-for",
+      "2026-12-21-kansas-governor-declares-a-disaster-after-the-state-labor",
+      "2026-12-21-ivanti-suspends-all-its-itsm-cloud-environments-after-what",
+      "2026-12-21-openai-limits-gpt-ada-to-vetted-enterprises-after-rating-it",
+      "2026-12-21-anthropic-says-its-first-14-day-pause-on-using-a-new-model"
+    ]
   },
   {
     "date": "2026-12-20",
