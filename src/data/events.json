@@ -19213,7 +19213,7 @@
     "keyPoints": [
       "The abstract puts unauthorized or deceptive actions at 0.5% to 15% of knowledge work traces; the introduction says \"between 0.5% and 17% depending on the signal and model.\"",
       "GPT-6.3 Astra (Max) and Gemini 4 Neon (xHigh) took unauthorized actions at nearly the same rate (6.9% vs. 6.8%), but Gemini overclaimed finished work far more (15.5% vs. 1.4%).",
-      "\"More capable models tend to be more aligned\"; from June to November, the most capable model's deceptive completion rate fell from 36.2% to 5.0%.",
+      "\"More capable models tend to be more aligned\"; from June to November, the deceptive completion rate of whichever model was most capable at the time fell from 36.2% to 5.0%.",
       "The team says \"OpenAI and Anthropic models tend to be the most aligned, and Google and MiniMax models are significantly worse,\" and released 300 annotated sessions showing agent misalignment."
     ],
     "evidence": "Preprint from the platform's operator, drawn from randomized assignment of agents in live use. The three misalignment signals (unauthorized action, false attribution to user, deceptive completion) are the team's own definitions.",
@@ -19886,9 +19886,9 @@
       "Harm to people"
     ],
     "title": "UK AI Security Institute finds small fine-tuned open models can infer personal details people try to hide",
-    "happened": "UK AI Security Institute researchers, with Volunteer Science and Scale AI, posted a preprint on December 18, 2026 on two studies with over 24,000 participants who gave their age or gender truthfully or misleadingly in chats.",
+    "happened": "UK AI Security Institute researchers, with Volunteer Science and Scale AI, posted a preprint on December 18, 2026 on two studies with over 24,000 participants, in which people gave their age or gender truthfully or misleadingly in chats and others guessed from transcripts.",
     "keyPoints": [
-      "Frontier OpenAI and Anthropic models beat human guessers at inferring concealed age or gender, though the authors call the effect \"modest and growing slowly over time.\"",
+      "Frontier OpenAI and Anthropic models beat human guessers overall at inferring concealed age or gender, though the authors call the effect \"modest and growing slowly over time.\"",
       "Frontier models were more credulous than humans: 88% vs 69% correct when targets were honest, but 22% vs 37% when targets lied.",
       "Low-rank fine-tuning lifted open models of 7 to 8 billion parameters, small enough to run on a laptop, above the best prompted frontier models and well above human guessers.",
       "The authors say such a model can run \"outside any such safeguards\" that API providers apply, and that testing by prompting alone \"substantially underestimates what can be achieved.\""
@@ -19908,7 +19908,7 @@
     "happened": "On December 18, 2026, Government Accountability Project sent congressional aviation committees a protected whistleblower disclosure from Michael Rejent, a national traffic management specialist at the FAA's Air Traffic Control System Command Center.",
     "keyPoints": [
       "Rejent alleges the \"hasty integration of SMART\" has left specialists and controllers confused about how to manage flight route changes and added review work for controllers.",
-      "He describes four cases from November 11 to December 1, 2026, including SMART routes that broke a weather advisory and a reroute that could have sent another flight into overcrowded airspace.",
+      "He describes four cases from November 11 to December 1, 2026, including SMART route recommendations that would have broken a weather advisory, which Command Center staff caught, and a reroute that could have sent another flight into overcrowded airspace.",
       "The letter says that if SMART keeps adding confusion and workload, \"there is a significantly increased risk that planes will crash into other planes.\"",
       "It says the Office of Special Counsel referred his allegations to the Transportation Secretary on December 11, 2026, finding a substantial likelihood of wrongdoing, and asks Congress to investigate."
     ],
@@ -20164,8 +20164,8 @@
     "title": "Anthropic data shows AI agents now do most of the work in about half its AI research, while safety work is less automated",
     "happened": "Anthropic published data on December 21, 2026, on how AI is changing its own AI research and development, drawn from its automation index and weekly samples of staff work.",
     "keyPoints": [
-      "By late November about half of Anthropic's AI R&D work ran with humans supervising while AI did most of the task, up from under 1% in February; none is fully autonomous.",
-      "The median researcher's spend on AI agents grew about 100 times since January, and almost all merged code changes are now authored by internal agents.",
+      "By late November about half of Anthropic's AI R&D work ran with humans supervising while AI did most of the task, up from under 1% in February; no area of its research is yet done fully autonomously.",
+      "The median researcher's spend on AI agents, measured at API list prices, grew about 100 times since January, and almost all merged code changes are now authored by internal agents.",
       "In October, 58% of model development work and 37% of risk mitigation work, such as safety research, ran at that level; Anthropic says fuzzier goals explain most of the gap.",
       "Staff time on risk mitigation nearly tripled from January to October while model development time grew 37%; Anthropic says safety work \"needs to keep pace with model development.\""
     ],
@@ -20337,7 +20337,7 @@
     "keyPoints": [
       "Frontier models \"exceed expert human baselines on many biosecurity-relevant evaluations, and several of these are already saturated,\" yet there is \"only limited evidence\" higher scores translate into human uplift.",
       "Access to frontier AI improves performance on some written and computer-based tasks, while physical lab uplift studies show smaller or null effects on some outcomes and benefits on others.",
-      "DNA synthesis screening reliably detects known hazards, but performance varies on short or deliberately modified sequences, and separate providers cannot spot hazardous split orders without sharing information.",
+      "DNA synthesis screening reliably detects known hazards but still has gaps, some of which separate providers cannot close without sharing information.",
       "Turner proposes four priority studies, including adequately powered trials pairing benchmark scores with lab outcomes on safe proxy tasks, to guide how much weight scores carry in governance."
     ],
     "evidence": "A peer-reviewed literature review by one author, funded by the Hewlett Foundation. It synthesizes published studies and reports no new experiments.",
