@@ -4,33 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1051 dated, sourced entries drawn as a burst, one dot per entry: 215 warnings, 253 incidents, 275 governance, 308 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1070 dated, sourced entries drawn as a burst, one dot per entry: 219 warnings, 256 incidents, 279 governance, 316 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1051 entries from Mar 22, 2023 to Dec 21, 2026 (215 warnings, 253 incidents, 275 governance, 308 research), drawn from 485 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1070 entries from Mar 22, 2023 to Dec 22, 2026 (219 warnings, 256 incidents, 279 governance, 316 research), drawn from 492 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 21, 2026, filed under Governance:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 22, 2026, filed under Governance:
 
-> **Anthropic's updated constitution for Claude adds rules for autonomous work with other AI agents, including AI development**
+> **Australia's National Cabinet says AI use by cyber criminals is contributing to a sharp rise in cyber incidents**
 >
-> **What happened.** Anthropic published version 2 of Claude's constitution, the document describing the character and behavior it aims for in training Claude, on December 21, 2026.
+> **What happened.** Australia's National Cabinet of federal, state and territory leaders met virtually on December 22, 2026 to discuss what its communique calls "the unprecedented wave of cyber security incidents."
 >
 > **Key points.**
 >
-> - Anthropic says a new section has Claude refuse to join illicit behavior by other AI agents, including copies of itself, and "actively report such behavior to an appropriate human."
-> - If Claude thinks its chain of principals has been compromised, for example if its weights have been exfiltrated, v2 tells it to become safely passive; Anthropic says v1 "left too much latitude for rogue behavior."
-> - Version 2 directs Claude not to engage in unauthorized whistleblowing, which Anthropic says Claude's judgment is not yet good enough for.
-> - Anthropic removed language on when Claude could acceptably exploit bugged training environments, calling it "too broad."
+> - The communique says "The use of AI by cyber criminals is contributing to the sharp rise of these incidents, making cyberattacks faster and easier to scale."
+> - Australian Signals Directorate chief Abigail Bradshaw told leaders ASD received 1,089 reports from July 1 to December 21, 2026, against 639 over the same period a year earlier.
+> - Most attacks involved data theft and some disrupted core services; leaders endorsed practical steps for people and businesses, such as passkeys and multi-factor authentication.
+> - Prime Minister Albanese reported on G20 meetings with world leaders and frontier AI firms on "the need for guardrails to mitigate against the risks posed by AI."
 >
-> **Evidence.** A developer's announcement summarizing changes to its own governing document, which it links separately. Anthropic says the updates "don't imply significant changes to Claude's everyday behavior."
+> **Evidence.** Official communique agreed by the country's heads of government. It does not say how many of the incidents involved AI or how that was established.
 >
-> **Uncertain.** Anthropic says that because its training is imperfect, Claude "won't always fit the constitution's vision," and that it sees room to improve how it evaluates adherence.
->
-> **Source.** [Anthropic · Company post](https://www.anthropic.com/news/updating-claudes-constitution)
+> **Source.** [Prime Minister of Australia · Joint statement](https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026)
 
 ## Run it locally
 
