@@ -20,7 +20,10 @@ merging.
   publishing is worth recording. Its `evidence` must say plainly that it is an argument. When
   the material was the input to this run, the default is no entry; if you add one anyway, say
   so in the PR and make the case there.
-- One URL per entry. Every quote and figure in an entry must appear in that linked source.
+- One URL per entry. Every quote and figure in an entry must appear in that linked source, and a
+  figure keeps the scope the source gives it: the group it counts (all studied models, not only
+  the removed ones), its unit (per attempt, not per task), and whether it is an average, an
+  estimate or a result from one test setup.
 - Give the source's key points (what it says, finds, argues or requires, including how it ties
   the event to biology or another theme the record follows) and separate what happened from
   what the evidence shows. Add what remains uncertain only when something material is open.
