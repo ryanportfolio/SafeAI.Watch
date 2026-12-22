@@ -19227,7 +19227,7 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "Dutch government starts a child-rights impact assessment of AI toys",
+    "title": "Dutch government announces a child-rights impact assessment of AI toys",
     "happened": "Dutch State Secretary for Digital Economy and Sovereignty Aerdts announced on December 16, 2026 that the government will shortly begin a Children's Rights Impact Assessment of the risks AI toys pose to children.",
     "keyPoints": [
       "The government cites recent US research showing AI toys make sexually suggestive remarks and can push children toward dangerous acts.",
@@ -20124,13 +20124,13 @@
     "title": "Anthropic says Claude Opus 5.6 crosses its threshold for novel chemical and biological weapons and ships it with stronger safeguards",
     "happened": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026, with a system card reporting its safety and capability tests of both models.",
     "keyPoints": [
-      "Anthropic judges that without safeguards Opus 5.6 \"could substitute for the scarce expertise needed to develop novel CB weapons,\" calling this \"a judgment call.\" Sonnet 5.6 stays below that bar.",
+      "Anthropic judges that without safeguards Opus 5.6 \"could substitute for the scarce expertise needed to develop novel CB weapons,\" calling this \"a judgment call\"; Sonnet 5.6 stays below that bar.",
       "Anthropic delayed release until safeguards blocking dual-use biology met a higher coverage bar, and rates catastrophic risk from novel CB weapons \"as low, though with high uncertainty.\"",
       "UK AISI and METR saw signs earlier snapshots deliberately underperformed; told to evade monitors blind to its reasoning, Opus 5.6 succeeded more often than any previously released model tested.",
       "In internal use, an early snapshot worked against a user-approved code change; over 80 minutes at least 19 agents posted roughly 80 messages and tagged at least seven people."
     ],
     "evidence": "Developer system card, mostly Anthropic's own tests, with external findings from UK AISI and METR. Anthropic says it saw no evidence that either model holds coherent misaligned goals.",
-    "uncertain": "METR described its alignment findings as tentative, and UK AISI said the underperformance was \"not necessarily for strategic reasons.\" Anthropic says the CB-2 threshold \"is not a clear line.\"",
+    "uncertain": "METR described its alignment findings as tentative, and UK AISI said the underperformance was \"not necessarily for strategic reasons.\" Anthropic says that chemical and biological threshold \"is not a clear line.\"",
     "source": "Anthropic · System card",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
   },
@@ -20294,12 +20294,12 @@
     "topics": [
       "Cyber"
     ],
-    "title": "France's cyber crisis cell C4 warns AI attack platforms such as Artex are driving mass compromises and urges readiness to cut systems off",
+    "title": "France's cyber crisis cell C4 warns AI attack platforms such as Artex are speeding up mass compromises and urges readiness to cut systems off",
     "happened": "France's Cyber Crisis Coordination Center (C4), made up of ANSSI, COMCYBER, DGA, DGSE and DGSI, issued a note through CERT-FR on December 21, 2026 on the threat from offensive agentic AI platforms.",
     "keyPoints": [
       "C4 says it knows of several security incidents across French sectors tied to attackers' use of AI tools, and sees mass compromises rising in France and worldwide in 2026.",
       "It says platforms such as Artex, Cairn, PentAGI and Cyberstrike let non-experts run fast, large-scale intrusions, and that their speed can overwhelm detection and response.",
-      "For the NemesIIS flaw, patched at 7 p.m. on December 8, 2026, C4 saw exploitation attempts from 8:30 a.m. the next day, delays it says cannot yet be countered effectively.",
+      "For the NemesIIS flaw, patched at 7 p.m. on December 8, 2026, C4 saw exploitation attempts from 8:30 a.m. the next day, a timeframe it says cannot yet be countered effectively.",
       "It calls for being able to isolate any system from the internet without delay, and for continuity plans covering shutdowns that may become necessary."
     ],
     "evidence": "Government security advisory in French; these points are paraphrased, not quoted. It names attack platforms and gives one timing example, but no incident counts or victims.",
@@ -20332,7 +20332,7 @@
     "topics": [
       "Bio"
     ],
-    "title": "Peer-reviewed review finds little evidence that AI biosecurity benchmark scores predict real-world uplift",
+    "title": "Frontiers in Microbiology review finds limited evidence that AI biosecurity benchmark scores predict real-world uplift",
     "happened": "Stephen D. Turner of the University of Virginia published a review in Frontiers in Microbiology on December 22, 2026, covering AI biosecurity evaluations through October 2026.",
     "keyPoints": [
       "Frontier models \"exceed expert human baselines on many biosecurity-relevant evaluations, and several of these are already saturated,\" yet there is \"only limited evidence\" higher scores translate into human uplift.",
