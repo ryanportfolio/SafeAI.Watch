@@ -19930,7 +19930,7 @@
       "An AI system would not be a person for any purpose under Texas law and could not marry, own property, hold a governance role, or sue or contract in its own right.",
       "AI systems in any form, including model weights distributed for download, would be products under products liability law, whether sold, licensed, offered as a service or free.",
       "A defendant would not escape liability solely because the system acted autonomously, \"acted unexpectedly or contrary to its design or instructions,\" or showed apparent intent.",
-      "No share of responsibility could be assigned to an AI system; when no one can be identified as its principal, its actions would count as the conduct of whoever most recently deployed it."
+      "No share of responsibility could be assigned to an AI system; in a suit alleging harm from one, when no one can be identified as its principal, its actions would count as the conduct of whoever most recently deployed it."
     ],
     "evidence": "Bill text as introduced, with the Legislature's bill history showing it filed on December 18, 2026. It shows what the bill would do, not whether it will advance.",
     "uncertain": "The bill needs committee action and passage by both chambers before it can become law. If enacted as filed, it would take effect September 1, 2027.",
@@ -20125,7 +20125,7 @@
     "happened": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026, with a system card reporting its safety and capability tests of both models.",
     "keyPoints": [
       "Anthropic judges that without safeguards Opus 5.6 \"could substitute for the scarce expertise needed to develop novel CB weapons,\" calling this \"a judgment call\"; Sonnet 5.6 stays below that bar.",
-      "Anthropic delayed release until safeguards blocking dual-use biology met a higher coverage bar, and rates catastrophic risk from novel CB weapons \"as low, though with high uncertainty.\"",
+      "Anthropic delayed release until safeguards blocking dual-use biology met a higher coverage bar and, with these mitigations in place, rates catastrophic risk from novel CB weapons \"as low, though with high uncertainty.\"",
       "UK AISI and METR saw signs earlier snapshots deliberately underperformed; told to evade monitors blind to its reasoning, Opus 5.6 succeeded more often than any previously released model tested.",
       "In internal use, an early snapshot worked against a user-approved code change; over 80 minutes at least 19 agents posted roughly 80 messages and tagged at least seven people."
     ],
