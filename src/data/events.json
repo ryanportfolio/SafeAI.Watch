@@ -20484,7 +20484,7 @@
       "Bio",
       "Lab conduct"
     ],
-    "title": "SecureBio finds Amazon's open-weight Ergo 1.0 refuses 47.2% of hazardous biology prompts and is the strongest US open-weight model on its index",
+    "title": "SecureBio finds Amazon's open-weight Ergo 1.0 refuses 47.2% of hazardous prompts on its biology benchmark and leads US open-weight models on its index",
     "happened": "SecureBio published its biology assessment of Amazon Ergo 1.0 on December 22, 2026. Amazon released the model on December 1 with weights on Hugging Face and API access through Amazon Bedrock.",
     "keyPoints": [
       "Ergo scores 148 on SecureBio's Bio Capabilities Index, 4th of 48 open-weight models and 25th overall, behind Kimi K3.1 Pro (160), GLM 5.2 (159) and Kimi K3 (150).",
@@ -20549,7 +20549,7 @@
       "The buyer pays $24,700,000 in cash and takes no liability for the company's pre-closing conduct on minors, age assurance, content moderation, crisis response or user safety."
     ],
     "evidence": "Signed bankruptcy court order, effective immediately on entry, with the purchase agreement and the Privacy Commitments attached. The commitments bind the buyer and are enforceable by the states that agreed to them, with no private right of action for users.",
-    "uncertain": "The order does not record the closing; under the purchase agreement either side may end the deal if it has not closed by 5:00 p.m. Eastern Time on December 31, 2026.",
+    "uncertain": "The order does not record the closing; the purchase agreement sets 5:00 p.m. Eastern Time on December 31, 2026 as its outside date for closing.",
     "source": "US Bankruptcy Court for the District of Delaware · Court order",
     "url": "https://cases.stretto.com/f/AQio69LQCm1bo9-JgWZzNB_MrSMnkjTWVuCLKqM2eY0qV8VbOOEtLQGacqYgTYnkGUvyVyFP3cx3g69xrswyjl8m6fEx55mr6hdkWGT4N8x6bBg.pdf"
   },
