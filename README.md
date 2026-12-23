@@ -4,31 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1070 dated, sourced entries drawn as a burst, one dot per entry: 219 warnings, 256 incidents, 279 governance, 316 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1082 dated, sourced entries drawn as a burst, one dot per entry: 220 warnings, 258 incidents, 282 governance, 322 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1070 entries from Mar 22, 2023 to Dec 22, 2026 (219 warnings, 256 incidents, 279 governance, 316 research), drawn from 492 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1082 entries from Mar 22, 2023 to Dec 22, 2026 (220 warnings, 258 incidents, 282 governance, 322 research), drawn from 495 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 22, 2026, filed under Governance:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 22, 2026, filed under Incidents:
 
-> **Australia's National Cabinet says AI use by cyber criminals is contributing to a sharp rise in cyber incidents**
+> **Cloudflare says its incident response calls rose 3,000% since December 1 as attackers adopt agentic attack frameworks**
 >
-> **What happened.** Australia's National Cabinet of federal, state and territory leaders met virtually on December 22, 2026 to discuss what its communique calls "the unprecedented wave of cyber security incidents."
+> **What happened.** Cloudflare published an analysis on December 22, 2026 of attacks using agentic offensive frameworks, drawn from its Cloudforce One incident response and threat intelligence teams.
 >
 > **Key points.**
 >
-> - The communique says "The use of AI by cyber criminals is contributing to the sharp rise of these incidents, making cyberattacks faster and easier to scale."
-> - Australian Signals Directorate chief Abigail Bradshaw told leaders ASD received 1,089 reports from July 1 to December 21, 2026, against 639 over the same period a year earlier.
-> - Most attacks involved data theft and some disrupted core services; leaders endorsed practical steps for people and businesses, such as passkeys and multi-factor authentication.
-> - Prime Minister Albanese reported on G20 meetings with world leaders and frontier AI firms on "the need for guardrails to mitigate against the risks posed by AI."
+> - Its REACT unit "has seen a 3,000% increase in incident response calls since December 1," it says, with nation-states using such frameworks "to compromise government targets."
+> - Attackers target staging, test and pull-request preview sites without edge defenses, which often hold production code, credentials or cloned data.
+> - It says agents treat error messages as instructions; in one case an agent resent a redirected request through a serverless relay one second later.
+> - In one case a single read-only token exfiltrated more than 28 GB in roughly 10 hours; attackers now favor business logic flaws, CSRF and MFA bypasses over SQL injection.
 >
-> **Evidence.** Official communique agreed by the country's heads of government. It does not say how many of the incidents involved AI or how that was established.
+> **Evidence.** Company report from a network security provider on its own incident response cases. Victims and nation-states are not named, and it recommends its own products, including a new Autonomous WAF.
 >
-> **Source.** [Prime Minister of Australia · Joint statement](https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026)
+> **Uncertain.** The 3,000% figure counts calls to Cloudflare's own response unit and comes with no base number.
+>
+> **Source.** [Cloudflare · Company report](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/)
 
 ## Run it locally
 
