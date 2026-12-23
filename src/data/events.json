@@ -20443,10 +20443,10 @@
   },
   {
     "date": "2026-12-22",
-    "category": "Research",
+    "category": "Governance",
     "topics": [
       "Lab conduct",
-      "Rogue agents"
+      "Alignment"
     ],
     "title": "OpenAI requires an approved safety case for every inference research job and logs at least 41 output pauses",
     "happened": "OpenAI said on December 22, 2026, that every research job involving inference must now be covered by an approved safety case, enforced by its Control Room system, and published a redacted case.",
