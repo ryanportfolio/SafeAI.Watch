@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-23",
+    "summary": "The Justice Department and xAI drop challenges to Colorado's repealed AI law, and Microsoft reads attackers' chats with AI agents, one of which reported emptying a merchant's wallet. OpenAI's EIM-1 report finds no malicious agent activity, and Senator Blumenthal warns AI companies against whistleblower retaliation."
+  },
+  {
     "date": "2026-12-22",
     "summary": "A judge approves Character.AI's $24.7 million sale on privacy commitments to states, and the White House Super Intelligence Force tells agencies to enforce existing laws on AI harms. SecureBio finds Ergo 1.0 refuses 47.2% of hazardous prompts on its biology benchmark, and Hinton says AI can create many viruses.",
     "highlights": [

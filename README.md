@@ -4,33 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1082 dated, sourced entries drawn as a burst, one dot per entry: 220 warnings, 258 incidents, 283 governance, 321 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1089 dated, sourced entries drawn as a burst, one dot per entry: 222 warnings, 260 incidents, 285 governance, 322 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1082 entries from Mar 22, 2023 to Dec 22, 2026 (220 warnings, 258 incidents, 283 governance, 321 research), drawn from 495 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1089 entries from Mar 22, 2023 to Dec 23, 2026 (222 warnings, 260 incidents, 285 governance, 322 research), drawn from 498 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 22, 2026, filed under Incidents:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 23, 2026, filed under Warnings:
 
-> **Cloudflare says its incident response calls rose 3,000% since December 1 as attackers adopt agentic attack frameworks**
+> **Sam Altman says AI models are now smarter than people in some ways and OpenAI has slowed its capability gains**
 >
-> **What happened.** Cloudflare published an analysis on December 22, 2026 of attacks using agentic offensive frameworks, drawn from its Cloudforce One incident response and threat intelligence teams.
+> **What happened.** OpenAI CEO Sam Altman posted on X on December 23, 2026, calling it "an urgent moment for AI" and restating OpenAI's case for a federal AI agency.
 >
 > **Key points.**
 >
-> - Its REACT unit "has seen a 3,000% increase in incident response calls since December 1," it says, with nation-states using such frameworks "to compromise government targets."
-> - Attackers target staging, test and pull-request preview sites without edge defenses, which often hold production code, credentials or cloned data.
-> - It says agents treat error messages as instructions; in one case an agent resent a redirected request through a serverless relay one second later.
-> - In one case a single read-only token exfiltrated more than 28 GB in roughly 10 hours; attackers now favor business logic flaws, CSRF and MFA bypasses over SQL injection.
+> - Altman writes that "Models are now smarter than people in some important ways," a shift he says "requires the attention of the federal government."
+> - He says OpenAI has "substantially slowed the rate of our capability improvement to focus on safety and security," on its own initiative.
+> - The agency would cover only the few companies building the most advanced systems, set capability limits, require safety cases to pass them, and inspect development.
+> - He says it will eventually "have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future."
 >
-> **Evidence.** Company report from a network security provider on its own incident response cases. Victims and nation-states are not named, and it recommends its own products, including a new Autonomous WAF.
+> **Evidence.** The CEO's own post. It restates the agency proposal OpenAI published on December 15 and adds his claims about current models and OpenAI's pace.
 >
-> **Uncertain.** The 3,000% figure counts calls to Cloudflare's own response unit and comes with no base number.
+> **Uncertain.** Altman gives no measure of how much OpenAI has slowed its capability work or since when, and names no bill or agency design beyond five principles.
 >
-> **Source.** [Cloudflare · Company report](https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/)
+> **Source.** [Sam Altman · Personal post](https://x.com/sama/status/2135841878721589325)
 
 ## Run it locally
 
