@@ -23,7 +23,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > - Altman writes that "Models are now smarter than people in some important ways," a shift he says "requires the attention of the federal government."
 > - He says OpenAI has "substantially slowed the rate of our capability improvement to focus on safety and security," on its own initiative.
-> - The agency would cover only the few companies building the most advanced systems, set capability limits, require safety cases to pass them, and inspect development.
+> - The agency would cover only the few companies building the most advanced systems and only systems "reasonably capable of causing catastrophic harm," set capability limits and inspect development.
 > - He says it will eventually "have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future."
 >
 > **Evidence.** The CEO's own post. It restates the agency proposal OpenAI published on December 15 and adds his claims about current models and OpenAI's pace.
