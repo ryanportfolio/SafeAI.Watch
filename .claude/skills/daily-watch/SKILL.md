@@ -1,6 +1,6 @@
 ---
 name: daily-watch
-description: "Daily unattended research run for SafeAI.watch: scan labs, evaluators, governments, courts, preprints, news, and X and Bluesky for early signals of new AI safety and security events, keep only what clears the publish bar, and open or update one PR through the add-source workflow. Most days it publishes nothing. Use for /daily-watch or when the safeai-daily-watch scheduled task fires."
+description: "Daily unattended research run for SafeAI.watch: scan labs, evaluators, governments, courts, preprints, news, and X and Bluesky for early signals of new AI safety and security events, keep only what clears the publish bar, open or update one PR through the add-source workflow, and merge it after Codex and Neon reviews. Most days it publishes nothing. Use for /daily-watch or when the safeai-daily-watch scheduled task fires."
 ---
 
 # Daily watch
@@ -14,10 +14,12 @@ skip it and record why in the run report. Topics and day briefs cannot be skippe
 build fails without them. When a topic, a summary or a Five to read pick is a close call, make
 the call add-source `references/topics.md` supports best and list it in the PR
 body under "Judgment calls", with the option you passed over, so the user can change it
-before merging. Invocation authorizes reading, a branch, commits,
-push, and opening or updating one PR. It does not authorize merging, pushing to `main`,
-force-pushing, or deleting anything on GitHub. The user merges with `/merge`, which runs the
-Codex review; do not run `/codex-review` yourself.
+with a follow-up after the merge. Invocation authorizes reading, a branch, commits,
+push, opening or updating one PR, and step 10's review and merge. The owner decided on
+2026-12-24 that this routine merges its own PR after review; a merge to `main` publishes the
+site through Vercel. It does not authorize pushing to `main` directly, force-pushing,
+merging any other PR, or deleting anything on GitHub. Run `/codex-review` and `/neon-review`
+only in step 10.
 
 ## Rules
 
@@ -62,7 +64,7 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
    timelines start three days before `last-run.json` `date` (the full 30 days on the first
    run), because posts do not appear in a timeline after the fact. Check for an open
    routine PR:
-   `gh pr list --repo ryanportfolio/SafeAI.Watch --state open --json number,headRefName,url`
+   `gh pr list --repo ryanportfolio/SafeAI.Watch --state open --json number,headRefName,url,body`
    and keep the PR whose `headRefName` starts with `daily-watch/`.
    The record to dedupe against is `origin/main`'s `events.json` plus that PR branch's, if
    one is open. Export the skill's scripts from `origin/main` into `runs/<date>/bin/`
@@ -112,7 +114,7 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
    them in parallel subagents grouped by theme (add-source fan-out mode), each writing its
    entries to its own file, then merge them into `events.json` in date order. Write every
    judged candidate's verdict to this run's `runs/<date>/verdicts.jsonl`, not to
-   `seen.jsonl`: verdicts reach the ledger only in step 10, after delivery, so a run that
+   `seen.jsonl`: verdicts reach the ledger only in step 11, after delivery, so a run that
    fails partway leaves nothing suppressed and the next run judges those candidates again.
 5. **Nothing passes.** Append `verdicts.jsonl` to `seen.jsonl`, write `report.md`, update
    `last-run.json`, update `tracked.jsonl` for the items the follow-ups lane checked, and
@@ -167,17 +169,62 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
    (close topic, summary or Five to read decisions, each with the option passed over); held and skipped
    candidates worth the user's attention, with reasons; paywall routes tried; placement
    suggestions; checks run. End with the PR attribution line.
-10. **Close out.** Write `report.md` (window, counts per lane, verdicts, follow-up changes,
-   topics assigned to each new entry, day briefs written or changed, PR link) and write
-   today's date to `last-run.json`. Only now, with the push and PR
-   confirmed, append `verdicts.jsonl` to `seen.jsonl`: entries in the PR as `pr` with its
-   number, entries dropped at verification as `held` or `skipped` with the reason, and the
+10. **Review and merge.** The owner decided on 2026-12-24 that this routine reviews and
+   merges its own PR. This is the normal review path, not `/merge` merge mode: do not open
+   `.claude/skills/merge/SKILL.md`, whose merge mode needs a typed command. Check the PR
+   from step 9 with `gh pr view <n> --repo ryanportfolio/SafeAI.Watch --json
+   headRefName,author,files,body`: its head branch starts with `daily-watch/`, its author is
+   this machine's `gh` login, and it changes only `src/data/events.json`,
+   `src/data/days.json`, `README.md` and `assets/readme/*`. If any check fails, or the body
+   already has an `Auto-merge: blocked` section from an earlier run, skip to step 11 and
+   leave the PR open; this run still adds its entries to a blocked PR (step 6) but spends no
+   reviews on it until the owner resolves it. Nobody is present to answer or waive anything,
+   so every "stop and ask" in a review skill, and every "stop and report" in steps 6 and 8
+   reached from this step, means the PR is blocked.
+   - **Round.** Run `/codex-review` and `/neon-review` (`gemini-4-neon-high`) in parallel, one
+     subagent each, on the PR's branch diff (`--base origin/main`) at the current head.
+     Both reviewers only report: tell each to make no edits, commits or pushes, whatever its
+     skill says about fixing, and wait for both before any fix. Verify every finding as each
+     skill says. A reviewer that does not complete (after Codex's one retry; Neon has none)
+     blocks the PR.
+   - **Fix.** Fix confirmed 🔴 and 🟡 findings only, never 🟢, inside the four allowed files
+     and under every rule above (add-source rules, entries.md, topics.md). A finding that an
+     entry is unsupported, wrong or misleading is fixed by correcting the entry from its
+     source or dropping it; never argue it away. A fix that changes or drops an entry redoes
+     that date's brief per step 7. Then rerun step 8's checks (`npm run build`, the README
+     build, `--check` and `--lint`), commit, push. A finding that needs any other file, or an
+     unproven security or data-loss concern, blocks the PR.
+   - **Main moved.** Before each round and before merging, `git fetch origin`. If
+     `origin/main` has commits the branch lacks, merge it in exactly as step 6 says (the same
+     abort, duplicate and brief rules), rerun step 8's checks, and push; the next round
+     reviews that head.
+   - **Cap.** At most 3 rounds. A round that pushed anything is followed by another round at
+     the new head. Pass = the latest round ran at the current head, both reviewers completed,
+     and no confirmed 🔴 or 🟡 remains. No pass after 3 rounds blocks the PR.
+   - **Merge.** On a pass, check CI on that head (`gh pr checks <n> --repo
+     ryanportfolio/SafeAI.Watch`): `Node`, `Firmware` and `README` must each be listed and
+     pass; pending: wait up to 15 minutes; missing, failing or still pending: blocked. Then
+     `gh pr merge <n> --repo ryanportfolio/SafeAI.Watch --squash --match-head-commit <head>`
+     and confirm with `gh pr view <n> --repo ryanportfolio/SafeAI.Watch --json
+     state,mergeCommit`. A refused merge or a state other than `MERGED`: blocked. Vercel
+     deploys production on its own.
+   - **Blocked.** Discard any fix not yet pushed so the worktree is clean, append a dated
+     `Auto-merge: blocked` section to the PR body with the open findings and the reason, and
+     go to step 11. The PR waits for the owner.
+11. **Close out.** Write `report.md` (window, counts per lane, verdicts, follow-up changes,
+   topics assigned to each new entry, day briefs written or changed, PR link, merged or
+   blocked with the reason, and per step 10 round: the reviewers that ran, the findings
+   that survived verification, and what was fixed) and write today's date to `last-run.json`. Only now, with the
+   push and PR confirmed, append `verdicts.jsonl` to `seen.jsonl`: entries in the PR as `pr`
+   with its number (`published` once it merged), entries dropped at verification or by a
+   step 10 fix as `held` or `skipped` with the reason (also when an earlier run added the
+   entry), and the
    rest as judged. If delivery failed, append nothing and say so in the report. Append to `tracked.jsonl`: a line
    for every new entry in the PR that bar.md says to track (with its official status page
    and current status), an updated line for every tracked item checked this run (status,
    `lastChecked`), and `open: false` for items whose outcome is now final. Drop items whose
-   only entry was in a PR closed without merging. Remove the worktree with `git worktree remove <path>` once the push
-   succeeded (its `node_modules` is a real folder from `npm ci`, not a link). Close any
-   browser you opened. End the run with a four-line summary: entries added, each with its
-   topics; day briefs written or updated, by date, or "none"; PR link or "no PR"; notable
-   held items.
+   only entry was in a PR closed without merging. Remove the worktree with `git worktree remove <path>` once the PR
+   merged or was left blocked (its `node_modules` is a real folder from `npm ci`, not a
+   link). Close any browser you opened. End the run with a four-line summary: entries added,
+   each with its topics; day briefs written or updated, by date, or "none"; PR link with
+   "merged" or "blocked: <reason>", or "no PR"; notable held items.
