@@ -28,7 +28,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > **Evidence.** The CEO's own post. It restates the agency proposal OpenAI published on December 15 and adds his claims about current models and OpenAI's pace.
 >
-> **Uncertain.** Altman gives no measure of how much OpenAI has slowed its capability work or since when, and names no bill or agency design beyond five principles.
+> **Uncertain.** Altman gives no measure of how much OpenAI has slowed its capability work or since when, and names no bill.
 >
 > **Source.** [Sam Altman · Personal post](https://x.com/sama/status/2135841878721589325)
 
