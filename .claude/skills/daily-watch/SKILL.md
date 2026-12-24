@@ -179,11 +179,14 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
    already has an `Auto-merge: blocked` section from an earlier run, skip to step 11 and
    leave the PR open; this run still adds its entries to a blocked PR (step 6) but spends no
    reviews on it until the owner resolves it. Nobody is present to answer or waive anything,
-   so every "stop and ask" in a review skill means the PR is blocked.
+   so every "stop and ask" in a review skill, and every "stop and report" in steps 6 and 8
+   reached from this step, means the PR is blocked.
    - **Round.** Run `/codex-review` and `/neon-review` (`gemini-4-neon-high`) in parallel, one
-     subagent each, on the PR's branch diff (`--base origin/main`) at the current head, and
-     verify every finding as each skill says. Both must complete; a reviewer that still
-     fails after its skill's one retry blocks the PR.
+     subagent each, on the PR's branch diff (`--base origin/main`) at the current head.
+     Both reviewers only report: tell each to make no edits, commits or pushes, whatever its
+     skill says about fixing, and wait for both before any fix. Verify every finding as each
+     skill says. A reviewer that does not complete (after Codex's one retry; Neon has none)
+     blocks the PR.
    - **Fix.** Fix confirmed 🔴 and 🟡 findings only, never 🟢, inside the four allowed files
      and under every rule above (add-source rules, entries.md, topics.md). A finding that an
      entry is unsupported, wrong or misleading is fixed by correcting the entry from its
@@ -199,17 +202,19 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
      the new head. Pass = the latest round ran at the current head, both reviewers completed,
      and no confirmed 🔴 or 🟡 remains. No pass after 3 rounds blocks the PR.
    - **Merge.** On a pass, check CI on that head (`gh pr checks <n> --repo
-     ryanportfolio/SafeAI.Watch`; pending: wait up to 15 minutes; failing or still pending:
-     blocked). Then `gh pr merge <n> --repo ryanportfolio/SafeAI.Watch --squash
-     --match-head-commit <head>` and confirm with `gh pr view <n> --repo
-     ryanportfolio/SafeAI.Watch --json state,mergeCommit`. Vercel deploys production on its
-     own.
-   - **Blocked.** Push or discard any partial fix so the worktree is clean, append a dated
+     ryanportfolio/SafeAI.Watch`): `Node`, `Firmware` and `README` must each be listed and
+     pass; pending: wait up to 15 minutes; missing, failing or still pending: blocked. Then
+     `gh pr merge <n> --repo ryanportfolio/SafeAI.Watch --squash --match-head-commit <head>`
+     and confirm with `gh pr view <n> --repo ryanportfolio/SafeAI.Watch --json
+     state,mergeCommit`. A refused merge or a state other than `MERGED`: blocked. Vercel
+     deploys production on its own.
+   - **Blocked.** Discard any fix not yet pushed so the worktree is clean, append a dated
      `Auto-merge: blocked` section to the PR body with the open findings and the reason, and
      go to step 11. The PR waits for the owner.
 11. **Close out.** Write `report.md` (window, counts per lane, verdicts, follow-up changes,
    topics assigned to each new entry, day briefs written or changed, PR link, merged or
-   blocked with the reason) and write today's date to `last-run.json`. Only now, with the
+   blocked with the reason, and per step 10 round: the reviewers that ran, the findings
+   that survived verification, and what was fixed) and write today's date to `last-run.json`. Only now, with the
    push and PR confirmed, append `verdicts.jsonl` to `seen.jsonl`: entries in the PR as `pr`
    with its number (`published` once it merged), entries dropped at verification or by a
    step 10 fix as `held` or `skipped` with the reason (also when an earlier run added the
