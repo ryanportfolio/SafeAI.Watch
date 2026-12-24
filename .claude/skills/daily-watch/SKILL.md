@@ -1,6 +1,6 @@
 ---
 name: daily-watch
-description: "Daily unattended research run for SafeAI.watch: scan labs, evaluators, governments, courts, preprints, news, and X and Bluesky for early signals of new AI safety and security events, keep only what clears the publish bar, and open or update one PR through the add-source workflow. Most days it publishes nothing. Use for /daily-watch or when the safeai-daily-watch scheduled task fires."
+description: "Daily unattended research run for SafeAI.watch: scan labs, evaluators, governments, courts, preprints, news, and X and Bluesky for early signals of new AI safety and security events, keep only what clears the publish bar, open or update one PR through the add-source workflow, and merge it through the /merge loop. Most days it publishes nothing. Use for /daily-watch or when the safeai-daily-watch scheduled task fires."
 ---
 
 # Daily watch
@@ -14,10 +14,12 @@ skip it and record why in the run report. Topics and day briefs cannot be skippe
 build fails without them. When a topic, a summary or a Five to read pick is a close call, make
 the call add-source `references/topics.md` supports best and list it in the PR
 body under "Judgment calls", with the option you passed over, so the user can change it
-before merging. Invocation authorizes reading, a branch, commits,
-push, and opening or updating one PR. It does not authorize merging, pushing to `main`,
-force-pushing, or deleting anything on GitHub. The user merges with `/merge`, which runs the
-Codex review; do not run `/codex-review` yourself.
+with a follow-up after the merge. Invocation authorizes reading, a branch, commits,
+push, opening or updating one PR, and the merge loop in step 10. The owner decided on
+2026-12-24 that this routine runs `/merge` on its own PR; a merge to `main` publishes the
+site through Vercel. It does not authorize pushing to `main` directly, force-pushing,
+merging any other PR, or deleting anything on GitHub. Do not run a separate `/codex-review`
+or `/neon-review`: step 10's merge loop runs them.
 
 ## Rules
 
@@ -112,7 +114,7 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
    them in parallel subagents grouped by theme (add-source fan-out mode), each writing its
    entries to its own file, then merge them into `events.json` in date order. Write every
    judged candidate's verdict to this run's `runs/<date>/verdicts.jsonl`, not to
-   `seen.jsonl`: verdicts reach the ledger only in step 10, after delivery, so a run that
+   `seen.jsonl`: verdicts reach the ledger only in step 11, after delivery, so a run that
    fails partway leaves nothing suppressed and the next run judges those candidates again.
 5. **Nothing passes.** Append `verdicts.jsonl` to `seen.jsonl`, write `report.md`, update
    `last-run.json`, update `tracked.jsonl` for the items the follow-ups lane checked, and
@@ -167,17 +169,40 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
    (close topic, summary or Five to read decisions, each with the option passed over); held and skipped
    candidates worth the user's attention, with reasons; paywall routes tried; placement
    suggestions; checks run. End with the PR attribution line.
-10. **Close out.** Write `report.md` (window, counts per lane, verdicts, follow-up changes,
-   topics assigned to each new entry, day briefs written or changed, PR link) and write
-   today's date to `last-run.json`. Only now, with the push and PR
-   confirmed, append `verdicts.jsonl` to `seen.jsonl`: entries in the PR as `pr` with its
-   number, entries dropped at verification as `held` or `skipped` with the reason, and the
+10. **Merge.** The owner's standing decision of 2026-12-24 counts as the typed `/merge`
+   command for this routine's own PR only, and turns merge mode on for this run. Read
+   `.claude/skills/merge/SKILL.md` and its `references/` in the worktree and follow its
+   Steps 1 to 5 on the PR from step 9. The PR qualifies only when its head branch is
+   `daily-watch/<date>`, its author is this machine's `gh` login, and it changes only
+   `src/data/events.json`, `src/data/days.json`, `README.md` and `assets/readme/*`
+   (`gh pr view <n> --repo ryanportfolio/SafeAI.Watch --json headRefName,author,files`);
+   otherwise leave it open and say why. The merge skill's review cap and stop rules all
+   apply, with these stricter gates, because nobody is present to waive anything:
+   - The Neon (Gemini) review is required. A skipped or failed Neon run blocks the PR.
+   - Fixes for confirmed findings stay inside the four allowed files and follow every rule
+     above (add-source rules, entries.md, topics.md). A fix that changes or drops an entry
+     redoes that date's brief per step 7, then `npm run build` and the README checks from
+     step 8 before the push. A finding that needs any other file blocks the PR.
+   - A finding that an entry is unsupported, wrong or misleading is fixed by correcting the
+     entry from its source or dropping it; never argue it away.
+   A blocked PR stays open for the owner: append a dated `Auto-merge: blocked` section to
+   its body with the open findings, and name it in the report. When step 1 finds an open
+   routine PR whose body already has an `Auto-merge: blocked` section, this run still adds
+   its entries to that PR (step 6) but skips this step, so no reviews are spent on it again
+   until the owner resolves it. After a merge, confirm it with `gh pr view <n> --json
+   state,mergeCommit`; the Vercel production deploy follows on its own.
+11. **Close out.** Write `report.md` (window, counts per lane, verdicts, follow-up changes,
+   topics assigned to each new entry, day briefs written or changed, PR link, merged or
+   blocked with the reason) and write today's date to `last-run.json`. Only now, with the
+   push and PR confirmed, append `verdicts.jsonl` to `seen.jsonl`: entries in the PR as `pr`
+   with its number (`published` once it merged), entries dropped at verification or by a
+   merge-loop fix as `held` or `skipped` with the reason, and the
    rest as judged. If delivery failed, append nothing and say so in the report. Append to `tracked.jsonl`: a line
    for every new entry in the PR that bar.md says to track (with its official status page
    and current status), an updated line for every tracked item checked this run (status,
    `lastChecked`), and `open: false` for items whose outcome is now final. Drop items whose
-   only entry was in a PR closed without merging. Remove the worktree with `git worktree remove <path>` once the push
-   succeeded (its `node_modules` is a real folder from `npm ci`, not a link). Close any
-   browser you opened. End the run with a four-line summary: entries added, each with its
-   topics; day briefs written or updated, by date, or "none"; PR link or "no PR"; notable
-   held items.
+   only entry was in a PR closed without merging. Remove the worktree with `git worktree remove <path>` once the PR
+   merged or was left blocked (its `node_modules` is a real folder from `npm ci`, not a
+   link). Close any browser you opened. End the run with a four-line summary: entries added,
+   each with its topics; day briefs written or updated, by date, or "none"; PR link with
+   "merged" or "blocked: <reason>", or "no PR"; notable held items.
