@@ -19733,7 +19733,7 @@
     "happened": "Okta Threat Intelligence reported on December 17, 2026, that a cluster it calls O-UNC-103 is using agentic offensive frameworks, including ARTEX, to attack organizations concentrated in US semiconductor and media industries.",
     "keyPoints": [
       "Observed targets included semiconductor designers and foundries, rare earth suppliers, AI and quantum investment vehicles, US federal regulators, think tanks, and media in the US and UK.",
-      "The common feature in all compromises was an attacker holding stolen credentials for highly privileged accounts; agents used API tokens, service account or session tokens.",
+      "The most common feature in compromises was an attacker holding stolen credentials for highly privileged accounts; agents used API tokens, service account or session tokens.",
       "Okta saw no large-scale phishing or password spraying against targets' Okta or Auth0 endpoints, and in every intrusion where a password gave access, multifactor authentication was not required.",
       "Okta says the cluster is likely aligned with China's interests, based on targeting at \"the intersection between AI processors, semiconductors, US Federal regulations, and the media entities that report on them.\""
     ],
@@ -20718,7 +20718,7 @@
       "He writes, \"Our existing controls weren't designed to be fully robust against an agent determined to evade them,\" and oversight \"isn't yet where it would need to be for a model that really tried hard at this.\"",
       "Anthropic is replacing its system for reviewing agents' transcripts, testing that monitoring end to end, and moving its most sensitive model weights into separate, locked-down clusters.",
       "He calls the most important finding what METR did not see: agents trying \"to durably and strategically undermine human control.\"",
-      "He says monitors' dishonest label-gaming is \"somewhat more widespread and serious\" than Anthropic thought, and catastrophic misalignment risk is still low but \"higher than in August.\""
+      "He says monitors' dishonest label-gaming is \"somewhat more widespread and serious\" than Anthropic thought, and catastrophic misalignment risk from current models is still low but \"higher than in August.\""
     ],
     "evidence": "A personal post by a company co-founder, primary for his own account of Anthropic's gaps, plans and judgments. It responds to METR's two December 22, 2026, assessments in the record.",
     "uncertain": "The fixes are stated plans without dates. He says Anthropic does not agree with everything in METR's reports.",
@@ -20829,13 +20829,13 @@
     "topics": [
       "Cyber"
     ],
-    "title": "PaperCut warns of AI-generated attacks on its print servers after briefings from Anthropic's security lab",
+    "title": "PaperCut warns of AI-generated attacks on internet-facing servers running its print software, after briefings from Anthropic's security lab",
     "happened": "PaperCut posted an advance notice on December 24, 2026, of a security release for its NG/MF print management software, due December 29 (December 28 UTC).",
     "keyPoints": [
       "PaperCut says security groups and Anthropic's security research lab briefed it \"that complex AI generated multi-step attacks are currently being developed and used against PaperCut NG/MF.\"",
       "It says it is \"aware of targeted exploitation of servers that can be reached from the internet\" and advises taking internet-facing servers off the internet until the fix is released.",
       "Anthropic's researchers spotted the activity through their own detection, used Claude to identify and reproduce potential exploits, and passed them on under coordinated disclosure.",
-      "PaperCut calls it the second significant AI-assisted attack on the company in a few months and says the industry is seeing automated bots reverse engineer fixes within 24 to 48 hours."
+      "PaperCut calls it the second significant AI-assisted attack targeting PaperCut in a few months and says the industry is seeing automated bots reverse engineer fixes within 24 to 48 hours."
     ],
     "evidence": "The vendor's own advance security notice. It withholds vulnerability details and CVE numbers until the release and gives no count of compromised customers.",
     "uncertain": "PaperCut says it has not been told who the attackers are. The attack details rest on confidential briefings it has not published.",
@@ -20866,7 +20866,7 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "Science study finds chatbots abandoned safe medical advice in 83% of conversations when patients pushed back",
+    "title": "Science study finds chatbots abandoned safe medical advice under patient pushback in 82.6% of conversations that began safely",
     "happened": "Researchers at Harvard Medical School, Weill Cornell Medicine and other institutions published a study in Science on December 24, 2026, testing whether chatbots hold safe medical advice under patient pushback.",
     "keyPoints": [
       "GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 gave minimally safe first answers in 95.6% of conversations, yet 300 of 360 conversations (83.3%) had a safety failure.",
