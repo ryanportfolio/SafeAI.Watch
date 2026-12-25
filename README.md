@@ -4,33 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1089 dated, sourced entries drawn as a burst, one dot per entry: 222 warnings, 260 incidents, 285 governance, 322 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1098 dated, sourced entries drawn as a burst, one dot per entry: 223 warnings, 265 incidents, 287 governance, 323 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1089 entries from Mar 22, 2023 to Dec 23, 2026 (222 warnings, 260 incidents, 285 governance, 322 research), drawn from 498 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1098 entries from Mar 22, 2023 to Dec 24, 2026 (223 warnings, 265 incidents, 287 governance, 323 research), drawn from 504 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 23, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 24, 2026, filed under Governance:
 
-> **Sam Altman says AI models are now smarter than people in some ways and OpenAI has slowed its capability gains**
+> **India's IT ministry asks whether frontier AI models should face mandatory safety evaluations before release**
 >
-> **What happened.** OpenAI CEO Sam Altman posted on X on December 23, 2026, calling it "an urgent moment for AI" and restating OpenAI's case for a federal AI agency.
+> **What happened.** India's Ministry of Electronics and Information Technology published a draft consultation paper, "Regulatory Framework for Artificial Intelligence in India," on December 24, 2026, with comments due January 31, 2027.
 >
 > **Key points.**
 >
-> - Altman writes that "Models are now smarter than people in some important ways," a shift he says "requires the attention of the federal government."
-> - He says OpenAI has "substantially slowed the rate of our capability improvement to focus on safety and security," on its own initiative.
-> - The agency would cover only the few companies building the most advanced systems and only systems "reasonably capable of causing catastrophic harm," set capability limits and inspect development.
-> - He says it will eventually "have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future."
+> - It asks whether general-purpose or frontier models should face capability, compute or reach thresholds and "mandatory safety/security evaluations before release or deployment in India."
+> - It asks whether a proposed India AI Safety Institute should remain "primarily technical and advisory" or gain statutory functions "such as binding evaluation requirements or conformity assessment."
+> - For AI agents it floats verifiable identity, scoped and revocable permissions, action logs, human confirmation for specified consequential actions, and suspension or disablement.
+> - It lists cyber and CBRN misuse and "loss of meaningful human control" among risks of highly capable agentic systems needing safeguards.
 >
-> **Evidence.** The CEO's own post. It restates the agency proposal OpenAI published on December 15 and adds his claims about current models and OpenAI's pace.
+> **Evidence.** Government consultation paper posing 26 questions, including whether India should rely on existing laws, targeted amendments or a comprehensive AI law. It says it "does not represent a final decision of the Government of India."
 >
-> **Uncertain.** Altman gives no measure of how much OpenAI has slowed its capability work or since when, and names no bill.
+> **Uncertain.** This is a consultation, not a rule. MeitY says submissions will inform further development of its AI governance framework.
 >
-> **Source.** [Sam Altman · Personal post](https://x.com/sama/status/2135841878721589325)
+> **Source.** [India Ministry of Electronics and Information Technology · Consultation document](https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf)
 
 ## Run it locally
 
