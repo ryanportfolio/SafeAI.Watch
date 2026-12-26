@@ -32,7 +32,7 @@ for comparison, backup, reconciliation, and discovery checks.
 
 `add-source` is a standalone Codex skill for SafeAI.watch; its verification pass requires a fresh context (agent tools or a read-only `codex exec` process) and it must mark entries unverified rather than self-review when neither is available.
 
-`daily-watch` is the unattended research routine fired by the Claude desktop scheduled task `safeai-daily-watch`; it depends on that runtime and on the user's Claude-side `twitter-search` script. From Codex, use `$add-source` on a specific source instead.
+`daily-watch` is the unattended research routine fired by the Claude desktop scheduled task `safeai-daily-watch`; it depends on that runtime. From Codex, use `$add-source` on a specific source instead.
 
 `perf-loop` is a standalone Codex skill requiring fresh independent measurement and regression reviewers, plus a working measurement path for each performance claim. Benchmarks and competing resource-heavy work run serially on shared hardware. Missing capabilities permit scoped progress but leave the full verification gate incomplete.
 

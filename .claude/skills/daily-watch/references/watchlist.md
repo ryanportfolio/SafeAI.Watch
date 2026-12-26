@@ -114,7 +114,8 @@ run and named in the report; the lane carries on with the rest. Save stdout to
 1. **Bluesky search (free).**
    `node <skill-dir>/scripts/x-signals.mjs search "<query>" --since <window start> --min-likes 20`
    runs the query on Bluesky's official search API, newest first. Bluesky may not honor
-   `OR`, so use plain phrase queries. About ten queries a run, such as `AI bioweapon`,
+   `OR`, so use plain phrase queries. Run theme 1 (AI and biology) queries without
+   `--min-likes`, so the recall check sees those posts at any size. About ten queries a run, such as `AI bioweapon`,
    `AI biosecurity`, `"AI safety" resigned`, `"AI agent" incident`, `AI pause`,
    `"must be regulated" AI`, `whistleblower OpenAI`, `whistleblower Anthropic`,
    `model sabotage eval`, `"open letter" AI safety`.
