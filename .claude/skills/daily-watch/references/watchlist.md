@@ -91,58 +91,41 @@ named in results are leads whatever their field.
   security, biosecurity, dangerous capabilities, control). Prefer papers from labs,
   government institutes and known evaluators.
 
-### signals: X and other social posts
+### signals: Bluesky and other social posts
 
 Labs announce on their own sites, and the news lane catches what outlets cover, so this
-lane is not for official lab news. It looks for what surfaces on X first or only: a
-researcher resigning or warning in their own words, an insider's account, an evaluator's
-early result, a first-hand incident report, a jailbreak or misuse shown in public, and
-threads that point to a paper or filing other lanes missed. A post is a primary source
-only for what its author says; anything it reports about others is a lead to trace.
+lane is not for official lab news. It looks for what surfaces on social media first or
+only: a researcher resigning or warning in their own words, an insider's account, an
+evaluator's early result, a first-hand incident report, a jailbreak or misuse shown in
+public, and threads that point to a paper or filing other lanes missed. A post is a primary
+source only for what its author says; anything it reports about others is a lead to trace.
 
-All reads go through `node <skill-dir>/scripts/x-signals.mjs`, which tries the free routes
-first and falls back on its own. It prints one JSON post per line (`platform`, `url`,
-`date`, `author`, `via`, `repost`, `likes`, `text`) and one `{"gap": true, ...}` line on
-stderr per route that failed (404, 429, 402). A failed route is skipped for the run and
-named in the report; the lane carries on with the rest. Save stdout to
-`runs/<date>/x-raw.jsonl` and stderr to `runs/<date>/x-gaps.jsonl`.
+The run does not scan X. On 2026-12-26 the owner dropped X account timelines and X keyword
+search: the paid X search service shut down on 2026-12-19, fxtwitter
+timelines fail, and the official X API is paid. X posts still enter the record when another
+lane or a search turns one up; step 3 reads it.
 
-1. **Accounts (free, fxtwitter).**
-   `node <skill-dir>/scripts/x-signals.mjs timelines --since <timeline start>` pages back
-   through every handle in `scripts/x-handles.json` until it passes that date, retrying
-   fxtwitter's one-off 404s; a handle that hits its page cap reports a gap. The timeline
-   start is in SKILL.md step 1. Two groups:
-   - `people` (10 pages each, every post kept): researchers and former lab staff,
-     evaluators (METR, Palisade, Apollo, UK AISI), commentators who often surface items
-     first, and one public jailbreaker (a lead for misuse shown in public; never copy
-     jailbreak prompts or method detail).
-   - `aggregators` (40 pages each, only posts that mention AI kept): breaking-news and
-     AI-news accounts such as Polymarket, Kalshi, Walter Bloomberg and Techmeme. They post
-     a story within minutes, often before outlets do, so they are the lane's widest net.
-   Reposts come back with `repost: true` and `author` set to the original poster:
-   attribute the post to that author and treat the repost as a pointer. Add a handle only
-   after `timelines --handles <h>` returns posts for it.
-2. **Keyword search (X paid, Bluesky free).**
+Reads go through `node <skill-dir>/scripts/x-signals.mjs`. It prints one JSON post per line
+(`platform`, `url`, `date`, `author`, `via`, `repost`, `likes`, `text`) and one
+`{"gap": true, ...}` line on stderr per route that failed. A failed route is skipped for the
+run and named in the report; the lane carries on with the rest. Save stdout to
+`runs/<date>/social-raw.jsonl` and stderr to `runs/<date>/social-gaps.jsonl`.
+
+1. **Bluesky search (free).**
    `node <skill-dir>/scripts/x-signals.mjs search "<query>" --since <window start> --min-likes 20`
-   runs the query on X through the user's twitterapi.io script while it has credit (one
-   request every 5 seconds, shared with every session, so never run two searches at once)
-   and on Bluesky's official search API (X-only operators are stripped for Bluesky). On
-   `402 Payment Required` ("Credits is not enough") it reports the gap and returns the
-   Bluesky results; pass `--no-x` for the rest of the run. About ten queries a run, such as:
-   - `(AI OR "artificial intelligence" OR "AI agents") (bioweapon OR biosecurity OR pandemic OR pathogen OR virus OR biomedical OR "DNA synthesis") min_faves:100`
-   - `(AI OR "AI agents") ("urgent regulation" OR "must be regulated" OR pause OR "disaster" OR "catastrophe") min_faves:200`
-   - `(resigned OR "I left" OR "I quit" OR whistleblower) (OpenAI OR Anthropic OR DeepMind OR xAI OR Meta) min_faves:100 -filter:replies`
-   - `(model OR agent) (sabotage OR "tried to" OR deceived OR "escaped" OR "deleted") (eval OR test OR production) min_faves:100`
-   - `(jailbreak OR misuse OR breach OR incident) (AI agent OR LLM) min_faves:200`
-   - `("AI safety" OR alignment) (warning OR "open letter" OR statement) min_faves:200`
-   Bluesky may not honor `OR`; add two or three plain phrase queries with `--no-x`, such
-   as `"AI safety" resigned` or `"AI agent" incident`.
-3. **Web search (free).** WebSearch `site:x.com` with the same themes and the window's
-   month. It cannot filter by date or account, so read each hit's date with step 4.
-
-4. **Before using any post,** fetch its exact text and date:
-   `node <skill-dir>/scripts/x-signals.mjs post <url-or-id> [...]` (fxtwitter, then X's
-   embed service as fallback). Bluesky posts: read them at their `bsky.app` URL.
+   runs the query on Bluesky's official search API, newest first. Bluesky may not honor
+   `OR`, so use plain phrase queries. Run theme 1 (AI and biology) queries without
+   `--min-likes`, so the recall check sees those posts at any size. About ten queries a run, such as `AI bioweapon`,
+   `AI biosecurity`, `"AI safety" resigned`, `"AI agent" incident`, `AI pause`,
+   `"must be regulated" AI`, `whistleblower OpenAI`, `whistleblower Anthropic`,
+   `model sabotage eval`, `"open letter" AI safety`.
+2. **Web search (free).** WebSearch `site:x.com` and `site:bsky.app` with the shared themes
+   and the window's month. It cannot filter by date or account, so read each hit's date
+   with step 3.
+3. **Before using any post,** fetch its exact text and date:
+   `node <skill-dir>/scripts/x-signals.mjs post <url-or-id> [...]` for an X post
+   (fxtwitter, then X's embed service as fallback). Bluesky posts: read them at their
+   `bsky.app` URL.
 
 Keep this list current: when a run finds a recurring source not listed here, name it in the
 PR body as a suggested addition.
