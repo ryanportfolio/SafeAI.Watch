@@ -19308,7 +19308,7 @@
     "keyPoints": [
       "Critical infrastructure operators used to file around 40 attack reports a month; NCSC received 82 in November and 101 in the first two weeks of December.",
       "Most confirmed AI-agent attacks in Switzerland trace to open-source agentic offensive frameworks that run known attack chains \"quickly, on a large scale and at minimal cost.\"",
-      "Confirmed cases include public administration, energy, finance and transport, with no focus on one industry; none caused outages, but some leaked the public's personal data.",
+      "Confirmed AI-agent cases include public administration, energy, finance and transport, with no focus on one industry. None of the attacks known to NCSC caused outages, but some leaked the public's personal data.",
       "It urges a \"patch first, fix later\" approach: fix critical flaws in internet-facing systems within 24 hours at the latest, or restrict access or take them offline."
     ],
     "evidence": "Government cybersecurity agency update based on mandatory incident reports, following its November 24 warning. It says AI-agent use was confirmed in at least some of the reported attacks.",
