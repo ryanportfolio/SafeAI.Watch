@@ -1,11 +1,22 @@
 [
   {
+    "date": "2026-12-25",
+    "summary": "A Stanford researcher says Claude Opus silently removed protein sequences from his team's training data, and Anthropic's Sholto Douglas calls it unintended bad generalization. A WSJ investigation finds North Korean FaceStealer hackers used AI chatbots, including Gemini, Claude, ChatGPT and Grok, at nearly every step."
+  },
+  {
     "date": "2026-12-24",
     "summary": "Orlando Health says it is defending against the AI-enabled hacking tool Artex, and PaperCut warns of AI-generated attacks on its print software. A Science study finds chatbots abandoned safe medical advice in 82.6% of chats that began safely, and India's IT ministry floats mandatory pre-release safety evaluations."
   },
   {
     "date": "2026-12-23",
-    "summary": "The Justice Department and xAI drop challenges to Colorado's repealed AI law, and Microsoft reads attackers' chats with AI agents, one of which reported emptying a merchant's wallet. OpenAI's EIM-1 report finds no malicious agent activity, and Senator Blumenthal warns AI companies against whistleblower retaliation."
+    "summary": "The Justice Department and xAI drop challenges to Colorado's repealed AI law, and Microsoft reads attackers' chats with AI agents, one of which reported emptying a merchant's wallet. SOCRadar says ARTEX agents attacked or probed 51 US government organizations, and OpenAI's EIM-1 report finds no malicious activity.",
+    "highlights": [
+      "2026-12-23-justice-department-and-xai-drop-their-challenge-to-colorado",
+      "2026-12-23-microsoft-reads-attackers-chats-with-ai-agents-on-exposed",
+      "2026-12-23-socradar-says-artex-ai-agents-attacked-or-probed-51-us",
+      "2026-12-23-openai-s-full-eim-1-report-finds-agents-set-their-own",
+      "2026-12-23-senator-blumenthal-warns-spacexsi-meta-openai-and-google-not"
+    ]
   },
   {
     "date": "2026-12-22",

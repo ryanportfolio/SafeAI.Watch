@@ -4,33 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1098 dated, sourced entries drawn as a burst, one dot per entry: 223 warnings, 265 incidents, 287 governance, 323 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1110 dated, sourced entries drawn as a burst, one dot per entry: 227 warnings, 272 incidents, 288 governance, 323 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1098 entries from Mar 22, 2023 to Dec 24, 2026 (223 warnings, 265 incidents, 287 governance, 323 research), drawn from 504 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1110 entries from Mar 22, 2023 to Dec 25, 2026 (227 warnings, 272 incidents, 288 governance, 323 research), drawn from 509 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 24, 2026, filed under Governance:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 25, 2026, filed under Incidents:
 
-> **India's IT ministry asks whether frontier AI models should face mandatory safety evaluations before release**
+> **WSJ investigation finds North Korean FaceStealer hackers used AI chatbots, including Gemini, Claude, ChatGPT and Grok, at nearly every step**
 >
-> **What happened.** India's Ministry of Electronics and Information Technology published a draft consultation paper, "Regulatory Framework for Artificial Intelligence in India," on December 24, 2026, with comments due January 31, 2027.
+> **What happened.** The Wall Street Journal reported on December 25, 2026 that data from servers tied to North Korea's FaceStealer operation show its hackers using American AI chatbots throughout the scheme.
 >
 > **Key points.**
 >
-> - It asks whether general-purpose or frontier models should face capability, compute or reach thresholds and "mandatory safety/security evaluations before release or deployment in India."
-> - It asks whether a proposed India AI Safety Institute should remain "primarily technical and advisory" or gain statutory functions "such as binding evaluation requirements or conformity assessment."
-> - For AI agents it floats verifiable identity, scoped and revocable permissions, action logs, human confirmation for specified consequential actions, and suspension or disablement.
-> - It lists cyber and CBRN misuse and "loss of meaningful human control" among risks of highly capable agentic systems needing safeguards.
+> - The trove holds files stolen from more than 1,400 victims and a year of the hackers' web history, search queries and AI chat titles; the FBI says the scheme stole $400 million.
+> - The Journal says the operatives used AI "at nearly every stage of their scheme, from luring victims and writing malware to sifting through stolen data for money and targets."
+> - It names Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok among the tools used.
+> - The Journal says the hackers compromised computers of at least five Binance workers, including two executives, in intrusions dating back nearly a year, before October's $6 billion Binance heist.
 >
-> **Evidence.** Government consultation paper posing 26 questions, including whether India should rely on existing laws, targeted amendments or a comprehensive AI law. It says it "does not represent a final decision of the Government of India."
+> **Evidence.** News investigation based on data from servers tied to the operation. Only the opening of the article was read, in a Wayback Machine capture; the rest is behind the paywall.
 >
-> **Uncertain.** This is a consultation, not a rule. MeitY says submissions will inform further development of its AI governance framework.
+> **Uncertain.** The part read gives no per-chatbot detail and no response from the AI companies. The attribution to North Korea rests on the Journal's reporting; the FBI is cited for the $400 million figure.
 >
-> **Source.** [India Ministry of Electronics and Information Technology · Consultation document](https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf)
+> **Source.** [The Wall Street Journal · Reporting (paywalled)](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b)
 
 ## Run it locally
 
