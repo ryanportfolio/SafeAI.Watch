@@ -1,6 +1,6 @@
 ---
 name: daily-watch
-description: "Daily unattended research run for SafeAI.watch: scan labs, evaluators, governments, courts, preprints, news, and X and Bluesky for early signals of new AI safety and security events, keep only what clears the publish bar, open or update one PR through the add-source workflow, and merge it after Codex and Neon reviews. Most days it publishes nothing. Use for /daily-watch or when the safeai-daily-watch scheduled task fires."
+description: "Daily unattended research run for SafeAI.watch: scan labs, evaluators, governments, courts, preprints, news, and Bluesky for early signals of new AI safety and security events, keep only what clears the publish bar, open or update one PR through the add-source workflow, and merge it after Codex and Neon reviews. Most days it publishes nothing. Use for /daily-watch or when the safeai-daily-watch scheduled task fires."
 ---
 
 # Daily watch
@@ -36,9 +36,8 @@ only in step 10.
 - Subagents inherit the session model; omit `model`.
 - Paths are absolute in every command (Bash cwd resets each call). Prefix `git show
   <rev>:<path>` with `MSYS_NO_PATHCONV=1`. Never use EnterWorktree or Agent `isolation`.
-- X and Bluesky reads go through `scripts/x-signals.mjs` (free routes first, paid X search
-  only while twitterapi.io has credit). Never curl the twitterapi.io API directly and never
-  run two searches at once.
+- Social reads go through `scripts/x-signals.mjs`: Bluesky search, and single X posts by
+  URL. The run does not scan X (owner decision, 2026-12-26; see watchlist.md).
 
 ## State
 
@@ -50,7 +49,7 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
 |---|---|
 | `last-run.json` | `{ "date": "YYYY-MM-DD" }` of the last finished run |
 | `seen.jsonl` | One line per judged candidate: `leadUrl`, `primaryUrl`, `title`, `eventDate`, `found`, `verdict` (`published`, `pr`, `held`, `skipped`), `reason`, and `pr` (number) for `pr` verdicts. Append only; the latest line for an event wins. |
-| `runs/<date>/` | Lane outputs (`lane-*.jsonl`, `x-raw.jsonl`, `x-gaps.jsonl`), this run's `verdicts.jsonl` (same fields as `seen.jsonl`, moved there only after delivery) and `report.md` |
+| `runs/<date>/` | Lane outputs (`lane-*.jsonl`, `social-raw.jsonl`, `social-gaps.jsonl`), this run's `verdicts.jsonl` (same fields as `seen.jsonl`, moved there only after delivery) and `report.md` |
 | `runs/<date>/bin/` | This run's copy of the skill's `scripts/` folder |
 | `tracked.jsonl` | Items still in motion (bills, suits, motions, investigations, rulemakings, order deadlines): `entryUrl`, `title`, `kind`, `jurisdiction`, `id` (bill or docket number, or null), `statusUrl` (official page to check), `status`, `statusDate`, `added`, `lastChecked`, `open` (false once final). Append only; the latest line for an `entryUrl` wins. |
 
@@ -60,16 +59,14 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
    run scans the same rolling window: the 30 days up to and including today, whatever the
    last run covered and whatever dates the record already has entries for. Sources publish,
    get indexed and get covered late, and a day with entries can still hold events the
-   record missed; the record and `seen.jsonl` keep repeats out. One exception: X account
-   timelines start three days before `last-run.json` `date` (the full 30 days on the first
-   run), because posts do not appear in a timeline after the fact. Check for an open
+   record missed; the record and `seen.jsonl` keep repeats out. Check for an open
    routine PR:
    `gh pr list --repo ryanportfolio/SafeAI.Watch --state open --json number,headRefName,url,body`
    and keep the PR whose `headRefName` starts with `daily-watch/`.
    The record to dedupe against is `origin/main`'s `events.json` plus that PR branch's, if
    one is open. Export the skill's scripts from `origin/main` into `runs/<date>/bin/`
-   (`x-signals.mjs`, `x-handles.json`, each via `MSYS_NO_PATHCONV=1 git show
-   origin/main:.claude/skills/daily-watch/scripts/<file> > <bin>/<file>`) and check each
+   (`x-signals.mjs`, via `MSYS_NO_PATHCONV=1 git show
+   origin/main:.claude/skills/daily-watch/scripts/<file> > <bin>/<file>`) and check the
    file is non-empty. `<skill-dir>/scripts/` in [watchlist.md](references/watchlist.md)
    means that `bin` folder.
 2. **Scan.** Launch the five lanes in [watchlist.md](references/watchlist.md) and one
@@ -89,7 +86,7 @@ use `C:\Users\Home\CoreWise\_artifacts\SafeAI.Watch\daily-watch\` and say so in 
    opened. Every lane also searches the shared themes in watchlist.md, AI and biology
    first.
 3. **Recall check.** Before triage, test the lanes against the widest net. Take every
-   `aggregators` and `people` post in the window with at least 500 likes, plus every post
+   post in the signals lane's `social-raw.jsonl` with at least 100 likes, plus every post
    of any size that touches theme 1 (AI and biology). Each one must match a lane candidate,
    an event already in the record or `seen.jsonl`, or get a one-line dismissal in
    `report.md` (off topic, market chatter, duplicate). Anything left over is a miss: trace
