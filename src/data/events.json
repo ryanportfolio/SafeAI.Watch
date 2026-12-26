@@ -21115,7 +21115,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "WSJ investigation finds North Korean FaceStealer hackers used Gemini, Claude, ChatGPT and Grok at nearly every step",
+    "title": "WSJ investigation finds North Korean FaceStealer hackers used AI chatbots, including Gemini, Claude, ChatGPT and Grok, at nearly every step",
     "happened": "The Wall Street Journal reported on December 25, 2026 that data from servers tied to North Korea's FaceStealer operation show its hackers using American AI chatbots throughout the scheme.",
     "keyPoints": [
       "The trove holds files stolen from more than 1,400 victims and a year of the hackers' web history, search queries and AI chat titles; the FBI says the scheme stole $400 million.",
@@ -21124,7 +21124,7 @@
       "The Journal says the hackers compromised computers of at least five Binance workers, including two executives, in intrusions dating back nearly a year, before October's $6 billion Binance heist."
     ],
     "evidence": "News investigation based on data from servers tied to the operation. Only the opening of the article was read, in a Wayback Machine capture; the rest is behind the paywall.",
-    "uncertain": "The part read gives no per-chatbot detail and no response from the AI companies. The attribution to North Korea rests on the Journal's reporting and the FBI's account.",
+    "uncertain": "The part read gives no per-chatbot detail and no response from the AI companies. The attribution to North Korea rests on the Journal's reporting; the FBI is cited for the $400 million figure.",
     "source": "The Wall Street Journal · Reporting (paywalled)",
     "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
   }

@@ -15,7 +15,7 @@ The record holds 1110 entries from Mar 22, 2023 to Dec 25, 2026 (227 warnings, 2
 
 Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 25, 2026, filed under Incidents:
 
-> **WSJ investigation finds North Korean FaceStealer hackers used Gemini, Claude, ChatGPT and Grok at nearly every step**
+> **WSJ investigation finds North Korean FaceStealer hackers used AI chatbots, including Gemini, Claude, ChatGPT and Grok, at nearly every step**
 >
 > **What happened.** The Wall Street Journal reported on December 25, 2026 that data from servers tied to North Korea's FaceStealer operation show its hackers using American AI chatbots throughout the scheme.
 >
@@ -28,7 +28,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > **Evidence.** News investigation based on data from servers tied to the operation. Only the opening of the article was read, in a Wayback Machine capture; the rest is behind the paywall.
 >
-> **Uncertain.** The part read gives no per-chatbot detail and no response from the AI companies. The attribution to North Korea rests on the Journal's reporting and the FBI's account.
+> **Uncertain.** The part read gives no per-chatbot detail and no response from the AI companies. The attribution to North Korea rests on the Journal's reporting; the FBI is cited for the $400 million figure.
 >
 > **Source.** [The Wall Street Journal · Reporting (paywalled)](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b)
 
