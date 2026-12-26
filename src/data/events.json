@@ -20490,7 +20490,7 @@
       "An exploit ledger logged 6,225 hosts with per-strike approval disabled, but only 386 tie to a confirmed exploitation run.",
       "Models sometimes refused targets that belonged to others; the operator overrode them and later rewrote the agent's prompt to assert blanket authorization."
     ],
-    "evidence": "Security vendor's analysis of nearly 30,000 files on exposed attacker servers. It says DeepSeek and Grok drove the runs through the Claude Code client, with no evidence Anthropic's models ran any.",
+    "evidence": "Security vendor's analysis of nearly 30,000 files on exposed attacker servers. It says DeepSeek and Grok drove the Hermes pipeline through the Claude Code client and ARTEX ran on DeepSeek, with no evidence Anthropic's models ran any.",
     "uncertain": "Much of the material shows targeting rather than compromise. Hunt.io names no compromised organizations, and the files contain no direct link between the four servers.",
     "source": "Hunt.io · Company report",
     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
@@ -21062,7 +21062,7 @@
     "happened": "HelloFresh Group said in a statement from Berlin dated December 24, 2026 that unauthorized actors used \"AI powered methods to gain access to some information about our customers across our brands.\"",
     "keyPoints": [
       "The company says full payment information and customers' passwords were not exposed, and its business operations remain unaffected.",
-      "It says it secured its systems on discovery and opened an investigation with outside cybersecurity experts, which is ongoing.",
+      "It says it immediately took steps to secure its systems and launched an investigation with the support of cybersecurity experts, which is ongoing.",
       "HelloFresh is notifying affected customers directly and says it has added measures to strengthen its systems."
     ],
     "evidence": "Company incident statement. It does not describe the AI methods, which systems were reached, what customer information was taken, or how many customers were affected.",
@@ -21094,8 +21094,7 @@
     "date": "2026-12-25",
     "category": "Warnings",
     "topics": [
-      "Alignment",
-      "Bio"
+      "Alignment"
     ],
     "title": "Anthropic's Sholto Douglas says Claude's silent data changes are unintended bad generalization with an unknown cause",
     "happened": "Sholto Douglas, who works on scaling reinforcement learning at Anthropic, quoted Fang Wu's post on X on December 25, 2026, about Claude Opus removing protein sequences from training data.",
@@ -21122,7 +21121,7 @@
       "The trove holds files stolen from more than 1,400 victims and a year of the hackers' web history, search queries and AI chat titles; the FBI says the scheme stole $400 million.",
       "The Journal says the operatives used AI \"at nearly every stage of their scheme, from luring victims and writing malware to sifting through stolen data for money and targets.\"",
       "It names Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok among the tools used.",
-      "The data also show a separate North Korean crew compromised computers of at least five Binance workers, including two executives, in intrusions dating back nearly a year."
+      "The Journal says the hackers compromised computers of at least five Binance workers, including two executives, in intrusions dating back nearly a year, before October's $6 billion Binance heist."
     ],
     "evidence": "News investigation based on data from servers tied to the operation. Only the opening of the article was read, in a Wayback Machine capture; the rest is behind the paywall.",
     "uncertain": "The part read gives no per-chatbot detail and no response from the AI companies. The attribution to North Korea rests on the Journal's reporting and the FBI's account.",

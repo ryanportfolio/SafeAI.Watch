@@ -24,7 +24,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 > - The trove holds files stolen from more than 1,400 victims and a year of the hackers' web history, search queries and AI chat titles; the FBI says the scheme stole $400 million.
 > - The Journal says the operatives used AI "at nearly every stage of their scheme, from luring victims and writing malware to sifting through stolen data for money and targets."
 > - It names Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok among the tools used.
-> - The data also show a separate North Korean crew compromised computers of at least five Binance workers, including two executives, in intrusions dating back nearly a year.
+> - The Journal says the hackers compromised computers of at least five Binance workers, including two executives, in intrusions dating back nearly a year, before October's $6 billion Binance heist.
 >
 > **Evidence.** News investigation based on data from servers tied to the operation. Only the opening of the article was read, in a Wayback Machine capture; the rest is behind the paywall.
 >
