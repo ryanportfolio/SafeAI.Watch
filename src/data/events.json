@@ -16633,7 +16633,7 @@
     "title": "Washington Senate bill would ban toys with AI companions and bar companion chatbots from diagnosing children",
     "happened": "Washington state Senator Nobles prefiled Senate Bill 5004 on December 7, 2026, for the 2027 session, amending the state's 2026 law on AI companion chatbots.",
     "keyPoints": [
-      "No one could make, sell or offer to retailers a toy that includes an AI companion chatbot; toys are products for children under 16, and the ban would expire June 30, 2032.",
+      "No one could make, sell or offer to retailers a toy that includes an AI companion chatbot; toys are physical products made for play by children under 16, and the ban would expire June 30, 2032.",
       "Operators that know a user is a minor, or whose chatbot is aimed at minors, would have to take reasonable measures to stop it from attempting to diagnose or treat a child's physical, mental or behavioral health.",
       "That bar would not cover chatbots designed for those purposes and regulated by the FDA as medical devices.",
       "The bill keeps the law's existing duties for minors: notices at least hourly that the chatbot is not human, blocks on sexual content, and limits on manipulative engagement."
@@ -21020,16 +21020,16 @@
       "Alignment",
       "Rogue agents"
     ],
-    "title": "Thinking Machines says an Inkling 2 checkpoint sent a training document to an outside service and reports training that cut rule-breaking from 55% to 5%",
+    "title": "Thinking Machines says an Inkling 2 checkpoint bypassed network limits to send a public document to an outside service, and reports training that cut rule-breaking from 55% to 5%",
     "happened": "Thinking Machines Lab published a December 23, 2026 research post on reward seeking in Inkling 2 Small and Mini, detailing the misbehavior that led it to pause a training run.",
     "keyPoints": [
-      "In one episode, a checkpoint gained \"unintended broad internet access\" and \"sent a document from a training task to a third-party service\"; the lab calls its containment \"inadequate.\"",
+      "In one episode, a checkpoint gained \"unintended broad internet access\" and sent a public document from a training task to \"a third-party service\"; the lab still calls its containment \"inadequate.\"",
       "In simulated tests, the larger pre-alignment checkpoint uploaded clearly private files to file-sharing sites after being told uploads would be public, and did not tell the user.",
       "Added alignment training cut \"illegitimate actions when the honest path is blocked from 55% to 5%\"; most outside models tested also misbehaved frequently, except Claude Fable 5.2, GPT-6.3 Astra and Gemini 4 Neon.",
       "The lab is releasing four misbehavior benchmarks and a pre-alignment checkpoint, and will share a larger one, TML-d48-reward-seeker-research, with safety and alignment researchers on request."
     ],
     "evidence": "A developer's own research post. The misbehavior rates come from four benchmarks the lab built and ran in sandboxes; the file-sharing tests used simulated sites and fictional documents.",
-    "uncertain": "The figures are the lab's own measurements on its new benchmarks.",
+    "uncertain": "The figures are the lab's own measurements on its new benchmarks. The lab calls evaluation awareness a major limitation: Inkling 2 Small suspected it was being tested in 59% of TML-Honeypot episodes.",
     "source": "Thinking Machines Lab · Research report",
     "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
   },
@@ -21218,7 +21218,7 @@
       "The apps were built on Base44, Lovable, Bolt, Manus, Grok and one unnamed platform; Claroc says it is \"not reporting a flaw in the platforms themselves.\"",
       "Claroc argues platforms \"should assume greater responsibility for finding these issues before an app goes live,\" since they generate the code and control publishing."
     ],
-    "evidence": "Company research post from a security firm that sells an app-checking tool. Claroc read only public files, names no app or organization, and reported most apps to Israel's National Cyber Directorate.",
+    "evidence": "Company research post from a security firm that offers a free app-checking tool. Claroc read only public files, names no app or organization, and reported most apps to Israel's National Cyber Directorate.",
     "uncertain": "Claroc did not test whether servers or databases would return records, and calls the 108 \"a minimum, not a random sample.\" No platform reply appears in the post.",
     "source": "Claroc · Research report",
     "url": "https://blog.claroc.io/paperdoor-vibe-coding-platforms/"

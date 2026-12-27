@@ -26,7 +26,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 > - The apps were built on Base44, Lovable, Bolt, Manus, Grok and one unnamed platform; Claroc says it is "not reporting a flaw in the platforms themselves."
 > - Claroc argues platforms "should assume greater responsibility for finding these issues before an app goes live," since they generate the code and control publishing.
 >
-> **Evidence.** Company research post from a security firm that sells an app-checking tool. Claroc read only public files, names no app or organization, and reported most apps to Israel's National Cyber Directorate.
+> **Evidence.** Company research post from a security firm that offers a free app-checking tool. Claroc read only public files, names no app or organization, and reported most apps to Israel's National Cyber Directorate.
 >
 > **Uncertain.** Claroc did not test whether servers or databases would return records, and calls the 108 "a minimum, not a random sample." No platform reply appears in the post.
 >
