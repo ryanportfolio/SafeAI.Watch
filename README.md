@@ -4,33 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1110 dated, sourced entries drawn as a burst, one dot per entry: 227 warnings, 272 incidents, 288 governance, 323 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1115 dated, sourced entries drawn as a burst, one dot per entry: 228 warnings, 274 incidents, 289 governance, 324 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1110 entries from Mar 22, 2023 to Dec 25, 2026 (227 warnings, 272 incidents, 288 governance, 323 research), drawn from 509 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1115 entries from Mar 22, 2023 to Dec 27, 2026 (228 warnings, 274 incidents, 289 governance, 324 research), drawn from 512 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 25, 2026, filed under Incidents:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 27, 2026, filed under Incidents:
 
-> **WSJ investigation finds North Korean FaceStealer hackers used AI chatbots, including Gemini, Claude, ChatGPT and Grok, at nearly every step**
+> **Claroc finds 108 Israeli AI-built apps with broken logins or exposed data, including 140 ID and 100 passport numbers**
 >
-> **What happened.** The Wall Street Journal reported on December 25, 2026 that data from servers tied to North Korea's FaceStealer operation show its hackers using American AI chatbots throughout the scheme.
+> **What happened.** Security company Claroc reported on December 27, 2026 that it found serious security issues in 108 AI-built apps among 3,410 public app addresses with Hebrew text.
 >
 > **Key points.**
 >
-> - The trove holds files stolen from more than 1,400 victims and a year of the hackers' web history, search queries and AI chat titles; the FBI says the scheme stole $400 million.
-> - The Journal says the operatives used AI "at nearly every stage of their scheme, from luring victims and writing malware to sifting through stolen data for money and targets."
-> - It names Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok among the tools used.
-> - The Journal says the hackers compromised computers of at least five Binance workers, including two executives, in intrusions dating back nearly a year, before October's $6 billion Binance heist.
+> - 96 of the 108 apps had a "fake login," a sign-in screen that does not enforce access; in 82 of them, a password or access code was readable in files every visitor downloads or on screen.
+> - 16 apps sent people's personal details to every visitor, including 140 Israeli ID numbers that passed check-digit validation and 100 passport numbers.
+> - The apps were built on Base44, Lovable, Bolt, Manus, Grok and one unnamed platform; Claroc says it is "not reporting a flaw in the platforms themselves."
+> - Claroc argues platforms "should assume greater responsibility for finding these issues before an app goes live," since they generate the code and control publishing.
 >
-> **Evidence.** News investigation based on data from servers tied to the operation. Only the opening of the article was read, in a Wayback Machine capture; the rest is behind the paywall.
+> **Evidence.** Company research post from a security firm that sells an app-checking tool. Claroc read only public files, names no app or organization, and reported most apps to Israel's National Cyber Directorate.
 >
-> **Uncertain.** The part read gives no per-chatbot detail and no response from the AI companies. The attribution to North Korea rests on the Journal's reporting; the FBI is cited for the $400 million figure.
+> **Uncertain.** Claroc did not test whether servers or databases would return records, and calls the 108 "a minimum, not a random sample." No platform reply appears in the post.
 >
-> **Source.** [The Wall Street Journal · Reporting (paywalled)](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b)
+> **Source.** [Claroc · Research report](https://blog.claroc.io/paperdoor-vibe-coding-platforms/)
 
 ## Run it locally
 
