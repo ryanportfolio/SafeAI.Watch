@@ -21325,7 +21325,7 @@
       "Cyber",
       "Lab conduct"
     ],
-    "title": "Google DeepMind bars using Gemini to break widely used cryptography and adds cryptanalysis safeguards",
+    "title": "Google DeepMind adds cryptanalysis safeguards to Gemini and will make its ban on breaking widely used cryptography explicit",
     "happened": "Google DeepMind said on December 27, 2026 it is updating its Generative AI Prohibited Use Policy and has started rolling out cryptanalysis safeguards on its latest Gemini models, Carbon and Neon.",
     "keyPoints": [
       "The safeguards aim to stop Gemini being used to \"break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography,\" or narrow complexity-class gaps in ways that affect cryptography.",
@@ -21344,7 +21344,7 @@
       "Cyber"
     ],
     "title": "Qihoo 360 says a gang ran a modified ARTEX AI platform against Chinese companies' ERP and payment systems",
-    "happened": "Qihoo 360 reported on December 27, 2026 that its AI honeypot caught the gang behind December's attacks on Chinese companies' ERP, OA and bank-enterprise direct-link payment systems.",
+    "happened": "Qihoo 360 reported on December 27, 2026 that its AI honeypot traced probing to the control server of the gang behind December's attacks on Chinese companies' ERP, OA and bank-enterprise direct-link payment systems.",
     "keyPoints": [
       "360 says the gang's platform was built on the open-source ARTEX framework, held over 220,000 CVE records and nearly 12,000 PoCs, and used a private model labeled uncensored.",
       "The platform's tasks covered more than 700 company root domains across many sectors, and about 67% of tasks were named for reaching a cash-out.",
