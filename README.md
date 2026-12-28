@@ -23,7 +23,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 >
 > - The 6-chapter, 81-article draft would set up a national AI coordination mechanism and a safety risk prevention system covering the whole AI life cycle.
 > - It would create tiered, categorized governance with an adaptive regulatory system, general rules on AI ethics and safety governance, and special rules for governing key AI.
-> - It sets legal liability for failing to meet safety obligations, for causing safety risks or serious consequences, and for acts that endanger the security of AI itself.
+> - It would set legal liability for failing to meet safety obligations, for causing safety risks or serious consequences, and for acts that endanger the security of AI itself.
 > - It calls for assessing AI's social impact and for a global AI rules system with broad participation by all countries, alongside measures to promote AI research and industry.
 >
 > **Evidence.** Xinhua's summary of the draft, read in Chinese; the wording here is our translation and paraphrase. It is a draft at first reading, not law.

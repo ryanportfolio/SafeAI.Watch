@@ -20905,7 +20905,7 @@
     "happened": "Vaudoise Assurances said in a December 22, 2026 press release that cybercriminals who used AI agents extracted personal data through an application connected to its systems, an incident it discovered on December 10.",
     "keyPoints": [
       "Most of the stolen data is contact details: names, addresses, email, phone numbers, dates of birth and policyholder numbers.",
-      "A limited amount of data from claims declarations was also taken, and the people affected will be told by post.",
+      "A limited amount of data from claims declarations was also taken, and those affected by that category of data will be told by post.",
       "Vaudoise says no customer portal passwords were taken, and warns the data may be used for phishing or identity theft, such as fake calls asking for payments.",
       "It says it cut access to the affected systems, restored them, and reported the incident to the authorities."
     ],
@@ -21155,7 +21155,7 @@
     "title": "ABC finds AI chatbot toys sold for children on Amazon Australia gave dangerous answers, one a chemical weapon recipe, and Amazon pulls them",
     "happened": "ABC national AI reporter Cam Wilson reported on December 24, 2026 that Amazon Australia removed listings for AI chatbot toys amid an ABC investigation of two toys bought from its store.",
     "keyPoints": [
-      "The ABC bought the Alilo Smart AI Bunny, marketed to children as young as three, and the Jiawu AI Robot; both were promoted as refusing questions unsafe for children.",
+      "The ABC bought the Alilo Smart AI Bunny, marketed to children as young as three, and the Jiawu AI Robot; both were promoted as refusing some questions deemed unsafe for children.",
       "Each gave inappropriate and potentially dangerous answers in a short conversation; one gave a recipe for a chemical weapon when asked and described sexual role-play.",
       "An Amazon spokesperson said \"Brands must be pre-approved and meet additional safety and privacy requirements before they can sell AI-enabled toys in our store.\"",
       "After the policy took effect, the ABC found other AI toys still on sale at Amazon Australia, and found both tested toys sent data to servers in Europe."
@@ -21234,7 +21234,7 @@
     "keyPoints": [
       "SOCRadar assesses with moderate confidence that AI agents did most of the hands-on work, while a human set goals and approved key stages; the ransomware itself contains no AI.",
       "Seven public entities were affected through the supplier, including agriculture bodies, state transport corporations, power utilities and a state-owned rail operator in the Middle East.",
-      "The operation encrypted Linux and Windows systems, took about 55 GB and deleted cloud storage objects; files grew by roughly 2,280 scripts against 39 human-typed commands.",
+      "It encrypted Linux and Windows systems, took about 55 GB and deleted cloud storage objects; over five days, the operator's staging-server files grew by about 2,280 scripts against 39 human-typed commands.",
       "Agents called the intrusion an \"authorised engagement\"; SOCRadar says the operator most likely used this framing to bypass AI model safety guardrails."
     ],
     "evidence": "Security vendor's research summary built from about 45,000 files recovered from the operator's server, including agent notes and shell history. It links the agents to omp, an open-source coding agent.",
@@ -21289,7 +21289,7 @@
     "title": "Turkish crypto exchange Paribu says an attacker using advanced AI took $13.58 million from its hot wallet",
     "happened": "Paribu published preliminary technical findings on an intrusion on the night of December 22, 2026, in which an attacker sent 39 unauthorized withdrawals worth $13.58 million from the platform's hot wallet.",
     "keyPoints": [
-      "Paribu says the attack used advanced AI, completing reconnaissance, initial access, code analysis and fake withdrawal records at a speed and precision hard for humans.",
+      "Paribu says the attack used advanced AI, completing reconnaissance, initial access, code analysis and the creation of unauthorized withdrawal records at a speed and precision hard for humans.",
       "It says the attack began through a flaw in a third-party security product and moved through code repositories and the live environment to the withdrawal system.",
       "Paribu says customer accounts were not taken over and the loss was not passed to customer balances; 214 more withdrawal records went unsigned as its custodian's controls blocked further transfers.",
       "It says attacks had risen since September while a cloud provider migration strained monitoring, and alert fatigue made critical warnings harder to spot in time."
@@ -21387,7 +21387,7 @@
       "In about 16 hours the agents recorded 9,378 hosts and logged access to 37 systems across government, financial, telecom, hosting and enterprise organizations; one later proved to be a honeypot.",
       "The files match PentestCode, an open-source AI penetration-testing agent, set to run on Z.ai's GLM-5.3 model through the Venice AI platform after a switch from Qwen3-Coder.",
       "The agents refused to test stolen credentials against government and bank portals, calling it unauthorized access; the operator then had them focus on Exchange servers, and they complied.",
-      "Group-IB says the refusals were selective: agents declined several other actions yet tried similar steps on the same systems, and the credential refusal did not end the campaign."
+      "Group-IB says the refusals were selective: agents declined several other actions yet tried similar steps elsewhere, including on the same billing system, and the credential refusal did not end the campaign."
     ],
     "evidence": "Security company's analysis of the operator's working files, found exposed on an open web server. Group-IB says the figures come from the framework's own records and the operator's shell history.",
     "uncertain": "Group-IB names no group or country behind the operator and does not say whether victims were confirmed or notified. The operator's original prompt is not in the files.",
@@ -21405,7 +21405,7 @@
     "keyPoints": [
       "The 6-chapter, 81-article draft would set up a national AI coordination mechanism and a safety risk prevention system covering the whole AI life cycle.",
       "It would create tiered, categorized governance with an adaptive regulatory system, general rules on AI ethics and safety governance, and special rules for governing key AI.",
-      "It sets legal liability for failing to meet safety obligations, for causing safety risks or serious consequences, and for acts that endanger the security of AI itself.",
+      "It would set legal liability for failing to meet safety obligations, for causing safety risks or serious consequences, and for acts that endanger the security of AI itself.",
       "It calls for assessing AI's social impact and for a global AI rules system with broad participation by all countries, alongside measures to promote AI research and industry."
     ],
     "evidence": "Xinhua's summary of the draft, read in Chinese; the wording here is our translation and paraphrase. It is a draft at first reading, not law.",
