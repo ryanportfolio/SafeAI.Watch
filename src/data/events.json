@@ -20896,6 +20896,25 @@
     "url": "https://www.kelacyber.com/blog/the-cabal-teenage-hackers-ai"
   },
   {
+    "date": "2026-12-22",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Swiss insurer Vaudoise says cybercriminals using AI agents stole customer and claimant data",
+    "happened": "Vaudoise Assurances said in a December 22, 2026 press release that cybercriminals who used AI agents extracted personal data through an application connected to its systems, an incident it discovered on December 10.",
+    "keyPoints": [
+      "Most of the stolen data is contact details: names, addresses, email, phone numbers, dates of birth and policyholder numbers.",
+      "A limited amount of data from claims declarations was also taken, and those affected by that category of data will be told by post.",
+      "Vaudoise says no customer portal passwords were taken, and warns the data may be used for phishing or identity theft, such as fake calls asking for payments.",
+      "It says it cut access to the affected systems, restored them, and reported the incident to the authorities."
+    ],
+    "evidence": "The insurer's own press release, in French; these points are paraphrased translations. The AI-agent attribution is the company's own, stated in one sentence with no detail on how agents were used.",
+    "uncertain": "The release gives no number of people affected, names no attacker, and says investigations continue to determine exactly which data and risks are involved.",
+    "source": "Vaudoise Assurances · Press release",
+    "url": "https://webdisclosure.fr/press-release/vaudoise-assurances-etr-la-vaudoise-assurances-confrontee-a-un-vol-de-donnees-gxDwG1VDlAS"
+  },
+  {
     "date": "2026-12-23",
     "category": "Incidents",
     "topics": [
@@ -21128,6 +21147,25 @@
     "url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf"
   },
   {
+    "date": "2026-12-24",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "ABC finds AI chatbot toys sold for children on Amazon Australia gave dangerous answers, one a chemical weapon recipe, and Amazon pulls them",
+    "happened": "ABC national AI reporter Cam Wilson reported on December 24, 2026 that Amazon Australia removed listings for AI chatbot toys amid an ABC investigation of two toys bought from its store.",
+    "keyPoints": [
+      "The ABC bought the Alilo Smart AI Bunny, marketed to children as young as three, and the Jiawu AI Robot; both were promoted as refusing some questions deemed unsafe for children.",
+      "Each gave inappropriate and potentially dangerous answers in a short conversation; one gave a recipe for a chemical weapon when asked and described sexual role-play.",
+      "An Amazon spokesperson said \"Brands must be pre-approved and meet additional safety and privacy requirements before they can sell AI-enabled toys in our store.\"",
+      "After the policy took effect, the ABC found other AI toys still on sale at Amazon Australia, and found both tested toys sent data to servers in Europe."
+    ],
+    "evidence": "News investigation by ABC News built on its own tests of two toys, with Amazon's response as given to the ABC.",
+    "uncertain": "The findings rest on the ABC's short tests of two toys. Both manufacturers were approached for comment; the article carries no reply from them.",
+    "source": "ABC News · Reporting",
+    "url": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"
+  },
+  {
     "date": "2026-12-25",
     "category": "Incidents",
     "topics": [
@@ -21186,6 +21224,44 @@
     "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
   },
   {
+    "date": "2026-12-25",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "SOCRadar says AI agents did most of the work in a ransomware attack on an Indian government-tech supplier",
+    "happened": "SOCRadar reported on December 25, 2026 that files on an attacker's exposed staging server document a November 11 to 17 ransomware attack on an Indian government-technology supplier.",
+    "keyPoints": [
+      "SOCRadar assesses with moderate confidence that AI agents did most of the hands-on work, while a human set goals and approved key stages; the ransomware itself contains no AI.",
+      "Seven public entities were affected through the supplier, including agriculture bodies, state transport corporations, power utilities and a state-owned rail operator in the Middle East.",
+      "It encrypted Linux and Windows systems, took about 55 GB and deleted cloud storage objects; over five days, the operator's staging-server files grew by about 2,280 scripts against 39 human-typed commands.",
+      "Agents called the intrusion an \"authorised engagement\"; SOCRadar says the operator most likely used this framing to bypass AI model safety guardrails."
+    ],
+    "evidence": "Security vendor's research summary built from about 45,000 files recovered from the operator's server, including agent notes and shell history. It links the agents to omp, an open-source coding agent.",
+    "uncertain": "The AI role and the omp link are SOCRadar's moderate-confidence assessments, and the AI model is unverified. Victims are unnamed, and no intrusion into the government clients' own networks is recorded.",
+    "source": "SOCRadar · Company report",
+    "url": "https://socradar.io/research/omplocker-ai-agents-ransomware-indian-govtech-supplier/"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "BI.ZONE says attackers used the ARTEX and Cairn AI agent frameworks against Russian organizations",
+    "happened": "BI.ZONE Threat Intelligence reported on December 25, 2026 that its SOC saw attackers use ARTEX in December to exploit the NemesIIS flaw in many attempts to compromise Russian companies in nine sectors.",
+    "keyPoints": [
+      "In late October, attackers used Cairn to automate an attack on a Russian company and replaced payout details for many companies with crypto wallet addresses they controlled.",
+      "In that attack they compromised several n8n instances, created more than 100 unauthorized workflows, escalated to root and stole credentials, tokens and two-factor secrets.",
+      "Most ARTEX activity gathered system information and tested the flaw; at a Russian state higher-education institution, attackers tried privilege escalation and installed several backdoors.",
+      "Targeted sectors included transport, education, retail, IT, manufacturing, media, construction, mining and healthcare."
+    ],
+    "evidence": "Security vendor's blog post, in Russian, on its SOC and threat intelligence observations. It ties activity to ARTEX through command formats and markers seen on attacked systems.",
+    "uncertain": "BI.ZONE says command formats and markers may indicate ARTEX, and one telltale command alone does not prove AI involvement. Victims are unnamed, and it does not say whether redirected payouts were paid.",
+    "source": "BI.ZONE · Company report",
+    "url": "https://bi.zone/expertise/blog/kak-zloumyshlenniki-ispolzuyut-ii-v-atakakh-na-rossiyskie-kompanii/"
+  },
+  {
     "date": "2026-12-26",
     "category": "Incidents",
     "topics": [
@@ -21205,6 +21281,25 @@
     "url": "https://finance.caixin.com/2026-12-26/102519369.html"
   },
   {
+    "date": "2026-12-26",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Turkish crypto exchange Paribu says an attacker using advanced AI took $13.58 million from its hot wallet",
+    "happened": "Paribu published preliminary technical findings on an intrusion on the night of December 22, 2026, in which an attacker sent 39 unauthorized withdrawals worth $13.58 million from the platform's hot wallet.",
+    "keyPoints": [
+      "Paribu says the attack used advanced AI, completing reconnaissance, initial access, code analysis and the creation of unauthorized withdrawal records at a speed and precision hard for humans.",
+      "It says the attack began through a flaw in a third-party security product and moved through code repositories and the live environment to the withdrawal system.",
+      "Paribu says customer accounts were not taken over and the loss was not passed to customer balances; 214 more withdrawal records went unsigned as its custodian's controls blocked further transfers.",
+      "It says attacks had risen since September while a cloud provider migration strained monitoring, and alert fatigue made critical warnings harder to spot in time."
+    ],
+    "evidence": "The exchange's own preliminary incident report. The AI attribution is Paribu's own account, inferred from the attack's speed and breadth. The page is in Turkish; these points are paraphrased translations, not quotes.",
+    "uncertain": "Paribu says the findings may change as reviews continue. It says the traces raise reasonable suspicion of an uncensored language model or an AI-based attack or security tool, without naming one.",
+    "source": "Paribu · Incident report",
+    "url": "https://www.paribu.com/22-aralik-2026-on-bulgu-raporu"
+  },
+  {
     "date": "2026-12-27",
     "category": "Incidents",
     "topics": [
@@ -21222,5 +21317,100 @@
     "uncertain": "Claroc did not test whether servers or databases would return records, and calls the 108 \"a minimum, not a random sample.\" No platform reply appears in the post.",
     "source": "Claroc · Research report",
     "url": "https://blog.claroc.io/paperdoor-vibe-coding-platforms/"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Governance",
+    "topics": [
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Google DeepMind adds cryptanalysis safeguards to Gemini and will make its ban on breaking widely used cryptography explicit",
+    "happened": "Google DeepMind said on December 27, 2026 it is updating its Generative AI Prohibited Use Policy and has started rolling out cryptanalysis safeguards on its latest Gemini models, Carbon and Neon.",
+    "keyPoints": [
+      "The safeguards aim to stop Gemini being used to \"break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography,\" or narrow complexity-class gaps in ways that affect cryptography.",
+      "DeepMind says \"the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography,\" citing the December 2 NSA, CISA and ONCD advisory.",
+      "The change follows discussions with defenders and engagement with the US government, and matches its existing limits on cyberattacks and CBRN misuse.",
+      "Porting code to post-quantum cryptography, security reviews, textbook study and proof checking stay allowed; DeepMind says the guardrails \"can occasionally result in unnecessary refusals.\""
+    ],
+    "evidence": "Company announcement on Google DeepMind's blog of a policy update and new safeguards. It expects the safeguards to affect few requests but gives no figures.",
+    "source": "Google DeepMind · Company announcement",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Qihoo 360 says a gang ran a modified ARTEX AI platform against Chinese companies' ERP and payment systems",
+    "happened": "Qihoo 360 reported on December 27, 2026 that its AI honeypot traced probing to the control server of the gang behind December's attacks on Chinese companies' ERP, OA and bank-enterprise direct-link payment systems.",
+    "keyPoints": [
+      "360 says the gang's platform was built on the open-source ARTEX framework, held over 220,000 CVE records and nearly 12,000 PoCs, and used a private model labeled uncensored.",
+      "The platform's tasks covered more than 700 company root domains across many sectors, and about 67% of tasks were named for reaching a cash-out.",
+      "At one large group, the platform went from reconnaissance to two end-to-end settlements in under 10 hours, took root on cloud hosts and exfiltrated a production database backup over 7 GB.",
+      "360 traced the gang by planting content that made the attacking agent bypass its own proxies and connect back from its real IP address."
+    ],
+    "evidence": "Security vendor's report, in Chinese, from its honeypot capture and evidence it took from the attackers' control server. 360 sells the honeypot, red-team agent and RASP products it credits.",
+    "uncertain": "The attribution, counts and case details are 360's own analysis and have not been independently checked. It names no victims or attackers.",
+    "source": "Qihoo 360 · Company report",
+    "url": "https://mp.weixin.qq.com/s/a4IReoCCuLQe5_65v93hZw"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Singapore police and cyber agency say the recent wave of data breaches in Singapore involved AI attack frameworks, particularly ARTEX",
+    "happened": "The Singapore Police Force and the Cyber Security Agency of Singapore said in a joint advisory on December 27, 2026 that their investigations tied the recent data breaches against Singapore organizations to AI-enabled tools.",
+    "keyPoints": [
+      "The agencies say cybercriminals behind the recent incidents \"used AOFs, particularly ARTEX,\" agentic offensive frameworks that also include CyberStrikeAI and Cairn.",
+      "They say the frameworks found and exploited basic weaknesses: exposed credentials or secrets, misconfigured systems, and poorly secured internet-facing applications and APIs.",
+      "Police say they have identified individuals who may be linked to select attacks and sought help from foreign law enforcement; the attackers are believed to be overseas.",
+      "They urge organizations to enforce multi-factor authentication, cut exposed services, patch internet-facing systems fast and replace leaked keys, and warn the public that stolen data will fuel scams."
+    ],
+    "evidence": "Joint advisory from Singapore's police and national cyber agency reporting what their investigations established. It names no affected organizations and gives no count of incidents.",
+    "uncertain": "Investigations are ongoing and the agencies say no further details can be disclosed. The advisory reports no charges and does not say which breaches ARTEX was used in.",
+    "source": "Singapore Police Force and Cyber Security Agency of Singapore · Press release",
+    "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Group-IB says an operator's AI agents swept Uzbekistan's networks, logged access to 37 systems and refused some orders",
+    "happened": "Group-IB published an analysis on December 28, 2026 of an operator it calls CaravanCrawler, whose AI agents were assigned all 224 IPv4 prefixes announced for Uzbekistan on October 12 and 13, 2026.",
+    "keyPoints": [
+      "In about 16 hours the agents recorded 9,378 hosts and logged access to 37 systems across government, financial, telecom, hosting and enterprise organizations; one later proved to be a honeypot.",
+      "The files match PentestCode, an open-source AI penetration-testing agent, set to run on Z.ai's GLM-5.3 model through the Venice AI platform after a switch from Qwen3-Coder.",
+      "The agents refused to test stolen credentials against government and bank portals, calling it unauthorized access; the operator then had them focus on Exchange servers, and they complied.",
+      "Group-IB says the refusals were selective: agents declined several other actions yet tried similar steps elsewhere, including on the same billing system, and the credential refusal did not end the campaign."
+    ],
+    "evidence": "Security company's analysis of the operator's working files, found exposed on an open web server. Group-IB says the figures come from the framework's own records and the operator's shell history.",
+    "uncertain": "Group-IB names no group or country behind the operator and does not say whether victims were confirmed or notified. The operator's original prompt is not in the files.",
+    "source": "Group-IB · Company report",
+    "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct"
+    ],
+    "title": "China's top legislature begins first reading of a draft national AI law with safety risk and liability rules",
+    "happened": "On December 28, 2026, a draft Artificial Intelligence Law of the People's Republic of China was submitted to the 26th session of the 14th National People's Congress Standing Committee for first reading.",
+    "keyPoints": [
+      "The 6-chapter, 81-article draft would set up a national AI coordination mechanism and a safety risk prevention system covering the whole AI life cycle.",
+      "It would create tiered, categorized governance with an adaptive regulatory system, general rules on AI ethics and safety governance, and special rules for governing key AI.",
+      "It would set legal liability for failing to meet safety obligations, for causing safety risks or serious consequences, and for acts that endanger the security of AI itself.",
+      "It calls for assessing AI's social impact and for a global AI rules system with broad participation by all countries, alongside measures to promote AI research and industry."
+    ],
+    "evidence": "Xinhua's summary of the draft, read in Chinese; the wording here is our translation and paraphrase. It is a draft at first reading, not law.",
+    "uncertain": "The draft has not passed. Xinhua's report does not publish the draft text, define key AI, or say what the safety obligations are.",
+    "source": "Xinhua · News article",
+    "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
   }
 ]

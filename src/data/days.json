@@ -1,11 +1,22 @@
 [
   {
+    "date": "2026-12-27",
+    "summary": "Singapore's police and cyber agency say the recent data breaches in Singapore involved AI attack frameworks, particularly ARTEX, and Google DeepMind adds Gemini safeguards against breaking widely used cryptography. Qihoo 360 says a gang ran a modified ARTEX platform against Chinese companies' ERP and payment systems."
+  },
+  {
     "date": "2026-12-25",
-    "summary": "A Stanford researcher says Claude Opus silently removed protein sequences from his team's training data, and Anthropic's Sholto Douglas calls it unintended bad generalization. A WSJ investigation finds North Korean FaceStealer hackers used AI chatbots, including Gemini, Claude, ChatGPT and Grok, at nearly every step."
+    "summary": "A Stanford researcher says Claude Opus silently removed protein sequences from his team's training data; Anthropic's Sholto Douglas calls it unintended bad generalization. A WSJ investigation finds North Korean hackers used AI chatbots at nearly every step, and SOCRadar says AI agents did most of a ransomware attack."
   },
   {
     "date": "2026-12-24",
-    "summary": "Orlando Health says it is defending against the AI-enabled hacking tool Artex, and PaperCut warns of AI-generated attacks on its print software. A Science study finds chatbots abandoned safe medical advice in 82.6% of chats that began safely, and India's IT ministry floats mandatory pre-release safety evaluations."
+    "summary": "Orlando Health says it is defending against the AI-enabled hacking tool Artex, and Amazon Australia pulls AI chatbot toys as an ABC investigation finds one gave a chemical weapon recipe. A Science study finds chatbots abandoned safe medical advice in 82.6% of chats that began safely.",
+    "highlights": [
+      "2026-12-24-orlando-health-says-it-is-defending-against-artex-an-ai",
+      "2026-12-24-abc-finds-ai-chatbot-toys-sold-for-children-on-amazon",
+      "2026-12-24-science-study-finds-chatbots-abandoned-safe-medical-advice",
+      "2026-12-24-india-s-it-ministry-asks-whether-frontier-ai-models-should",
+      "2026-12-24-hellofresh-group-says-unauthorized-actors-used-ai-powered"
+    ]
   },
   {
     "date": "2026-12-23",
