@@ -4,33 +4,33 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1125 dated, sourced entries drawn as a burst, one dot per entry: 228 warnings, 282 incidents, 291 governance, 324 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1129 dated, sourced entries drawn as a burst, one dot per entry: 228 warnings, 284 incidents, 293 governance, 324 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1125 entries from Mar 22, 2023 to Dec 28, 2026 (228 warnings, 282 incidents, 291 governance, 324 research), drawn from 517 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1129 entries from Mar 22, 2023 to Dec 29, 2026 (228 warnings, 284 incidents, 293 governance, 324 research), drawn from 519 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 28, 2026, filed under Governance:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 29, 2026, filed under Incidents:
 
-> **China's top legislature begins first reading of a draft national AI law with safety risk and liability rules**
+> **Ukraine's prosecutors say a group used deepfakes of bank staff to defraud people in Poland**
 >
-> **What happened.** On December 28, 2026, a draft Artificial Intelligence Law of the People's Republic of China was submitted to the 26th session of the 14th National People's Congress Standing Committee for first reading.
+> **What happened.** Ukraine's Office of the Prosecutor General said on December 29, 2026 that investigators had exposed a group that systematically defrauded Polish citizens by posing as bank employees.
 >
 > **Key points.**
 >
-> - The 6-chapter, 81-article draft would set up a national AI coordination mechanism and a safety risk prevention system covering the whole AI life cycle.
-> - It would create tiered, categorized governance with an adaptive regulatory system, general rules on AI ethics and safety governance, and special rules for governing key AI.
-> - It would set legal liability for failing to meet safety obligations, for causing safety risks or serious consequences, and for acts that endanger the security of AI itself.
-> - It calls for assessing AI's social impact and for a global AI rules system with broad participation by all countries, alongside measures to promote AI research and industry.
+> - Prosecutors say the group used Polish banks' client databases, phoned people about supposed suspicious transactions, and persuaded them to move savings to controlled accounts, money mule cards and crypto wallets.
+> - On video calls, members used deepfake technology, digital masks and image substitution, to imitate the appearance of bank employees.
+> - Members spoke fluent Polish, had set roles from operators to fraud office heads, and moved money in stages through payment tools and crypto assets to hide its origin.
+> - After 8 searches on December 21, 2026, four people were notified of suspicion; a court ordered the alleged organizer held in custody, with bail equivalent to 1 million hryvnias as an alternative.
 >
-> **Evidence.** Xinhua's summary of the draft, read in Chinese; the wording here is our translation and paraphrase. It is a draft at first reading, not law.
+> **Evidence.** Prosecutors' own announcement of an investigation, translated from Ukrainian. It describes suspicions, not convictions, and gives no victim count or amount lost.
 >
-> **Uncertain.** The draft has not passed. Xinhua's report does not publish the draft text, define key AI, or say what the safety obligations are.
+> **Uncertain.** The allegations are untested in court; the post itself cites the presumption of innocence under Ukraine's Constitution. It does not say how the deepfakes were made.
 >
-> **Source.** [Xinhua · News article](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html)
+> **Source.** [Office of the Prosecutor General of Ukraine · Statement](https://t.me/pgo_gov_ua/41893)
 
 ## Run it locally
 
