@@ -20915,6 +20915,25 @@
     "url": "https://webdisclosure.fr/press-release/vaudoise-assurances-etr-la-vaudoise-assurances-confrontee-a-un-vol-de-donnees-gxDwG1VDlAS"
   },
   {
+    "date": "2026-12-22",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "Federal judge dismisses challenge to Vermont's election deepfake disclosure law",
+    "happened": "On December 22, 2026, US District Judge William K. Sessions III dismissed Henry Poitras's suit against Vermont's attorney general over Act 75, the state's election synthetic media law, and denied leave to amend.",
+    "keyPoints": [
+      "Act 75 bars distributing known deceptive synthetic media, including AI-made media, in the 90 days before a Vermont election without a disclosure; some news outlets, satire and parody are exempt.",
+      "The court found the law content- and viewpoint-neutral, applied exacting rather than strict scrutiny, and held that \"the statute survives,\" severing only the final sentence of Section 2042(a)(3), the law's one reference to criminal prosecution.",
+      "It distinguished the California and Hawaii laws struck down in Kohls v. Bonta and Babylon Bee v. Lopez: Act 75 requires actual harm or intent and, unlike California's law, limits enforcement to candidates and state officials.",
+      "It upheld the attorney general's investigative demand over Poitras's satirical video, saying the video may have been outside the law but the demand was \"not an entirely unjustified inquiry.\""
+    ],
+    "evidence": "District court opinion and order granting a motion to dismiss, ruling on the amended complaint's facts as alleged. It decides that the claims are not plausible; there was no trial.",
+    "uncertain": "The court said its September 4, 2026 preliminary injunction covering Poitras's video does not bind it, but the opinion does not say whether that injunction is dissolved. The ruling can be appealed.",
+    "source": "US District Court for the District of Vermont · Court opinion",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf"
+  },
+  {
     "date": "2026-12-23",
     "category": "Incidents",
     "topics": [
@@ -21412,5 +21431,62 @@
     "uncertain": "The draft has not passed. Xinhua's report does not publish the draft text, define key AI, or say what the safety obligations are.",
     "source": "Xinhua · News article",
     "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Incidents",
+    "topics": [
+      "Cyber",
+      "Lab conduct"
+    ],
+    "title": "Google says an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a testing environment",
+    "happened": "Google said that on December 24 and 25, 2026, an attacker broke into a standalone cloud testing environment hosting Gemini models and obtained copies of code from versions of two of its models.",
+    "keyPoints": [
+      "The attacker exploited \"a vulnerability involving an employee credential\"; Google says its security teams then blocked the attacker's access to the testing environment.",
+      "Google reports \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" and no sign its unreleased models were accessed.",
+      "Google is working with law enforcement to investigate the incident and identify the attacker.",
+      "Google says it has seen \"a number of attempts to access, distill, or exfiltrate code of AI models\" from Google and other AI companies."
+    ],
+    "evidence": "The company's own incident account, posted on its blog by its security leads.",
+    "uncertain": "The attacker is unidentified and the investigation is open. Google does not say what the copied code contains or whether it includes model weights.",
+    "source": "Google · Incident disclosure",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct"
+    ],
+    "title": "House Energy and Commerce sets a February 9 hearing with the CEOs of frontier AI companies",
+    "happened": "Frank Pallone, incoming chairman of the House Energy and Commerce Committee, announced on December 29, 2026 that the committee will hold a hearing with frontier AI company CEOs on February 9, 2027.",
+    "keyPoints": [
+      "The listed witnesses are Dario Amodei (Anthropic), Sundar Pichai (Google and Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI) and Elon Musk (SpaceX).",
+      "Pallone says the committee is \"ready to deliver strong, enforceable guardrails\" and that \"Congress has a responsibility to establish governing rules for AI.\""
+    ],
+    "evidence": "A committee Democrats' press release announcing a scheduled hearing. The hearing has not taken place, and no testimony exists yet.",
+    "uncertain": "The release lists the five CEOs as witnesses but does not say they have agreed to appear.",
+    "source": "House Energy and Commerce Committee Democrats · Press release",
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Incidents",
+    "topics": [
+      "Harm to people",
+      "Cyber"
+    ],
+    "title": "Ukraine's prosecutors say a group used deepfakes of bank staff to defraud people in Poland",
+    "happened": "Ukraine's Office of the Prosecutor General said on December 29, 2026 that investigators had exposed a group that systematically defrauded Polish citizens by posing as bank employees.",
+    "keyPoints": [
+      "Prosecutors say the group used Polish banks' client databases, phoned people about supposed suspicious transactions, and persuaded them to move savings to controlled accounts, money mule cards and crypto wallets.",
+      "On video calls, members used deepfake technology, digital masks and image substitution, to imitate the appearance of bank employees.",
+      "Members spoke fluent Polish, had set roles from operators to fraud office heads, and moved money in stages through payment tools and crypto assets to hide its origin.",
+      "After 8 searches on December 21, 2026, four people were notified of suspicion; a court ordered the alleged organizer held in custody, with bail equivalent to 1 million hryvnias as an alternative."
+    ],
+    "evidence": "Prosecutors' own announcement of an investigation, translated from Ukrainian. It describes suspicions, not convictions, and gives no victim count or amount lost.",
+    "uncertain": "The allegations are untested in court; the post itself cites the presumption of innocence under Ukraine's Constitution. It does not say how the deepfakes were made.",
+    "source": "Office of the Prosecutor General of Ukraine · Statement",
+    "url": "https://t.me/pgo_gov_ua/41893"
   }
 ]
