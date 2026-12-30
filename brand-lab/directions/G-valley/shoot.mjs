@@ -1,17 +1,15 @@
-/* Stills of board.html in headed Chrome on the real GPU, window parked offscreen.
+/* Stills of board.html in the shared test Chrome (headed, real GPU, offscreen, muted).
    Run: node shoot.mjs [outDir] [url]
-   Uses the repo's launcher; needs playwright-core (npm i --no-save playwright-core@latest). */
+   Needs playwright-core (npm i --no-save playwright-core@latest). */
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-
-process.env.CHROME_PLACE = 'offscreen';
-const { launchPlacedChrome } = await import('../../../scripts/lib/launch-chrome.mjs');
+import { connectSharedChrome } from '../../../scripts/lib/shared-browser.mjs';
 
 const OUT = process.argv[2] || 'D:\\screenshots\\SafeAI.Watch\\logo-lab\\G';
 const URL = process.argv[3] || 'http://localhost:4330/brand-lab/directions/G-valley/board.html';
 mkdirSync(OUT, { recursive: true });
 
-const browser = await launchPlacedChrome({ place: 'offscreen', args: ['--mute-audio'] });
+const browser = await connectSharedChrome({ purpose: 'logo board stills' });
 try {
   const open = async (scale) => {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: scale });

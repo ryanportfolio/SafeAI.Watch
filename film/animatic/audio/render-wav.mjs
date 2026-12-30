@@ -1,6 +1,6 @@
 // Render the film's score to a 48 kHz stereo 24-bit WAV, with the same code and the same
 // OfflineAudioContext render the animatic plays, so preview, checks and the video export share
-// one buffer. Runs the render in headed Chrome (parked offscreen) against the animatic server.
+// one buffer. Runs the render in the shared test Chrome against the animatic server.
 //
 // Usage (repo root, server running: node film/animatic/serve.mjs):
 //   node film/animatic/audio/render-wav.mjs [--stem mix|hits|pads|floor] [--out <file.wav>]
@@ -9,7 +9,7 @@
 import { mkdirSync, writeFileSync, openSync, writeSync, closeSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { launchPlacedChrome } from '../../../scripts/lib/launch-chrome.mjs';
+import { connectSharedChrome } from '../../../scripts/lib/shared-browser.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../../../', import.meta.url)));
 const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
@@ -18,7 +18,7 @@ const base = arg('url', `http://localhost:${process.env.PORT || 4329}`);
 const out = resolve(ROOT, arg('out', `.tmp/film/audio/${stem === 'mix' ? 'score' : `score-${stem}`}.wav`));
 mkdirSync(dirname(out), { recursive: true });
 
-const browser = await launchPlacedChrome({ place: 'offscreen' });
+const browser = await connectSharedChrome({ purpose: 'film score render' });
 try {
   const page = await browser.newPage();
   page.on('console', (m) => { if (m.type() === 'error') console.error('[page]', m.text()); });
