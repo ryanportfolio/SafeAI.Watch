@@ -4,33 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1129 dated, sourced entries drawn as a burst, one dot per entry: 228 warnings, 284 incidents, 293 governance, 324 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1132 dated, sourced entries drawn as a burst, one dot per entry: 229 warnings, 284 incidents, 295 governance, 324 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1129 entries from Mar 22, 2023 to Dec 29, 2026 (228 warnings, 284 incidents, 293 governance, 324 research), drawn from 519 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1132 entries from Mar 22, 2023 to Dec 30, 2026 (229 warnings, 284 incidents, 295 governance, 324 research), drawn from 521 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 29, 2026, filed under Incidents:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 30, 2026, filed under Governance:
 
-> **Ukraine's prosecutors say a group used deepfakes of bank staff to defraud people in Poland**
+> **Reserve Bank of India survey finds about 70% of responding banks and lenders detected attempted AI-enabled attacks**
 >
-> **What happened.** Ukraine's Office of the Prosecutor General said on December 29, 2026 that investigators had exposed a group that systematically defrauded Polish citizens by posing as bank employees.
+> **What happened.** The Reserve Bank of India published its December 2026 Financial Stability Report on December 30, 2026, including a survey of 26 banks and non-bank lenders on their use of AI.
 >
 > **Key points.**
 >
-> - Prosecutors say the group used Polish banks' client databases, phoned people about supposed suspicious transactions, and persuaded them to move savings to controlled accounts, money mule cards and crypto wallets.
-> - On video calls, members used deepfake technology, digital masks and image substitution, to imitate the appearance of bank employees.
-> - Members spoke fluent Polish, had set roles from operators to fraud office heads, and moved money in stages through payment tools and crypto assets to hide its origin.
-> - After 8 searches on December 21, 2026, four people were notified of suspicion; a court ordered the alleged organizer held in custody, with bail equivalent to 1 million hryvnias as an alternative.
+> - Around 70% of respondents detected attempted AI-enabled attacks, mostly reconnaissance and API probing, and two reported financial losses from deepfake impersonation.
+> - Respondents named cybersecurity threats as their foremost concern associated with frontier AI and expect the threat landscape to intensify.
+> - Only one-third of respondents said their insurance explicitly covers losses from AI-enabled cyber incidents; the rest said their policies are silent on such incidents.
+> - The report says operational vulnerabilities have increased with "the expanding capabilities of frontier AI models," while 88% of respondents use generative AI and 54% use agentic AI.
 >
-> **Evidence.** Prosecutors' own announcement of an investigation, translated from Ukrainian. It describes suspicions, not convictions, and gives no victim count or amount lost.
+> **Evidence.** Central bank policy report with its own survey. The RBI says the findings reflect only participating entities and "should not be construed as sector-wide trends."
 >
-> **Uncertain.** The allegations are untested in court; the post itself cites the presumption of innocence under Ukraine's Constitution. It does not say how the deepfakes were made.
->
-> **Source.** [Office of the Prosecutor General of Ukraine · Statement](https://t.me/pgo_gov_ua/41893)
+> **Source.** [Reserve Bank of India · Policy report](https://rbidocs.rbi.org.in/rdocs//PublicationReport/Pdfs/05CHAP1_301226626239D01AA841FFBDD1699AE9A19234.PDF)
 
 ## Run it locally
 

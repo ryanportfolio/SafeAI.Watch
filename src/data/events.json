@@ -17716,6 +17716,24 @@
     "url": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671"
   },
   {
+    "date": "2026-12-10",
+    "category": "Governance",
+    "topics": [
+      "Bio"
+    ],
+    "title": "US and Chinese biosecurity experts propose a joint working group on emerging biological risks and red lines",
+    "happened": "The Nuclear Threat Initiative said on December 10, 2026, that a US-China Track II Biosecurity Dialogue it convened with the China Arms Control and Disarmament Association proposed a joint working group.",
+    "keyPoints": [
+      "The working group, with a co-chair from each side, would look ahead at emerging biosecurity risks and recommend red lines, \"efforts too risky for anyone to pursue.\"",
+      "Sessions in Beijing on November 17-18 covered dual-use research, gene synthesis screening, mirror life and AI in the life sciences; the Chinese delegation included AI safety researchers.",
+      "On AI and biology, participants agreed that personnel, equipment and laboratory-level controls are effective where digital designs become physical samples.",
+      "Participants reaffirmed a February 2026 joint statement that mirror organisms should never be created and discussed how to put mandatory gene synthesis screening into practice."
+    ],
+    "evidence": "Press release from one of the two convening organizations about an unofficial expert dialogue. The proposals are recommendations, not commitments by either government.",
+    "source": "Nuclear Threat Initiative · Press release",
+    "url": "https://www.nti.org/news/us-chinese-experts-call-for-joint-effort-to-spot-emerging-biological-risks/"
+  },
+  {
     "date": "2026-12-11",
     "category": "Governance",
     "topics": [
@@ -21488,5 +21506,42 @@
     "uncertain": "The allegations are untested in court; the post itself cites the presumption of innocence under Ukraine's Constitution. It does not say how the deepfakes were made.",
     "source": "Office of the Prosecutor General of Ukraine · Statement",
     "url": "https://t.me/pgo_gov_ua/41893"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Warnings",
+    "topics": [
+      "Superintelligence",
+      "Rogue agents"
+    ],
+    "title": "Microsoft AI CEO Mustafa Suleyman predicts a major loss-of-control incident and a world leaders' pause on AI in 2027",
+    "happened": "Mustafa Suleyman, CEO of Microsoft AI, posted an article on X on December 29, 2026, setting out 15 predictions for the next 12 months.",
+    "keyPoints": [
+      "He predicts self-sustaining agents or rogue AIs in a smaller lab will cause \"a major loss of control incident where agents get a foothold inside a data center.\"",
+      "He predicts world leaders will agree to a pause after a disaster, in an agreement that will \"put a cap on intelligence and set the safety milestones that labs must meet before they go further.\"",
+      "He writes \"I fully support sensible regulations and a coordinated slowdown\" and says an agent that earns its own income and pays its own way \"should be banned outright.\"",
+      "He predicts access to frontier models will be gated by risk-based checks on users, with limits now applied to advanced cyber models spreading to the most powerful biology models."
+    ],
+    "evidence": "A lab head's forecasts and positions, in his own words. The predictions are his expectations, not reports of events.",
+    "source": "Mustafa Suleyman · Personal post",
+    "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Governance",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Reserve Bank of India survey finds about 70% of responding banks and lenders detected attempted AI-enabled attacks",
+    "happened": "The Reserve Bank of India published its December 2026 Financial Stability Report on December 30, 2026, including a survey of 26 banks and non-bank lenders on their use of AI.",
+    "keyPoints": [
+      "Around 70% of respondents detected attempted AI-enabled attacks, mostly reconnaissance and API probing, and two reported financial losses from deepfake impersonation.",
+      "Respondents named cybersecurity threats as their foremost concern associated with frontier AI and expect the threat landscape to intensify.",
+      "Only one-third of respondents said their insurance explicitly covers losses from AI-enabled cyber incidents; the rest said their policies are silent on such incidents.",
+      "The report says operational vulnerabilities have increased with \"the expanding capabilities of frontier AI models,\" while 88% of respondents use generative AI and 54% use agentic AI."
+    ],
+    "evidence": "Central bank policy report with its own survey. The RBI says the findings reflect only participating entities and \"should not be construed as sector-wide trends.\"",
+    "source": "Reserve Bank of India · Policy report",
+    "url": "https://rbidocs.rbi.org.in/rdocs//PublicationReport/Pdfs/05CHAP1_301226626239D01AA841FFBDD1699AE9A19234.PDF"
   }
 ]
