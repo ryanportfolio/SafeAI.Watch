@@ -75,14 +75,16 @@ with or without `--disable-features=CalculateNativeWinOcclusion`. Screenshots
 still return fresh pixels at 1 Hz, so a static DOM check passes while every
 frame timing, scroll narrative and animation reading is garbage.
 
-Fix: `scripts/lib/launch-chrome.mjs` -> `launchPlacedChrome()`. It places the
-window on a display that is not holding the foreground window, then hands the
+Fix: ordinary checks use `connectSharedChrome()` (`scripts/lib/shared-browser.mjs`),
+one offscreen, muted Chrome for all sessions. Work that needs its own browser
+(frame timing, heavy 3D, special flags) uses `scripts/lib/launch-chrome.mjs` ->
+`launchPlacedChrome()`. It places the window on a display that is not holding the foreground window, then hands the
 foreground back to the window that had it. `CHROME_PLACE` picks the mode:
 `other-monitor` (default), `offscreen` (parked at -2400,-2400, rendered but
 never visible, and the fallback when only one display is attached), or `here`.
 Both placed modes held 100.5 fps on a 100 Hz panel, same as an unplaced window.
 
-Notes: `--window-position` applies to the first window of a launch, so one
+Notes for `launchPlacedChrome()`: `--window-position` applies to the first window of a launch, so one
 launch per run. Placement is Windows-only and degrades to a plain headed launch
 elsewhere. The DIP-to-pixel mapping assumes both displays share a scale factor.
 
@@ -97,16 +99,16 @@ with its own connection) cannot share that profile: the second gets
 Fixes: the template ships `.mcp.json` defining `playwright-iso`
 (`@playwright/mcp@latest --isolated`, in-memory profile), but that is one
 browser per session, shared by its subagents: the main session and every
-subagent drive the same page. Parallel subagents each drive an independent
-Chrome via a repo-local `playwright-core` + `scripts/lib/launch-chrome.mjs`
-(`launchPlacedChrome()`). Never point a verifier subagent and the main
+subagent drive the same page. Parallel subagents share one test
+Chrome through `connectSharedChrome()` (`scripts/lib/shared-browser.mjs`, needs a
+repo-local `playwright-core`), each in its own `browser.newContext()`. Never point a verifier subagent and the main
 session at the shared plugin browser at the same time.
 
 Same shape, different tool (2026-09-09): the desktop app's Browser pane
 (`mcp__Claude_Browser__*`, `preview_start`) is one Chrome per app. A second
 session or subagent asking for it gets "Another task's Chrome owns browser
 slot". `--isolated` does not apply there; that string comes from the app, not
-from this repo. Use `launchPlacedChrome()` instead, or `playwright-iso` from one
+from this repo. Use `connectSharedChrome()` instead, or `playwright-iso` from one
 agent at a time.
 
 ## Bash tool cwd resets between calls (2026-08-29)
@@ -179,7 +181,7 @@ Both hosts reject curl and WebFetch on every path, so a source check there fails
 
 ## Hosts that refuse scripted fetches during source checks (2026-10-15, amended 2026-10-22, 2026-12-05)
 
-A 403 to curl and WebFetch is a block on scripts, not proof the page is unreadable. Owner's rule (2026-12-05): use a real headed browser for any page a script cannot read; there is no reason not to. Before holding a candidate as "blocked" or linking a summary in place of the original, open the URL in a headed browser (`launchPlacedChrome()` with `--mute-audio`, or the session's `mcp__playwright-iso__*` tools) and read the text from the DOM. On 2026-12-05 gatesnotes.com returned 403 to curl and WebFetch and Wayback held an empty shell, so an entry linked Bill Gates's X thread instead of his letter; Codex flagged the link in three review rounds, and headed Chrome loaded the letter at once. On 2026-10-22 axios.com returned 403 to curl with three user agents and to WebFetch, and the daily watch held a scoop for that reason; headed Chrome loaded the same page at once. Axios scoops are metered (`isAccessibleForFree: false` in the page's ld+json) and show only the headline, byline and opening paragraphs, so an entry may claim only that visible text, per the paywall routine in the daily-watch `bar.md`.
+A 403 to curl and WebFetch is a block on scripts, not proof the page is unreadable. Owner's rule (2026-12-05): use a real headed browser for any page a script cannot read; there is no reason not to. Before holding a candidate as "blocked" or linking a summary in place of the original, open the URL in a headed browser (`connectSharedChrome()`, or the session's `mcp__playwright-iso__*` tools) and read the text from the DOM. On 2026-12-05 gatesnotes.com returned 403 to curl and WebFetch and Wayback held an empty shell, so an entry linked Bill Gates's X thread instead of his letter; Codex flagged the link in three review rounds, and headed Chrome loaded the letter at once. On 2026-10-22 axios.com returned 403 to curl with three user agents and to WebFetch, and the daily watch held a scoop for that reason; headed Chrome loaded the same page at once. Axios scoops are metered (`isAccessibleForFree: false` in the page's ld+json) and show only the headline, byline and opening paragraphs, so an entry may claim only that visible text, per the paywall routine in the daily-watch `bar.md`.
 
 Seen on the first daily-watch run; each cost a retry. press.un.org returns a bot challenge or 406 to curl and an image CAPTCHA to headed Chrome, and every Wayback capture is the challenge page: only WebFetch reached the body, so cross-check quotes against the speaker's own page or transcripts.un.org. mi5.gov.uk, committees.parliament.uk, congress.gov bill pages and leginfo.legislature.ca.gov return Cloudflare 403. theatlantic.com returns 403 to curl, gift links included, and WebFetch refuses it. web.archive.org returned 429 to every curl for minutes at a time and WebFetch refuses that domain; space out Wayback calls and retry later rather than in a loop.
 

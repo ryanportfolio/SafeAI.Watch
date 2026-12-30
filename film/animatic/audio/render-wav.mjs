@@ -1,15 +1,15 @@
 // Render the film's score to a 48 kHz stereo 24-bit WAV, with the same code and the same
 // OfflineAudioContext render the animatic plays, so preview, checks and the video export share
-// one buffer. Runs the render in headed Chrome (parked offscreen) against the animatic server.
+// one buffer. Runs the render in the shared test Chrome against the animatic server.
 //
 // Usage (repo root, server running: node film/animatic/serve.mjs):
 //   node film/animatic/audio/render-wav.mjs [--stem mix|hits|pads|floor] [--out <file.wav>]
 // Default out: .tmp/film/audio/score.wav (stems: score-<stem>.wav). Also writes cues.json
 // (hit times, pad segments, loudness report) next to it. Needs playwright or playwright-core.
-import { mkdirSync, writeFileSync, openSync, writeSync, closeSync } from 'node:fs';
+import { mkdirSync, writeFileSync, openSync, renameSync, writeSync, closeSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { launchPlacedChrome } from '../../../scripts/lib/launch-chrome.mjs';
+import { connectSharedChrome } from '../../../scripts/lib/shared-browser.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../../../', import.meta.url)));
 const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
@@ -18,7 +18,7 @@ const base = arg('url', `http://localhost:${process.env.PORT || 4329}`);
 const out = resolve(ROOT, arg('out', `.tmp/film/audio/${stem === 'mix' ? 'score' : `score-${stem}`}.wav`));
 mkdirSync(dirname(out), { recursive: true });
 
-const browser = await launchPlacedChrome({ place: 'offscreen' });
+const browser = await connectSharedChrome({ purpose: 'film score render' });
 try {
   const page = await browser.newPage();
   page.on('console', (m) => { if (m.type() === 'error') console.error('[page]', m.text()); });
@@ -33,7 +33,9 @@ try {
     window.__wav = encodeWav([b.getChannelData(0), b.getChannelData(1)], b.sampleRate);
     return { bytes: window.__wav.length, sampleRate: b.sampleRate, channels: b.numberOfChannels, seconds: b.duration, hits: r.hits, pads: r.pads, onsets: r.onsets, sections: data.chapters, report: r.report };
   }, stem);
-  const fd = openSync(out, 'w');
+  // the finished file replaces the old one only when complete: the shared Chrome can go away mid-transfer
+  const partial = `${out}.partial`;
+  const fd = openSync(partial, 'w');
   const CHUNK = 3 * 1024 * 1024;
   for (let o = 0; o < info.bytes; o += CHUNK) {
     const b64 = await page.evaluate(([o, n]) => {
@@ -45,6 +47,7 @@ try {
     writeSync(fd, Buffer.from(b64, 'base64'));
   }
   closeSync(fd);
+  renameSync(partial, out);
   const { bytes, ...meta } = info;
   writeFileSync(resolve(dirname(out), stem === 'mix' ? 'cues.json' : `cues-${stem}.json`), JSON.stringify({ stem, renderedMs: Date.now() - t0, ...meta }, null, 1));
   console.log(`${out}: ${meta.seconds.toFixed(3)} s, ${meta.sampleRate} Hz, ${meta.channels} ch, 24-bit, ${(bytes / 1e6).toFixed(1)} MB, render ${((Date.now() - t0) / 1000).toFixed(1)} s`);
