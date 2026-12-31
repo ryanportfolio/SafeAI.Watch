@@ -22,7 +22,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 > **Key points.**
 >
 > - Ong writes that "Singapore is under attack by hackers" and that attackers "now have AI tools at their disposal, which make their attacks faster and more powerful."
-> - Ransom demands have been received; he says affected partners reported the attacks, refused to pay and went public, and warns some personal information may leak online.
+> - Ransom demands have been received; he says affected partners reported the attacks, refused to pay and went public; he says certain personal information has been breached and may leak online.
 > - Attacks so far hit Internet-facing systems and providers report core systems intact; he says detected attacks have "risen exponentially over the past months."
 > - Responses include more urgent patching, "AI-assisted penetration testing," possibly disabling some Internet-facing systems linked to core systems, and a Ministerial Statement in January 2027.
 >
