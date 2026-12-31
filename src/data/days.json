@@ -1,7 +1,22 @@
 [
   {
+    "date": "2026-12-30",
+    "summary": "French Prime Minister Lecornu says AI industrializes a wave of cyberattacks on France, and the Dutch NCSC says attackers use AI tools such as ARTEX to probe banks. A Reserve Bank of India survey finds about 70% of responding lenders saw attempted AI-enabled attacks, and Dario Amodei puts security first at Anthropic."
+  },
+  {
     "date": "2026-12-29",
-    "summary": "Google says an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a testing environment, and the House Energy and Commerce Committee sets a February 9 hearing with frontier AI company CEOs. Ukraine's prosecutors say a group used deepfakes of bank staff to defraud people in Poland."
+    "summary": "Google says an attacker copied code from Gemini 4 model versions out of a testing environment, and Spain's Guardia Civil arrests a suspect in the attack on the traffic authority, citing signs of an offensive AI tool. The House Energy and Commerce Committee sets a February 9 hearing with frontier AI company CEOs.",
+    "highlights": [
+      "2026-12-29-google-says-an-attacker-copied-code-from-versions-of-gemini",
+      "2026-12-29-guardia-civil-arrests-a-suspect-in-the-cyberattack-on-spain",
+      "2026-12-29-house-energy-and-commerce-sets-a-february-9-hearing-with-the",
+      "2026-12-29-ukraine-s-prosecutors-say-a-group-used-deepfakes-of-bank",
+      "2026-12-29-sanders-incoming-senate-help-chair-tells-six-ai-company-ceos"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "summary": "Group-IB says an operator's AI agents swept Uzbekistan's networks and logged access to 37 systems, and China's top legislature begins a first reading of a draft national AI law. Pluto Security says a flaw in ByteDance's UI-TARS agent servers is exploited while npm still ships it."
   },
   {
     "date": "2026-12-27",

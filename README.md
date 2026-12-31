@@ -4,31 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1132 dated, sourced entries drawn as a burst, one dot per entry: 229 warnings, 284 incidents, 295 governance, 324 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1141 dated, sourced entries drawn as a burst, one dot per entry: 233 warnings, 286 incidents, 297 governance, 325 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1132 entries from Mar 22, 2023 to Dec 30, 2026 (229 warnings, 284 incidents, 295 governance, 324 research), drawn from 521 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1141 entries from Mar 22, 2023 to Dec 31, 2026 (233 warnings, 286 incidents, 297 governance, 325 research), drawn from 525 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 30, 2026, filed under Governance:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 31, 2026, filed under Warnings:
 
-> **Reserve Bank of India survey finds about 70% of responding banks and lenders detected attempted AI-enabled attacks**
+> **Singapore Health Minister Ong Ye Kung says hackers with AI tools are attacking Singapore's healthcare sector**
 >
-> **What happened.** The Reserve Bank of India published its December 2026 Financial Stability Report on December 30, 2026, including a survey of 26 banks and non-bank lenders on their use of AI.
+> **What happened.** Singapore's Health Minister Ong Ye Kung posted on Facebook on December 31, 2026, about cyberattacks on the country's healthcare providers.
 >
 > **Key points.**
 >
-> - Around 70% of respondents detected attempted AI-enabled attacks, mostly reconnaissance and API probing, and two reported financial losses from deepfake impersonation.
-> - Respondents named cybersecurity threats as their foremost concern associated with frontier AI and expect the threat landscape to intensify.
-> - Only one-third of respondents said their insurance explicitly covers losses from AI-enabled cyber incidents; the rest said their policies are silent on such incidents.
-> - The report says operational vulnerabilities have increased with "the expanding capabilities of frontier AI models," while 88% of respondents use generative AI and 54% use agentic AI.
+> - Ong writes that "Singapore is under attack by hackers" and that attackers "now have AI tools at their disposal, which make their attacks faster and more powerful."
+> - Ransom demands have been received; he says affected partners reported the attacks, refused to pay and went public, and warns some personal information may leak online.
+> - Attacks so far hit Internet-facing systems and providers report core systems intact; he says detected attacks have "risen exponentially over the past months."
+> - Responses include more urgent patching, "AI-assisted penetration testing," possibly disabling some Internet-facing systems linked to core systems, and a Ministerial Statement in January 2027.
 >
-> **Evidence.** Central bank policy report with its own survey. The RBI says the findings reflect only participating entities and "should not be construed as sector-wide trends."
+> **Evidence.** A minister's own post. It gives no count of attacks or affected providers and does not name the attackers or the AI tools.
 >
-> **Source.** [Reserve Bank of India · Policy report](https://rbidocs.rbi.org.in/rdocs//PublicationReport/Pdfs/05CHAP1_301226626239D01AA841FFBDD1699AE9A19234.PDF)
+> **Source.** [Ong Ye Kung · Personal post](https://www.facebook.com/ongyekung/posts/i-would-like-to-update-everyone-on-the-cyber-attack-incidents-singapore-is-under/1718411409640925/)
 
 ## Run it locally
 

@@ -14405,6 +14405,24 @@
     "url": "https://www.bbc.co.uk/news/articles/cv702rw7dzx5o"
   },
   {
+    "date": "2026-11-24",
+    "category": "Research",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "UK AI Security Institute review finds limited evidence for the strongest fears about AI's effects on people",
+    "happened": "On November 24, 2026, 19 UK AI Security Institute researchers published a review in Nature Human Behaviour weighing the evidence for eight concerns about how AI affects its users.",
+    "keyPoints": [
+      "The concerns include AI \"damaging our mental health and rendering us vulnerable to persuasion, manipulation, emotional dependence and social engineering,\" along with effects on cognition, information and relationships.",
+      "Drawing on model evaluations, user studies, analysis of consumer chatlogs and agent-based simulations, the authors report \"limited evidence for the strongest narratives of concern.\"",
+      "The journal's summary says the review finds modest support for the most alarming claims and \"calls for deeper scrutiny of the human impact of AI.\""
+    ],
+    "evidence": "Peer-reviewed review of published research, not new data, by authors who are all UK AI Security Institute employees. Only the abstract and article page were read; the body is paywalled.",
+    "uncertain": "The authors say \"research is still nascent and many uncertainties remain to be resolved in future work.\" How the evidence breaks down for each of the eight concerns was not reviewed.",
+    "source": "Nature Human Behaviour · Research paper",
+    "url": "https://www.nature.com/articles/s41562-026-02615-0"
+  },
+  {
     "date": "2026-11-25",
     "category": "Governance",
     "topics": [
@@ -21451,6 +21469,25 @@
     "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
   },
   {
+    "date": "2026-12-28",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Pluto Security says a flaw in ByteDance's UI-TARS agent servers is exploited while npm still ships it",
+    "happened": "On December 28, 2026, Pluto Security published research on CVE-2026-81735, a flaw it found in the MCP servers shipped with ByteDance's open-source UI-TARS desktop agent.",
+    "keyPoints": [
+      "Run in HTTP mode, the servers listen on every network interface and \"never ask for credentials,\" letting anyone who reaches them run commands or access files; the flaw is rated CVSS 10.0.",
+      "ByteDance merged a fix on GitHub on July 1, 2026, never published it to npm and archived the repository on November 9; Pluto says ByteDance never replied to its reports.",
+      "VulnCheck lists the flaw in its Known Exploited Vulnerabilities catalog, in a listing that public tracking cited by Pluto dates to December 26; npm recorded 86,603 downloads of the affected library from August 27 to December 26.",
+      "Pluto also reports a second, unpatched bug in the same code and advises running the servers over stdio or removing them, treating any network-reachable machine as compromised."
+    ],
+    "evidence": "A security firm's own finding, with lab tests and a disclosure timeline. The exploitation report comes from VulnCheck's catalog, which lists the flaw as exploited; Pluto relays it and does not describe the attacks.",
+    "uncertain": "Pluto's post does not say who is exploiting the flaw or how many systems were hit. ByteDance's side is absent; Pluto says it never replied.",
+    "source": "Pluto Security · Research report",
+    "url": "https://pluto.security/blog/cvss-10-in-bytedance/"
+  },
+  {
     "date": "2026-12-29",
     "category": "Incidents",
     "topics": [
@@ -21527,6 +21564,44 @@
     "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
   },
   {
+    "date": "2026-12-29",
+    "category": "Governance",
+    "topics": [
+      "Superintelligence"
+    ],
+    "title": "Sanders, incoming Senate HELP chair, tells six AI company CEOs he will invite them to testify on AI risks",
+    "happened": "In a letter dated December 29, 2026, Sen. Bernie Sanders told Elon Musk, Mark Zuckerberg, Sam Altman, Dario Amodei, Sundar Pichai and Satya Nadella he will invite them to testify before the HELP Committee.",
+    "keyPoints": [
+      "The hearing would cover the threat he says their \"unregulated AI technology\" poses to jobs, privacy, children's mental health, retirement benefits and \"the very existence of humanity.\"",
+      "It says \"leading scientists believe there is a real possibility that AI could escape human control and threaten the human race,\" citing Geoffrey Hinton's \"10-20 percent\" extinction estimate.",
+      "It quotes warnings from people inside the companies, including OpenAI chief scientist Jakub Pachocki: \"We must establish a stopping point.\"",
+      "Sanders writes that \"uncontrolled AI constitutes a national emergency\" and that he expects each CEO \"will appear publicly\" to answer the committee members' questions."
+    ],
+    "evidence": "Signed letter from the incoming committee chair, published with a press release. It announces invitations; it does not set a hearing date or compel attendance.",
+    "uncertain": "No hearing has been scheduled, and the letter gives no response from any of the six companies.",
+    "source": "Office of Sen. Bernie Sanders · Open letter",
+    "url": "https://www.sanders.senate.gov/wp-content/uploads/Letter-from-Senator-Sanders-to-AI-CEOs.pdf"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Guardia Civil arrests a suspect in the cyberattack on Spain's traffic authority, citing signs the attack used an offensive AI tool",
+    "happened": "Spain's Guardia Civil said it arrested a man in Barcelona on December 29, 2026, in operation GRIDLOCK, over his alleged role in the cyberattack on the Directorate-General for Traffic (DGT).",
+    "keyPoints": [
+      "The attack disrupted DGT services, including its online office, the miDGT app, vehicle registrations and ownership transfers, and led the DGT to extend administrative deadlines.",
+      "Investigators found signs of an offensive AI tool that can automate several stages of an attack and run many operations at once, at a speed and volume beyond human operators.",
+      "Police do not rule out links between the suspect and other attacks on public administration or large strategic companies in recent weeks.",
+      "The Guardia Civil credits the DGT's fast handover of technical data and support from Spain's National Cryptologic Center (CCN-CERT) with tracing the suspect and stopping the spread of stolen data."
+    ],
+    "evidence": "Police press release in Spanish, paraphrased here. The AI finding is the investigators' own account; the release does not name the tool or describe the evidence from the home search.",
+    "uncertain": "The man is a suspect, and the allegations have not been tested in court.",
+    "source": "Guardia Civil · Press release",
+    "url": "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT"
+  },
+  {
     "date": "2026-12-30",
     "category": "Governance",
     "topics": [
@@ -21543,5 +21618,98 @@
     "evidence": "Central bank policy report with its own survey. The RBI says the findings reflect only participating entities and \"should not be construed as sector-wide trends.\"",
     "source": "Reserve Bank of India · Policy report",
     "url": "https://rbidocs.rbi.org.in/rdocs//PublicationReport/Pdfs/05CHAP1_301226626239D01AA841FFBDD1699AE9A19234.PDF"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Warnings",
+    "topics": [
+      "Lab conduct",
+      "Cyber"
+    ],
+    "title": "Dario Amodei says Anthropic will make security its top priority, even if it slows model development",
+    "happened": "Anthropic CEO Dario Amodei posted on X on December 30, 2026 that security is the company's top priority for the new year.",
+    "keyPoints": [
+      "He says Anthropic has moved some of its best capabilities staff to security in recent months and plans to raise that priority further in January.",
+      "He says Anthropic avoided compromise in \"this week's attacks,\" but that luck plays a part and \"our security needs to get much, much stronger in the near future.\"",
+      "He agrees with critics that a lead over autocracies is pointless if models can be stolen, and backs more security spending \"even if it slows down model development.\"",
+      "He calls for an industry \"Race to the Top on security\" and says Anthropic broadly supports legislation tying available AI R&D compute to security milestones or standards."
+    ],
+    "evidence": "A lab head's own post stating company priorities and a policy position. It reports no figures, staff numbers or details of the security work.",
+    "uncertain": "The post does not say which attacks it means or how Anthropic avoided them; the claim that it was not compromised is the company's own account.",
+    "source": "Dario Amodei · Personal post",
+    "url": "https://x.com/DarioAmodei/status/2138418069097906601"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "West Virginia announces a Snap settlement with teen safety terms, part of a $337 million multistate agreement",
+    "happened": "West Virginia Attorney General JB McCuskey announced on December 30, 2026 a settlement with Snap, joining a coalition of 38 attorneys general in a $337 million agreement.",
+    "keyPoints": [
+      "West Virginia's share is $3.36 million; Snap will pay up to $500 million if all eligible states and territories join.",
+      "Terms include nudity-blurring for teens, stronger limits on teens connecting with unknown adults, and chats kept for seven days by default instead of disappearing after 24 hours.",
+      "Snap must adopt the Meta settlement's features, including a 90-minute daily limit for children and no feed access from midnight to 6 a.m., checked by an independent auditor for five years.",
+      "Snap agreed to work with advocacy groups, including the Bryce Tate Memorial Foundation, on protecting young people from sextortion."
+    ],
+    "evidence": "State attorney general press release on the settlement. It describes the November suit as following two children's deaths in sextortion schemes and does not mention Snap's My AI chatbot or AI.",
+    "uncertain": "The release does not say whether the My AI allegations in the state's November suit are addressed, or whether Snap admitted wrongdoing, and gives no statement from Snap.",
+    "source": "Office of the West Virginia Attorney General · Press release",
+    "url": "https://ago.wv.gov/article/attorney-general-mccuskey-secures-snapchat-settlement-new-protections-west-virginia"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Warnings",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "French Prime Minister Lecornu says AI is industrializing an unprecedented wave of cyberattacks on France",
+    "happened": "French Prime Minister Sébastien Lecornu posted on X on December 30, 2026, about a wave of cyberattacks on France of unprecedented scale and intensity, and set out steps to speed up state cybersecurity.",
+    "keyPoints": [
+      "He wrote that AI now allows attacks to be industrialized, straining the cyber defenses of France and of its foreign partners.",
+      "He said the state will keep cutting some digital services preventively when an attack is detected, and the public will have to accept these temporary interruptions.",
+      "Securing existing state systems must now come before new digital uses; ministers get cybersecurity priorities in January, and the December 23 resilience law's decrees are due within weeks.",
+      "He cited 130 million euros from France 2030 to automate attack detection and flaw fixing, with French and European firms, including Mistral, building AI-based cyber defenses."
+    ],
+    "evidence": "The head of government's own post, in French, paraphrased here. It names no specific attacks, attackers or AI tools.",
+    "source": "Sébastien Lecornu · Personal post",
+    "url": "https://x.com/SebLecornu/status/2138227164684182004"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Warnings",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Dutch NCSC says attackers are using AI tools such as ARTEX to probe the Dutch financial sector",
+    "happened": "The Dutch National Cyber Security Centre (NCSC) published a warning on December 30, 2026, following its earlier notice about disrupted digital services at Dutch banks.",
+    "keyPoints": [
+      "Partner reports show rising suspicious activity in the sector, mostly exploratory: attackers use AI tools such as ARTEX to register customer accounts, bypass onboarding and explore systems.",
+      "Reported patterns include accounts created through APIs that skip onboarding steps via a hidden function, more than 1,000 requests from one IP address, and password spraying.",
+      "In many cases the attacks failed, which the NCSC partly credits to the sector's sound basic security.",
+      "It says such large-scale automated attacks could soon hit other sectors, and advises strict onboarding checks, CAPTCHA, rate limits and blocking known residential proxies."
+    ],
+    "evidence": "Government cyber agency warning in Dutch, paraphrased here, built on reports from partners. It names no affected institutions and reports no confirmed losses.",
+    "source": "Dutch National Cyber Security Centre · Security advisory",
+    "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Warnings",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Singapore Health Minister Ong Ye Kung says hackers with AI tools are attacking Singapore's healthcare sector",
+    "happened": "Singapore's Health Minister Ong Ye Kung posted on Facebook on December 31, 2026, about cyberattacks on the country's healthcare providers.",
+    "keyPoints": [
+      "Ong writes that \"Singapore is under attack by hackers\" and that attackers \"now have AI tools at their disposal, which make their attacks faster and more powerful.\"",
+      "Ransom demands have been received; he says affected partners reported the attacks, refused to pay and went public, and warns some personal information may leak online.",
+      "Attacks so far hit Internet-facing systems and providers report core systems intact; he says detected attacks have \"risen exponentially over the past months.\"",
+      "Responses include more urgent patching, \"AI-assisted penetration testing,\" possibly disabling some Internet-facing systems linked to core systems, and a Ministerial Statement in January 2027."
+    ],
+    "evidence": "A minister's own post. It gives no count of attacks or affected providers and does not name the attackers or the AI tools.",
+    "source": "Ong Ye Kung · Personal post",
+    "url": "https://www.facebook.com/ongyekung/posts/i-would-like-to-update-everyone-on-the-cyber-attack-incidents-singapore-is-under/1718411409640925/"
   }
 ]
