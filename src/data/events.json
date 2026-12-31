@@ -14410,7 +14410,7 @@
     "topics": [
       "Harm to people"
     ],
-    "title": "UK AI Security Institute review finds limited evidence for the strongest fears about AI's effects on people",
+    "title": "UK AI Security Institute researchers' review finds limited evidence for the strongest fears about AI's effects on people",
     "happened": "On November 24, 2026, 19 UK AI Security Institute researchers published a review in Nature Human Behaviour weighing the evidence for eight concerns about how AI affects its users.",
     "keyPoints": [
       "The concerns include AI \"damaging our mental health and rendering us vulnerable to persuasion, manipulation, emotional dependence and social engineering,\" along with effects on cognition, information and relationships.",
@@ -21480,7 +21480,7 @@
       "Run in HTTP mode, the servers listen on every network interface and \"never ask for credentials,\" letting anyone who reaches them run commands or access files; the flaw is rated CVSS 10.0.",
       "ByteDance merged a fix on GitHub on July 1, 2026, never published it to npm and archived the repository on November 9; Pluto says ByteDance never replied to its reports.",
       "VulnCheck lists the flaw in its Known Exploited Vulnerabilities catalog, in a listing that public tracking cited by Pluto dates to December 26; npm recorded 86,603 downloads of the affected library from August 27 to December 26.",
-      "Pluto also reports a second, unpatched bug in the same code and advises running the servers over stdio or removing them, treating any network-reachable machine as compromised."
+      "Pluto also reports a second, unpatched bug in the same code and advises running the servers over stdio or removing them, treating any machine where one was ever reachable from a network as compromised."
     ],
     "evidence": "A security firm's own finding, with lab tests and a disclosure timeline. The exploitation report comes from VulnCheck's catalog, which lists the flaw as exploited; Pluto relays it and does not describe the attacks.",
     "uncertain": "Pluto's post does not say who is exploiting the flaw or how many systems were hit. ByteDance's side is absent; Pluto says it never replied.",
@@ -21669,7 +21669,7 @@
     "keyPoints": [
       "He wrote that AI now allows attacks to be industrialized, straining the cyber defenses of France and of its foreign partners.",
       "He said the state will keep cutting some digital services preventively when an attack is detected, and the public will have to accept these temporary interruptions.",
-      "Securing existing state systems must now come before new digital uses; ministers get cybersecurity priorities in January, and the December 23 resilience law's decrees are due within weeks.",
+      "Securing existing state systems must now come before new digital uses; ministers get cybersecurity priorities in January, and he asked for the December 23 resilience law's decrees within weeks.",
       "He cited 130 million euros from France 2030 to automate attack detection and flaw fixing, with French and European firms, including Mistral, building AI-based cyber defenses."
     ],
     "evidence": "The head of government's own post, in French, paraphrased here. It names no specific attacks, attackers or AI tools.",
