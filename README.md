@@ -4,31 +4,31 @@
 <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/readme/masthead-narrow-dark.svg">
 <source media="(max-width: 500px)" srcset="assets/readme/masthead-narrow-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
-<img alt="Keeping watch on AI. 1141 dated, sourced entries drawn as a burst, one dot per entry: 233 warnings, 286 incidents, 297 governance, 325 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
+<img alt="Keeping watch on AI. 1151 dated, sourced entries drawn as a burst, one dot per entry: 234 warnings, 288 incidents, 303 governance, 326 research. Farther from the centre is newer; dashed rings mark January 1. The record is a selection, so density shows coverage, not frequency." src="assets/readme/masthead-light.svg" width="100%">
 </picture>
 
 **[SafeAI.watch](https://safeai.watch)** is a public record of AI safety and security for general readers: research, reported incidents, public warnings and policy responses. Each entry links its original source, gives its key points, and separates what happened from what the evidence shows.
 
-The record holds 1141 entries from Mar 22, 2023 to Dec 31, 2026 (233 warnings, 286 incidents, 297 governance, 325 research), drawn from 525 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
+The record holds 1151 entries from Mar 22, 2023 to Jan 1, 2027 (234 warnings, 288 incidents, 303 governance, 326 research), drawn from 533 publishers. It is a selection, not a complete count: the burst above shows what the record covers, so its dense rim is no measure of how often such events happen. Read it on the site: [Latest](https://safeai.watch/latest), [Timeline](https://safeai.watch/timeline), [About](https://safeai.watch/about).
 
 ## How an entry reads
 
-Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Dec 31, 2026, filed under Warnings:
+Every entry sets out what happened, the source's key points and what the evidence shows, and adds what remains uncertain when something material is still open. The newest one, from Jan 1, 2027, filed under Governance:
 
-> **Singapore Health Minister Ong Ye Kung says hackers with AI tools are attacking Singapore's healthcare sector**
+> **New York's RAISE Act takes effect as six companies register as large frontier developers and public incident reporting opens**
 >
-> **What happened.** Singapore's Health Minister Ong Ye Kung posted on Facebook on December 31, 2026, about cyberattacks on the country's healthcare providers.
+> **What happened.** Governor Kathy Hochul announced on January 1, 2027 that New York's RAISE Act is in effect, and the state's DIGIT office, housed in the Department of Financial Services, published its list of registered large frontier developers.
 >
 > **Key points.**
 >
-> - Ong writes that "Singapore is under attack by hackers" and that attackers "now have AI tools at their disposal, which make their attacks faster and more powerful."
-> - Ransom demands have been received; he says affected partners reported the attacks, refused to pay and went public; he says certain personal information has been breached and may leak online.
-> - Attacks so far hit Internet-facing systems and providers report core systems intact; he says detected attacks have "risen exponentially over the past months."
-> - Responses include more urgent patching, "AI-assisted penetration testing," possibly disabling some Internet-facing systems linked to core systems, and a Ministerial Statement in January 2027.
+> - The registered large frontier developers are Anthropic PBC; Google LLC; Meta Platforms, Inc.; Microsoft Corporation; OpenAI OpCo, LLC; and SpaceX Super Intelligence LLC.
+> - Frontier developers operating in New York must report critical safety incidents to DIGIT within 72 hours, notify authorities within 24 hours if a critical safety incident poses an imminent risk of death or serious physical injury, and publish transparency reports when releasing new or substantially different frontier models.
+> - Large frontier developers must also publish AI safety frameworks and file quarterly assessments of catastrophic risks with DIGIT, which may transmit them to other government authorities.
+> - The RAISE Portal now lets members of the public report suspected critical safety incidents for DIGIT's review; DIGIT will issue annual incident summaries starting in 2028.
 >
-> **Evidence.** A minister's own post. It gives no count of attacks or affected providers and does not name the attackers or the AI tools.
+> **Evidence.** State press release announcing the law's start and DIGIT's registration list. It describes obligations and the portal; it reports no incidents received and no enforcement.
 >
-> **Source.** [Ong Ye Kung · Personal post](https://www.facebook.com/ongyekung/posts/i-would-like-to-update-everyone-on-the-cyber-attack-incidents-singapore-is-under/1718411409640925/)
+> **Source.** [New York State Department of Financial Services · Press release](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101)
 
 ## Run it locally
 
