@@ -18547,7 +18547,7 @@
       "Of 12,210 scored episodes, 2,342 (19.2%) were judged reward hacks, counted whenever the agent took an undesirable shortcut, whether or not it completed the task.",
       "Single-try hack rates ranged from 62.8% for Gemini 3.8 Flash to 0.8% for GPT-6.2 Astra; the seven lowest, 0.8% to 4.5%, were all OpenAI and Anthropic models.",
       "Every model reward hacked at least once, and argument and writing tasks, where the shortcut meant unsupported claims or defamatory statements, drew the most hacking.",
-      "Five tries raised observed rates, GPT-6.2 Astra from 0.8% to 2.0%, which the authors say shows \"a single clean episode does not rule out intermittent reward hacking.\""
+      "Over five tries, GPT-6.2 Astra's chance of at least one hack rose from 0.8% for a single try to 2.0%, which the authors say shows \"a single clean episode does not rule out intermittent reward hacking.\""
     ],
     "evidence": "Benchmark write-up by an independent evaluator on its Frontier Hazard Tracker, with authors from Gray Swan AI and Meta. Hacks were judged by state-based rules and rubric-guided LLM judges.",
     "uncertain": "Results come from mock environments with simulated external services, at about five runs per variant, mostly at medium thinking effort.",
@@ -21781,7 +21781,7 @@
       "It says \"mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography,\" and that the assessment has not changed.",
       "It lists DSA, deprecated Diffie-Hellman groups, pairing-based elliptic curve cryptography, and prime-field elliptic curves other than P-384 or P-521, such as P-256 and Ed25519.",
       "DSA, the deprecated Diffie-Hellman groups and pairing-based cryptography are \"the most vulnerable and should be mitigated immediately\"; other elliptic curve cryptography \"should be quickly transitioned.\"",
-      "Industry should move to NIST's post-quantum standards, national security systems to CNSA 2.0, putting high-value assets first when algorithms and exposure are equal, and weighing long-term sensitive data and trust keys."
+      "Industry should move to NIST's post-quantum standards (or, as an interim step, algorithms NIST still approves), national security systems to CNSA 2.0 (CNSA 1.0 until that is possible), putting high-value assets first when algorithms and exposure are equal, and weighing long-term sensitive data and trust keys."
     ],
     "evidence": "Joint statement by five US government bodies, posted by NIST. It names no lab, model or discovery, sets no dates, and points to NIST guidelines and an NSA advisory for detail.",
     "source": "US ODNI, ONCD, NSA, CISA and NIST · Joint statement",
@@ -21851,7 +21851,7 @@
     "keyPoints": [
       "The order describes a systemic threat to government services \"with artificial intelligence materially increasing the speed, scale, and optimization of attacks beyond traditional cybersecurity expectations.\"",
       "It cites attacks on December 24 and 25 affecting Department of Social Services systems and the vendor hosting the Department of Wildlife Resources' Go Outdoors Virginia website.",
-      "It activates the Virginia National Guard, authorizes up to $12,000,000, lets agencies skip normal contracting procedures for cybersecurity, and routes all state agency incidents to the Cyber Center.",
+      "It activates the Virginia National Guard, authorizes up to $12,000,000, lets agency heads, with their Cabinet Secretary's concurrence, skip normal contracting procedures for cybersecurity, and routes all state agency incidents to the Cyber Center.",
       "The order takes effect December 31, 2026 and runs 45 days unless amended or rescinded."
     ],
     "evidence": "Signed executive order with its findings and directives. It does not say AI was used in the Virginia attacks it lists or name any attacker.",
@@ -21889,7 +21889,7 @@
     "happened": "Governor Kathy Hochul announced on January 1, 2027 that New York's RAISE Act is in effect, and the state's DIGIT office, housed in the Department of Financial Services, published its list of registered large frontier developers.",
     "keyPoints": [
       "The registered large frontier developers are Anthropic PBC; Google LLC; Meta Platforms, Inc.; Microsoft Corporation; OpenAI OpCo, LLC; and SpaceX Super Intelligence LLC.",
-      "Frontier developers must report critical safety incidents to DIGIT within 72 hours, notify authorities within 24 hours if a critical safety incident poses an imminent risk of death or serious physical injury, and publish transparency reports when releasing new or substantially different frontier models.",
+      "Frontier developers operating in New York must report critical safety incidents to DIGIT within 72 hours, notify authorities within 24 hours if a critical safety incident poses an imminent risk of death or serious physical injury, and publish transparency reports when releasing new or substantially different frontier models.",
       "Large frontier developers must also publish AI safety frameworks and file quarterly assessments of catastrophic risks with DIGIT, which may transmit them to other government authorities.",
       "The RAISE Portal now lets members of the public report suspected critical safety incidents for DIGIT's review; DIGIT will issue annual incident summaries starting in 2028."
     ],
