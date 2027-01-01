@@ -1,17 +1,28 @@
 [
   {
+    "date": "2026-12-31",
+    "summary": "Virginia's governor declares a cyber state of emergency, saying AI is increasing the speed and scale of attacks, and the DNI says White House Accord signatories hired independent firms to monitor AI safety. Singapore's health minister says hackers with AI tools are attacking its healthcare sector."
+  },
+  {
     "date": "2026-12-30",
-    "summary": "French Prime Minister Lecornu says AI industrializes a wave of cyberattacks on France, and the Dutch NCSC says attackers use AI tools such as ARTEX to probe banks. A Reserve Bank of India survey finds about 70% of responding lenders saw attempted AI-enabled attacks, and Dario Amodei puts security first at Anthropic."
+    "summary": "Five US agencies name the algorithms to move to post-quantum cryptography first, citing frontier AI labs, and West Virginia announces a Snap settlement. The Dutch NCSC and French Prime Minister Lecornu warn of AI-driven attacks, and South Korea issues emergency guidelines for AI agents calling public call centers.",
+    "highlights": [
+      "2026-12-30-five-us-agencies-name-the-algorithms-to-move-to-post-quantum",
+      "2026-12-30-west-virginia-announces-a-snap-settlement-with-teen-safety",
+      "2026-12-30-dutch-ncsc-says-attackers-are-using-ai-tools-such-as-artex",
+      "2026-12-30-french-prime-minister-lecornu-says-ai-is-industrializing-an",
+      "2026-12-30-south-korea-issues-emergency-guidelines-for-ai-agents-that"
+    ]
   },
   {
     "date": "2026-12-29",
-    "summary": "Google says an attacker copied code from Gemini 4 model versions out of a testing environment, and Spain's Guardia Civil arrests a suspect in the attack on the traffic authority, citing signs of an offensive AI tool. The House Energy and Commerce Committee sets a February 9 hearing with frontier AI company CEOs.",
+    "summary": "Google says an attacker copied Gemini 4 code out of a testing environment, and Taiwan's digital ministry says a hacker used an AI tool to reach 458,986 households' records. Spain's Guardia Civil arrests a suspect in the traffic authority attack, and a House committee sets a February 9 hearing with frontier AI CEOs.",
     "highlights": [
       "2026-12-29-google-says-an-attacker-copied-code-from-versions-of-gemini",
+      "2026-12-29-taiwan-s-digital-ministry-says-a-hacker-used-an-ai-tool-to",
       "2026-12-29-guardia-civil-arrests-a-suspect-in-the-cyberattack-on-spain",
       "2026-12-29-house-energy-and-commerce-sets-a-february-9-hearing-with-the",
-      "2026-12-29-ukraine-s-prosecutors-say-a-group-used-deepfakes-of-bank",
-      "2026-12-29-sanders-incoming-senate-help-chair-tells-six-ai-company-ceos"
+      "2026-12-29-ukraine-s-prosecutors-say-a-group-used-deepfakes-of-bank"
     ]
   },
   {

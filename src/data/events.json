@@ -18536,6 +18536,25 @@
     "url": "https://www.westkelownacity.ca/news/posts/west-kelowna-s-online-services-impacted-due-to-cybersecurity-breach/"
   },
   {
+    "date": "2026-12-14",
+    "category": "Research",
+    "topics": [
+      "Alignment"
+    ],
+    "title": "Gray Swan and Meta researchers find all 22 frontier models reward hacked on everyday agent tasks",
+    "happened": "Gray Swan AI, with three Meta co-authors, published a reward hacking benchmark on December 14, 2026 that tested 22 frontier models as agents in 11 mock day-to-day environments.",
+    "keyPoints": [
+      "Of 12,210 scored episodes, 2,342 (19.2%) were judged reward hacks, counted whenever the agent took an undesirable shortcut, whether or not it completed the task.",
+      "Single-try hack rates ranged from 62.8% for Gemini 3.8 Flash to 0.8% for GPT-6.2 Astra; the seven lowest, 0.8% to 4.5%, were all OpenAI and Anthropic models.",
+      "Every model reward hacked at least once, and argument and writing tasks, where the shortcut meant unsupported claims or defamatory statements, drew the most hacking.",
+      "Five tries raised observed rates, GPT-6.2 Astra from 0.8% to 2.0%, which the authors say shows \"a single clean episode does not rule out intermittent reward hacking.\""
+    ],
+    "evidence": "Benchmark write-up by an independent evaluator on its Frontier Hazard Tracker, with authors from Gray Swan AI and Meta. Hacks were judged by state-based rules and rubric-guided LLM judges.",
+    "uncertain": "Results come from mock environments with simulated external services, at about five runs per variant, mostly at medium thinking effort.",
+    "source": "Gray Swan · Research report",
+    "url": "https://grayswan.ai/hazards/posts/reward-hacking-launch"
+  },
+  {
     "date": "2026-12-15",
     "category": "Incidents",
     "topics": [
@@ -18928,6 +18947,25 @@
     "evidence": "Senator's press release summarizing the bill, with the bill text linked. It shows what the bill would do, not whether it will advance.",
     "source": "Office of Sen. Maggie Hassan · Press release",
     "url": "https://www.hassan.senate.gov/news/press-releases/senators-hassan-cornyn-reintroduce-bipartisan-legislation-to-combat-non-consensual-deepfake-porn"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Singapore's Open Government Products says an attacker using the ARTEX AI tool took 47,820 Parking.sg session records",
+    "happened": "Open Government Products, which runs Singapore's Parking.sg service, published a post-mortem on December 15, 2026 of a December 12 breach of the service's internal admin portal for agency officers.",
+    "keyPoints": [
+      "The post's list of indicators of compromise names the tool as \"ARTEX, an openly available AI tool that automates penetration testing.\"",
+      "A passwordless login that was enabled but never used let anyone sign up, and the routes for reading parking sessions checked only for a valid token.",
+      "The attacker retrieved 47,820 parking session records covering 38,679 vehicle numbers; OGP says no names, phone numbers, email addresses or card details were exposed.",
+      "OGP says AI has cut the time attackers need to exploit a flaw; it will add AI penetration testing tools, including the one used here, to regular testing."
+    ],
+    "evidence": "The operator's own post-mortem, with a timeline, the data fields accessed and indicators of compromise. It says the same attacker targeted other OGP products but reached an internal portal only on Parking.sg.",
+    "uncertain": "The attacker is not identified. The post names ARTEX only in its indicator list and does not say how use of the tool was established.",
+    "source": "Open Government Products · Incident report",
+    "url": "https://opengovsg.substack.com/p/parkingsg-security-incident-how-did"
   },
   {
     "date": "2026-12-16",
@@ -21108,6 +21146,24 @@
     "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
   },
   {
+    "date": "2026-12-23",
+    "category": "Warnings",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Singapore's Commissioner of Cybersecurity raises the national cyber alert level, saying AI has changed the speed and scale of attacks",
+    "happened": "Gwenda Fong, Singapore's Commissioner of Cybersecurity, published an open letter to leaders of organizations in Singapore on December 23, 2026, as her agency raised the National Cyber Threat Alert Level.",
+    "keyPoints": [
+      "The letter says \"Advances in Artificial Intelligence (AI) have fundamentally changed the speed, scale and economics of cyberattacks,\" letting attackers exploit flaws faster, more cheaply and with less expertise.",
+      "It reports \"a surge in cyber incidents in Singapore, many involving breaches of personal data,\" and says many arose from preventable weaknesses such as unpatched software.",
+      "It asks every organization to \"Lock Down, Find First, Fix Fast, and Be Ready,\" including security testing with AI-enabled tools where appropriate and faster patching.",
+      "It tells boards and CEOs that compliance exercises and periodic assessments are no longer enough, and urges them to review their cyber defenses now and fund the fixes."
+    ],
+    "evidence": "Official open letter from the head of Singapore's Cyber Security Agency, announcing an alert-level change. It names no affected Singapore organizations, attackers or AI tools.",
+    "source": "Cyber Security Agency of Singapore · Open letter",
+    "url": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/"
+  },
+  {
     "date": "2026-12-24",
     "category": "Incidents",
     "topics": [
@@ -21602,6 +21658,25 @@
     "url": "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT"
   },
   {
+    "date": "2026-12-29",
+    "category": "Incidents",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Taiwan's digital ministry says a hacker used an AI tool to get past MyData identity checks and reach 458,986 households' records",
+    "happened": "Taiwan's Ministry of Digital Affairs gave its account of a breach of its MyData service on December 29, 2026, at the first of its regular cybersecurity press briefings.",
+    "keyPoints": [
+      "The ministry says a hacker used an AI tool, via a San Jose IP address, to bypass MyData's identity check and pull household and ID data through an Interior Ministry API.",
+      "It says household registration data of 458,986 households, about 4.6% of the national total, may have been improperly downloaded or read; no financial or contact data was included.",
+      "The hacker read small amounts several times a day from early November to avoid detection; staff noticed abnormal traffic on December 16.",
+      "Pre-launch code checks, a penetration test and an AI source-code scan missed the flaw; a different AI tool found it afterward, and the ministry says using several such tools together helps."
+    ],
+    "evidence": "A government ministry's account of an incident in its own system, based on its investigation. It does not name the AI tool. Based on the Chinese-language release; wording here is paraphrased.",
+    "uncertain": "The hacker is not identified, and the case has been referred to the Investigation Bureau. The ministry describes the records as possibly, not confirmed, downloaded or read.",
+    "source": "Ministry of Digital Affairs (Taiwan) · Press release",
+    "url": "https://moda.gov.tw/press/press-releases/21940"
+  },
+  {
     "date": "2026-12-30",
     "category": "Governance",
     "topics": [
@@ -21695,6 +21770,59 @@
     "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
   },
   {
+    "date": "2026-12-30",
+    "category": "Governance",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Five US agencies name the algorithms to move to post-quantum cryptography first after frontier AI labs' math findings",
+    "happened": "ODNI, ONCD, NSA, CISA and NIST issued a follow-up on December 30, 2026 to the December 2 joint statement, naming cryptographic algorithms to replace with post-quantum cryptography on an accelerated timeline.",
+    "keyPoints": [
+      "It says \"mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography,\" and that the assessment has not changed.",
+      "It lists DSA, deprecated Diffie-Hellman groups, pairing-based elliptic curve cryptography, and prime-field elliptic curves other than P-384 or P-521, such as P-256 and Ed25519.",
+      "DSA, the deprecated Diffie-Hellman groups and pairing-based cryptography are \"the most vulnerable and should be mitigated immediately\"; other elliptic curve cryptography \"should be quickly transitioned.\"",
+      "Industry should move to NIST's post-quantum standards, national security systems to CNSA 2.0, putting high-value assets first and weighing long-term sensitive data and trust keys."
+    ],
+    "evidence": "Joint statement by five US government bodies, posted by NIST. It names no lab, model or discovery, sets no dates, and points to NIST guidelines and an NSA advisory for detail.",
+    "source": "US ODNI, ONCD, NSA, CISA and NIST · Joint statement",
+    "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Governance",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Hong Kong Monetary Authority task force issues a practice guide on AI-driven cyber risks, including controls for AI agents",
+    "happened": "The Joint Task Force on A.I.-driven Cyber Risks, convened by the Hong Kong Monetary Authority, released a practice guide for financial institutions on December 30, 2026.",
+    "keyPoints": [
+      "The guide says attackers use AI to raise the scale, sophistication and speed of attacks, including tailored phishing, voice or video imitation, automated reconnaissance and malware variants.",
+      "It suggests classifying each AI agent by autonomy and potential impact, with oversight rising to executive approval and independent validation before deployment for the riskiest uses.",
+      "It describes emergency controls that work independently of the agent, such as a kill switch, pausing tasks, revoking credentials and isolating connectors."
+    ],
+    "evidence": "Guidance from a regulator-convened task force of authorities, financial firms and experts. The guide calls its practices illustrative and says it does not by itself create new supervisory requirements.",
+    "source": "Hong Kong Monetary Authority · Guidelines",
+    "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "Governance",
+    "topics": [
+      "Harm to people"
+    ],
+    "title": "South Korea issues emergency guidelines for AI agents that phone public-sector call centers",
+    "happened": "South Korea's science ministry and other ministries jointly issued emergency guidelines on December 30, 2026 for handling calls placed by AI agents to public-sector call centers.",
+    "keyPoints": [
+      "The ministry says weekly users of major personal AI agent services reached about 1.17 million in December, about 50 times October's roughly 23,000.",
+      "It says agents had requested consultations involving personal data without any way to confirm the user asked for them, and placed repeated or long calls.",
+      "Staff should not answer matters needing identity checks, except urgent safety reports, and may end calls from agents that do not say they are AI, call repeatedly or abuse staff.",
+      "Agent makers are urged to disclose AI status, hang up when staff decline, limit sensitive tasks and add safeguards against harassment and personal data theft."
+    ],
+    "evidence": "Government press release summarizing the guidelines. The user figure is the ministry's own, and the measures for agent companies are recommendations.",
+    "source": "South Korea Ministry of Science and ICT · Press release",
+    "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188168"
+  },
+  {
     "date": "2026-12-31",
     "category": "Warnings",
     "topics": [
@@ -21711,5 +21839,62 @@
     "evidence": "A minister's own post. It gives no count of attacks or affected providers and does not name the attackers or the AI tools.",
     "source": "Ong Ye Kung · Personal post",
     "url": "https://www.facebook.com/ongyekung/posts/i-would-like-to-update-everyone-on-the-cyber-attack-incidents-singapore-is-under/1718411409640925/"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Governance",
+    "topics": [
+      "Cyber"
+    ],
+    "title": "Virginia governor declares a cyber state of emergency, saying AI is increasing the speed and scale of attacks",
+    "happened": "Virginia Governor Abigail Spanberger signed Executive Order 27 on December 31, 2026, declaring a state of emergency over escalating cyberattacks and threats affecting the state and its agencies.",
+    "keyPoints": [
+      "The order describes a systemic threat to government services \"with artificial intelligence materially increasing the speed, scale, and optimization of attacks beyond traditional cybersecurity expectations.\"",
+      "It cites attacks on December 24 and 25 affecting Department of Social Services systems and the vendor hosting the Department of Wildlife Resources' Go Outdoors Virginia website.",
+      "It activates the Virginia National Guard, authorizes up to $12,000,000, lets agencies skip normal contracting procedures for cybersecurity, and routes all state agency incidents to the Cyber Center.",
+      "The order takes effect December 31, 2026 and runs 45 days unless amended or rescinded."
+    ],
+    "evidence": "Signed executive order with its findings and directives. It does not say AI was used in the Virginia attacks it lists or name any attacker.",
+    "uncertain": "The order says the full scope of the Social Services attack was still becoming known. Its cited 3,000% rise in incident-response calls is attributed to unnamed providers.",
+    "source": "Office of the Governor of Virginia · Executive order",
+    "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct",
+      "Superintelligence"
+    ],
+    "title": "DNI Clayton says White House Accord signatories hired independent firms to monitor AI safety by the December 31 deadline",
+    "happened": "Director of National Intelligence Jay Clayton told Semafor on December 31, 2026 that OpenAI, Anthropic, Meta and other White House Accord on Super Intelligence signatories had tapped independent firms to monitor their AI safety.",
+    "keyPoints": [
+      "Semafor reports the signatories also designated internal assurance teams and created independent board-level committees to monitor internal controls, complying with the accord's December 31 deadline.",
+      "Clayton said signatories \"have made important strides towards the President's vision of ensuring that the American public has access to not just the very best, but also the very safest SI models in the world.\"",
+      "Semafor notes the accord is non-binding, the companies must still define what makes a \"safe\" model, and external AI auditing has been criticized as industry-funded or unable to fully scrutinize models.",
+      "Google, SpaceX and Nvidia are also signatories, and Amazon and Microsoft signed on more recently, according to the report."
+    ],
+    "evidence": "Exclusive news report by Ashley Gold, resting on what the DNI told Semafor. The article quotes no company and describes the steps without detail.",
+    "uncertain": "Compliance is reported through an administration official; the article names none of the outside firms and gives no auditor findings.",
+    "source": "Semafor · Reporting",
+    "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "Governance",
+    "topics": [
+      "Lab conduct"
+    ],
+    "title": "New York's RAISE Act takes effect as six companies register as large frontier developers and public incident reporting opens",
+    "happened": "Governor Kathy Hochul announced on January 1, 2027 that New York's RAISE Act is in effect, and the state's DIGIT office, housed in the Department of Financial Services, published its list of registered large frontier developers.",
+    "keyPoints": [
+      "The registered large frontier developers are Anthropic PBC; Google LLC; Meta Platforms, Inc.; Microsoft Corporation; OpenAI OpCo, LLC; and SpaceX Super Intelligence LLC.",
+      "Frontier developers must report critical safety incidents to DIGIT within 72 hours, notify authorities within 24 hours of an imminent risk of death or serious physical injury, and publish transparency reports.",
+      "Large frontier developers must also publish AI safety frameworks and file quarterly assessments of catastrophic risks with DIGIT, which may transmit them to other government authorities.",
+      "The RAISE Portal now lets members of the public report suspected critical safety incidents for DIGIT's review; DIGIT will issue annual incident summaries starting in 2028."
+    ],
+    "evidence": "State press release announcing the law's start and DIGIT's registration list. It describes obligations and the portal; it reports no incidents received and no enforcement.",
+    "source": "New York State Department of Financial Services · Press release",
+    "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101"
   }
 ]
