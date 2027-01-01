@@ -21663,7 +21663,7 @@
     "topics": [
       "Cyber"
     ],
-    "title": "Taiwan's digital ministry says a hacker used an AI tool to get past MyData identity checks and reach 458,986 households' records",
+    "title": "Taiwan's digital ministry says a hacker used an AI tool to get past MyData identity checks, and 458,986 households' records may have been read",
     "happened": "Taiwan's Ministry of Digital Affairs gave its account of a breach of its MyData service on December 29, 2026, at the first of its regular cybersecurity press briefings.",
     "keyPoints": [
       "The ministry says a hacker used an AI tool, via a San Jose IP address, to bypass MyData's identity check and pull household and ID data through an Interior Ministry API.",
@@ -21781,7 +21781,7 @@
       "It says \"mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography,\" and that the assessment has not changed.",
       "It lists DSA, deprecated Diffie-Hellman groups, pairing-based elliptic curve cryptography, and prime-field elliptic curves other than P-384 or P-521, such as P-256 and Ed25519.",
       "DSA, the deprecated Diffie-Hellman groups and pairing-based cryptography are \"the most vulnerable and should be mitigated immediately\"; other elliptic curve cryptography \"should be quickly transitioned.\"",
-      "Industry should move to NIST's post-quantum standards, national security systems to CNSA 2.0, putting high-value assets first and weighing long-term sensitive data and trust keys."
+      "Industry should move to NIST's post-quantum standards, national security systems to CNSA 2.0, putting high-value assets first when algorithms and exposure are equal, and weighing long-term sensitive data and trust keys."
     ],
     "evidence": "Joint statement by five US government bodies, posted by NIST. It names no lab, model or discovery, sets no dates, and points to NIST guidelines and an NSA advisory for detail.",
     "source": "US ODNI, ONCD, NSA, CISA and NIST · Joint statement",
@@ -21855,7 +21855,7 @@
       "The order takes effect December 31, 2026 and runs 45 days unless amended or rescinded."
     ],
     "evidence": "Signed executive order with its findings and directives. It does not say AI was used in the Virginia attacks it lists or name any attacker.",
-    "uncertain": "The order says the full scope of the Social Services attack was still becoming known. Its cited 3,000% rise in incident-response calls is attributed to unnamed providers.",
+    "uncertain": "The order says the full scope of the Social Services attack was still becoming known. The order attributes a 3,000% rise in incident-response calls since December 1, 2026 to unnamed global incident-response providers.",
     "source": "Office of the Governor of Virginia · Executive order",
     "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
   },
@@ -21889,7 +21889,7 @@
     "happened": "Governor Kathy Hochul announced on January 1, 2027 that New York's RAISE Act is in effect, and the state's DIGIT office, housed in the Department of Financial Services, published its list of registered large frontier developers.",
     "keyPoints": [
       "The registered large frontier developers are Anthropic PBC; Google LLC; Meta Platforms, Inc.; Microsoft Corporation; OpenAI OpCo, LLC; and SpaceX Super Intelligence LLC.",
-      "Frontier developers must report critical safety incidents to DIGIT within 72 hours, notify authorities within 24 hours of an imminent risk of death or serious physical injury, and publish transparency reports.",
+      "Frontier developers must report critical safety incidents to DIGIT within 72 hours, notify authorities within 24 hours if a critical safety incident poses an imminent risk of death or serious physical injury, and publish transparency reports when releasing new or substantially different frontier models.",
       "Large frontier developers must also publish AI safety frameworks and file quarterly assessments of catastrophic risks with DIGIT, which may transmit them to other government authorities.",
       "The RAISE Portal now lets members of the public report suspected critical safety incidents for DIGIT's review; DIGIT will issue annual incident summaries starting in 2028."
     ],

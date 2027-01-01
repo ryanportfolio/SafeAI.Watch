@@ -22,7 +22,7 @@ Every entry sets out what happened, the source's key points and what the evidenc
 > **Key points.**
 >
 > - The registered large frontier developers are Anthropic PBC; Google LLC; Meta Platforms, Inc.; Microsoft Corporation; OpenAI OpCo, LLC; and SpaceX Super Intelligence LLC.
-> - Frontier developers must report critical safety incidents to DIGIT within 72 hours, notify authorities within 24 hours of an imminent risk of death or serious physical injury, and publish transparency reports.
+> - Frontier developers must report critical safety incidents to DIGIT within 72 hours, notify authorities within 24 hours if a critical safety incident poses an imminent risk of death or serious physical injury, and publish transparency reports when releasing new or substantially different frontier models.
 > - Large frontier developers must also publish AI safety frameworks and file quarterly assessments of catastrophic risks with DIGIT, which may transmit them to other government authorities.
 > - The RAISE Portal now lets members of the public report suspected critical safety incidents for DIGIT's review; DIGIT will issue annual incident summaries starting in 2028.
 >
